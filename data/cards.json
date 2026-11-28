@@ -180,7 +180,12 @@
       "health": 3,
       "type": "Leafy Plant",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "art": {
+        "portrait": "Cabbage-PultH.webp",
+        "cardImage": "CabbagePultCardImage.webp",
+        "alternateArt": "HD_Cabbage-Pult(PvZH).webp"
+      }
     },
     {
       "id": "cactus",
@@ -348,7 +353,12 @@
       "health": null,
       "type": "Trick",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "art": {
+        "portrait": "FertilizeH.webp",
+        "cardImage": "FertilizerCardImage.webp",
+        "alternateArt": "Fertilizer_new_card.png"
+      }
     },
     {
       "id": "fire_peashooter",
@@ -372,7 +382,12 @@
       "health": null,
       "type": "Flower Trick",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "art": {
+        "portrait": "FlourishH.webp",
+        "cardImage": "FlourishCardImage.png",
+        "alternateArt": "Flourish_new_card.png"
+      }
     },
     {
       "id": "fume-shroom",
@@ -432,7 +447,12 @@
       "health": 1,
       "type": "Mushroom Plant",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "art": {
+        "portrait": "Grow-ShroomH.webp",
+        "cardImage": null,
+        "alternateArt": null
+      }
     },
     {
       "id": "guacodile",
@@ -696,7 +716,12 @@
       "health": 1,
       "type": "Pea Plant",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "art": {
+        "portrait": "PeashooterH.webp",
+        "cardImage": null,
+        "alternateArt": "HD_Peashooter_(PvZH).webp"
+      }
     },
     {
       "id": "smoosh-shroom",
@@ -1260,7 +1285,12 @@
       "health": 3,
       "type": "Tree Plant",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "art": {
+        "portrait": "TorchwoodH.webp",
+        "cardImage": "TorchwoodCardImage.webp",
+        "alternateArt": "Torchwood_card.png"
+      }
     },
     {
       "id": "tough_beets",
@@ -2882,5 +2912,9 @@
       "rarity": "Common",
       "set": "Basic"
     }
-  ]
+  ],
+  "uiAssets": {
+    "strength": "40px-StrengthPvZH.webp",
+    "health": "40px-HeartPvZH.webp"
+  }
 }
