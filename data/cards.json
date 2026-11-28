@@ -221,7 +221,12 @@
       "health": 2,
       "type": "Animal Plant",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "art": {
+        "portrait": "CattailH.webp",
+        "cardImage": null,
+        "alternateArt": null
+      }
     },
     {
       "id": "skyshooter",
@@ -733,7 +738,12 @@
       "health": 4,
       "type": "Mushroom Plant",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "art": {
+        "portrait": "Smoosh-ShroomH.webp",
+        "cardImage": null,
+        "alternateArt": "SmooshShroomHD.png"
+      }
     },
     {
       "id": "pepper_m.d.",
@@ -925,7 +935,12 @@
       "health": 3,
       "type": "Pea Plant",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "art": {
+        "portrait": "RepeaterH.png",
+        "cardImage": null,
+        "alternateArt": null
+      }
     },
     {
       "id": "rescue_radish",
@@ -1081,7 +1096,12 @@
       "health": 2,
       "type": "Pea Plant",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "art": {
+        "portrait": "Snow_PeaH.webp",
+        "cardImage": null,
+        "alternateArt": null
+      }
     },
     {
       "id": "snowdrop",
@@ -1093,7 +1113,12 @@
       "health": 2,
       "type": "Flower Plant",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "art": {
+        "portrait": "SnowdropH.webp",
+        "cardImage": null,
+        "alternateArt": "SnowdropHD.png"
+      }
     },
     {
       "id": "soul_patch",
@@ -1273,7 +1298,12 @@
       "health": 5,
       "type": "Pea Plant",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "art": {
+        "portrait": "ThreepeaterH.webp",
+        "cardImage": null,
+        "alternateArt": null
+      }
     },
     {
       "id": "torchwood",
@@ -1386,7 +1416,12 @@
       "health": 1,
       "type": "Bean Plant",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "art": {
+        "portrait": "Weenie_BeanieH.webp",
+        "cardImage": null,
+        "alternateArt": "HD_Weenie_Beanie.png"
+      }
     },
     {
       "id": "whack-a-zombie",
