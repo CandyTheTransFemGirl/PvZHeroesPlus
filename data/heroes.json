@@ -1,0 +1,289 @@
+{
+  "source": "https://plantsvszombies.wiki.gg/wiki/Plants_vs._Zombies_Heroes",
+  "classes": [
+    {
+      "name": "Guardian",
+      "faction": "Plant"
+    },
+    {
+      "name": "Kabloom",
+      "faction": "Plant"
+    },
+    {
+      "name": "Mega-Grow",
+      "faction": "Plant"
+    },
+    {
+      "name": "Smarty",
+      "faction": "Plant"
+    },
+    {
+      "name": "Solar",
+      "faction": "Plant"
+    },
+    {
+      "name": "Beastly",
+      "faction": "Zombie"
+    },
+    {
+      "name": "Brainy",
+      "faction": "Zombie"
+    },
+    {
+      "name": "Crazy",
+      "faction": "Zombie"
+    },
+    {
+      "name": "Hearty",
+      "faction": "Zombie"
+    },
+    {
+      "name": "Sneaky",
+      "faction": "Zombie"
+    }
+  ],
+  "heroes": [
+    {
+      "id": "green_shadow",
+      "name": "Green Shadow",
+      "faction": "Plant",
+      "classes": [
+        "Mega-Grow",
+        "Smarty"
+      ],
+      "introduced": "Premium",
+      "availableInSet1": true
+    },
+    {
+      "id": "solar_flare",
+      "name": "Solar Flare",
+      "faction": "Plant",
+      "classes": [
+        "Kabloom",
+        "Solar"
+      ],
+      "introduced": "Premium",
+      "availableInSet1": true
+    },
+    {
+      "id": "wall_knight",
+      "name": "Wall-Knight",
+      "faction": "Plant",
+      "classes": [
+        "Guardian",
+        "Solar"
+      ],
+      "introduced": "Premium",
+      "availableInSet1": true
+    },
+    {
+      "id": "chompzilla",
+      "name": "Chompzilla",
+      "faction": "Plant",
+      "classes": [
+        "Mega-Grow",
+        "Solar"
+      ],
+      "introduced": "Premium",
+      "availableInSet1": true
+    },
+    {
+      "id": "spudow",
+      "name": "Spudow",
+      "faction": "Plant",
+      "classes": [
+        "Guardian",
+        "Kabloom"
+      ],
+      "introduced": "Premium",
+      "availableInSet1": true
+    },
+    {
+      "id": "citron",
+      "name": "Citron",
+      "faction": "Plant",
+      "classes": [
+        "Guardian",
+        "Smarty"
+      ],
+      "introduced": "Premium",
+      "availableInSet1": true
+    },
+    {
+      "id": "grass_knuckles",
+      "name": "Grass Knuckles",
+      "faction": "Plant",
+      "classes": [
+        "Guardian",
+        "Mega-Grow"
+      ],
+      "introduced": "Premium",
+      "availableInSet1": true
+    },
+    {
+      "id": "nightcap",
+      "name": "Nightcap",
+      "faction": "Plant",
+      "classes": [
+        "Kabloom",
+        "Smarty"
+      ],
+      "introduced": "Premium",
+      "availableInSet1": true
+    },
+    {
+      "id": "rose",
+      "name": "Rose",
+      "faction": "Plant",
+      "classes": [
+        "Smarty",
+        "Solar"
+      ],
+      "introduced": "Premium",
+      "availableInSet1": true
+    },
+    {
+      "id": "captain_combustible",
+      "name": "Captain Combustible",
+      "faction": "Plant",
+      "classes": [
+        "Kabloom",
+        "Mega-Grow"
+      ],
+      "introduced": "Premium",
+      "availableInSet1": true
+    },
+    {
+      "id": "beta_carrotina",
+      "name": "Beta-Carrotina",
+      "faction": "Plant",
+      "classes": [
+        "Guardian",
+        "Smarty"
+      ],
+      "introduced": "Galactic Gardens",
+      "availableInSet1": false
+    },
+    {
+      "id": "super_brainz",
+      "name": "Super Brainz",
+      "faction": "Zombie",
+      "classes": [
+        "Brainy",
+        "Sneaky"
+      ],
+      "introduced": "Premium",
+      "availableInSet1": true
+    },
+    {
+      "id": "the_smash",
+      "name": "The Smash",
+      "faction": "Zombie",
+      "classes": [
+        "Beastly",
+        "Hearty"
+      ],
+      "introduced": "Premium",
+      "availableInSet1": true
+    },
+    {
+      "id": "impfinity",
+      "name": "Impfinity",
+      "faction": "Zombie",
+      "classes": [
+        "Crazy",
+        "Sneaky"
+      ],
+      "introduced": "Premium",
+      "availableInSet1": true
+    },
+    {
+      "id": "rustbolt",
+      "name": "Rustbolt",
+      "faction": "Zombie",
+      "classes": [
+        "Brainy",
+        "Hearty"
+      ],
+      "introduced": "Premium",
+      "availableInSet1": true
+    },
+    {
+      "id": "electric_boogaloo",
+      "name": "Electric Boogaloo",
+      "faction": "Zombie",
+      "classes": [
+        "Beastly",
+        "Crazy"
+      ],
+      "introduced": "Premium",
+      "availableInSet1": true
+    },
+    {
+      "id": "brain_freeze",
+      "name": "Brain Freeze",
+      "faction": "Zombie",
+      "classes": [
+        "Beastly",
+        "Sneaky"
+      ],
+      "introduced": "Premium",
+      "availableInSet1": true
+    },
+    {
+      "id": "professor_brainstorm",
+      "name": "Professor Brainstorm",
+      "faction": "Zombie",
+      "classes": [
+        "Brainy",
+        "Crazy"
+      ],
+      "introduced": "Premium",
+      "availableInSet1": true
+    },
+    {
+      "id": "immorticia",
+      "name": "Immorticia",
+      "faction": "Zombie",
+      "classes": [
+        "Beastly",
+        "Brainy"
+      ],
+      "introduced": "Premium",
+      "availableInSet1": true
+    },
+    {
+      "id": "z_mech",
+      "name": "Z-Mech",
+      "faction": "Zombie",
+      "classes": [
+        "Crazy",
+        "Hearty"
+      ],
+      "introduced": "Premium",
+      "availableInSet1": true
+    },
+    {
+      "id": "neptuna",
+      "name": "Neptuna",
+      "faction": "Zombie",
+      "classes": [
+        "Hearty",
+        "Sneaky"
+      ],
+      "introduced": "Premium",
+      "availableInSet1": true
+    },
+    {
+      "id": "huge_gigantacus",
+      "name": "Huge-Gigantacus",
+      "faction": "Zombie",
+      "classes": [
+        "Brainy",
+        "Sneaky"
+      ],
+      "introduced": "Galactic Gardens",
+      "availableInSet1": false
+    }
+  ]
+}
