@@ -393,6 +393,71 @@
           "description": "All Zombies gain Deadly. Draw a card."
         }
       ]
+    },
+    {
+      "id": "mo",
+      "name": "Mo",
+      "faction": "Plant",
+      "classes": [
+        "Kabloom",
+        "Solar",
+        "Mega-Grow"
+      ],
+      "introduced": "Custom",
+      "available": true,
+      "availableInSet1": false,
+      "custom": true,
+      "art": null,
+      "superpowers": [
+        {
+          "id": "mulch_maker",
+          "name": "Mulch Maker",
+          "cost": 1,
+          "type": "Signature Power",
+          "description": "Choose a Zombie. Destroy it and reuse its stats to buff a Plant."
+        },
+        {
+          "id": "healing_hose",
+          "name": "Healing Hose",
+          "cost": 1,
+          "type": "Superpower",
+          "class": "Solar",
+          "description": "Heal a Plant to full health."
+        },
+        {
+          "id": "rally_the_dinos",
+          "name": "Rally the Dinos",
+          "cost": 1,
+          "type": "Superpower",
+          "class": "Mega-Grow",
+          "description": "Activate every Plant Dino-Roar. Draw one card for each Dinosaur activated by this ability."
+        },
+        {
+          "id": "flamethrower",
+          "name": "Flamethrower",
+          "cost": 1,
+          "type": "Superpower",
+          "class": "Kabloom",
+          "description": "Give a Zombie Solar Burnt: generates Sun based on HP, takes 1 damage each turn plus 1 per Sun producer, and when destroyed heals the Plant Hero by the total Sun generated."
+        },
+        {
+          "id": "nullify",
+          "name": "Nullify",
+          "cost": 1,
+          "type": "Superpower",
+          "class": "Kabloom",
+          "description": "Choose a Zombie. Randomly remove one of its traits, excluding Gravestone."
+        },
+        {
+          "id": "smart_planting",
+          "name": "Smart Planting",
+          "cost": 1,
+          "type": "Superpower",
+          "class": "Mega-Grow",
+          "description": "Choose a lane. Conjure the closest Plant counterparts to the Zombies there; they cost 3 Sun less (minimum 0). If no Zombies are there, conjure two cards useful against the opposing Hero and deck."
+        }
+      ],
+      "superpowerSelection": "pending"
     }
   ]
 }
