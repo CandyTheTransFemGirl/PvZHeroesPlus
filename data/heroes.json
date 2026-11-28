@@ -508,6 +508,76 @@
           "description": "Heal your Hero for 10. Shield the damaged Plant with the lowest remaining Health from damage until Bitter Dill takes damage. If no damaged Plant exists, only heal the Hero."
         }
       ]
+    },
+    {
+      "id": "baron_von_bats",
+      "name": "Baron von Bats",
+      "origin": "Garden Warfare",
+      "faction": "Zombie",
+      "classes": [
+        "Beastly",
+        "Sneaky",
+        "Hearty"
+      ],
+      "introduced": "Event",
+      "rarity": "Event Hero",
+      "available": true,
+      "availableInSet1": false,
+      "custom": true,
+      "art": null,
+      "availability": {
+        "endsAt": "2026-11-30T23:59:59Z",
+        "returnsAt": "2027-10-31T00:00:00Z"
+      },
+      "superpowers": [
+        {
+          "id": "bat_banish",
+          "name": "Bat Banish",
+          "cost": 1,
+          "type": "Signature Power",
+          "description": "All Plants are covered in bats and are destroyed after 3 turns unless they receive a buff or heal."
+        },
+        {
+          "id": "vampire_call",
+          "name": "Vampire Call",
+          "cost": 1,
+          "type": "Superpower",
+          "class": "Sneaky",
+          "description": "Summon one Vimpire in a lane of your choice."
+        },
+        {
+          "id": "vampire_bite",
+          "name": "Vampire Bite",
+          "cost": 1,
+          "type": "Superpower",
+          "class": "Beastly",
+          "description": "Deal 6 damage to a selected Plant. Heal your Hero for damage dealt."
+        },
+        {
+          "id": "bat_warp",
+          "name": "Bat Warp",
+          "cost": 1,
+          "type": "Superpower",
+          "class": "Sneaky",
+          "description": "Warp away and return with a random Zombie card."
+        },
+        {
+          "id": "vampire_power",
+          "name": "Vampire Power",
+          "cost": 1,
+          "type": "Superpower",
+          "class": "Hearty",
+          "description": "After defeating at least 10 Plants, deal damage to the Plant Hero equal to the combined HP of those defeated Plants."
+        }
+      ],
+      "passives": [
+        {
+          "id": "hunter",
+          "name": "Hunter",
+          "description": "Every Zombie Baron von Bats plays gains Frenzy. All friendly Zombies on the field heal whenever they defeat a Plant."
+        }
+      ],
+      "superpowerSelection": "pending"
     }
   ]
 }
