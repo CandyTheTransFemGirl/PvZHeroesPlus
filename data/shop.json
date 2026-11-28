@@ -15,14 +15,19 @@
       "name": "Premium Pack",
       "price": 100,
       "size": 6,
-      "guaranteed": "Rare"
-    },
-    {
-      "id": "multi",
-      "name": "Premium Multipack",
-      "price": 1000,
-      "size": 66,
-      "guaranteed": "Super-Rare"
+      "guaranteed": "Rare",
+      "options": [
+        {
+          "price": 100,
+          "size": 6,
+          "label": "1 Pack"
+        },
+        {
+          "price": 1000,
+          "size": 66,
+          "label": "10 Packs + 1 Bonus"
+        }
+      ]
     },
     {
       "id": "hero",
@@ -30,9 +35,38 @@
       "price": 200,
       "size": 6,
       "guaranteed": "Rare",
-      "heroOnly": true
+      "heroOnly": true,
+      "options": [
+        {
+          "price": 200,
+          "size": 6,
+          "label": "1 Pack"
+        },
+        {
+          "price": 2000,
+          "size": 66,
+          "label": "10 Packs + 1 Bonus"
+        }
+      ]
     }
   ],
-  "mode": "Preview exact contents before redeeming; deterministic rotation; no real-money purchases",
-  "source": "https://plantsvszombies.wiki.gg/wiki/Gem_(PvZH)"
+  "mode": "Original-game odds are reference information only. Heroes+ uses visible fixed contents and earned fictional gems.",
+  "source": "https://plantsvszombies.wiki.gg/wiki/Gem_(PvZH)",
+  "referenceOdds": {
+    "premium": {
+      "rare": "Guaranteed",
+      "superRare": 30,
+      "legendary": 10,
+      "hero": 3
+    },
+    "heroClass": {
+      "rare": "Guaranteed",
+      "superRare": 30,
+      "legendary": 10
+    }
+  },
+  "heroUnlock": {
+    "price": 750,
+    "guaranteed": true
+  }
 }
