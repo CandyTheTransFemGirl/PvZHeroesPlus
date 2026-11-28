@@ -1697,7 +1697,12 @@
       "health": 1,
       "type": "Science Zombie",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "art": {
+        "portrait": "Cardboard_Robot_ZombieH.webp",
+        "cardImage": null,
+        "alternateArt": null
+      }
     },
     {
       "id": "cat_lady",
@@ -1853,7 +1858,12 @@
       "health": 4,
       "type": "Dancing Sports Zombie",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "art": {
+        "portrait": "Drum_MajorH.webp",
+        "cardImage": null,
+        "alternateArt": "HDrumm_Ajor.png"
+      }
     },
     {
       "id": "electrician",
@@ -1913,7 +1923,12 @@
       "health": 1,
       "type": "Imp Pet Zombie",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "art": {
+        "portrait": "Fishy_ImpH.webp",
+        "cardImage": null,
+        "alternateArt": "FishyImpHDRender.png"
+      }
     },
     {
       "id": "flag_zombie",
@@ -1961,7 +1976,12 @@
       "health": null,
       "type": "Party Trick",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "art": {
+        "portrait": "Fun-Dead_RaiserH.webp",
+        "cardImage": "FunDeadRaiserCardSprite.png",
+        "alternateArt": null
+      }
     },
     {
       "id": "gadget_scientist",
@@ -2057,7 +2077,12 @@
       "health": 1,
       "type": "Imp Zombie",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "art": {
+        "portrait": "ImpH.webp",
+        "cardImage": null,
+        "alternateArt": null
+      }
     },
     {
       "id": "imp_commander",
@@ -2189,7 +2214,12 @@
       "health": null,
       "type": "Gourmet Trick",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "art": {
+        "portrait": "Lurch_for_LunchH.webp",
+        "cardImage": "LurchForLunchCardSprite.png",
+        "alternateArt": null
+      }
     },
     {
       "id": "mad_chemist",
@@ -2237,7 +2267,12 @@
       "health": 1,
       "type": "Professional Imp Zombie",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "art": {
+        "portrait": "Mini-NinjaH.webp",
+        "cardImage": null,
+        "alternateArt": null
+      }
     },
     {
       "id": "mixed-up_gravedigger",
@@ -2345,7 +2380,12 @@
       "health": 1,
       "type": "Professional Party Zombie",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "art": {
+        "portrait": "Paparazzi_ZombieH.webp",
+        "cardImage": null,
+        "alternateArt": null
+      }
     },
     {
       "id": "pied_piper",
@@ -2501,7 +2541,12 @@
       "health": 4,
       "type": "Pet Zombie",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "art": {
+        "portrait": "Smelly_ZombieH.webp",
+        "cardImage": null,
+        "alternateArt": "SmellyZombieHD.png"
+      }
     },
     {
       "id": "smoke_bomb",
@@ -2513,7 +2558,12 @@
       "health": null,
       "type": "Trick",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "art": {
+        "portrait": "Smoke_BombH.webp",
+        "cardImage": null,
+        "alternateArt": null
+      }
     },
     {
       "id": "snorkel_zombie",
@@ -2950,6 +3000,8 @@
   ],
   "uiAssets": {
     "strength": "40px-StrengthPvZH.webp",
-    "health": "40px-HeartPvZH.webp"
+    "health": "40px-HeartPvZH.webp",
+    "sun": "40px-SunPvZH.webp",
+    "brain": "40px-BrainPvZH.webp"
   }
 }
