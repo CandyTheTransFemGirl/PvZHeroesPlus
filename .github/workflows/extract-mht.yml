@@ -1,0 +1,22 @@
+name: Inspect MHT archives
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'data/*.mht'
+      - 'tools/extract_mht.py'
+      - '.github/workflows/extract-mht.yml'
+permissions:
+  contents: read
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract and inspect archive contents
+        run: python3 tools/extract_mht.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mht-extraction
+          path: mht-extracted/
+          retention-days: 7
