@@ -465,9 +465,9 @@
       "origin": "Battle for Neighborville",
       "faction": "Plant",
       "classes": [
+        "Guardian",
         "Kabloom",
-        "Solar",
-        "Mega-Grow"
+        "Smarty"
       ],
       "introduced": "Event",
       "rarity": "Event Hero",
@@ -488,7 +488,7 @@
           "name": "Mint Drop",
           "cost": 1,
           "type": "Superpower",
-          "class": "Mega-Grow",
+          "class": "Smarty",
           "description": "Give a Plant a mint and move it to a chosen lane. Mega-Grow: +4/+4 and Double Strike. Solar: +3 Strength and Strikethrough. Kabloom: +2 Strength and Multi-Shot. Smarty: Amphibious and +3/+3 while in water. Guardian: Armored 3 and +5 Health."
         },
         {
@@ -504,7 +504,7 @@
           "name": "Snack Break",
           "cost": 1,
           "type": "Superpower",
-          "class": "Solar",
+          "class": "Guardian",
           "description": "Heal your Hero for 10. Shield the damaged Plant with the lowest remaining Health from damage until Bitter Dill takes damage. If no damaged Plant exists, only heal the Hero."
         }
       ]
