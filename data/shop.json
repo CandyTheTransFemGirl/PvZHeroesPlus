@@ -1,4 +1,3 @@
-Note: why cant I have an administration way to add new packs!!!!
 {
   "currency": "gems",
   "realMoney": false,
@@ -69,5 +68,6 @@ Note: why cant I have an administration way to add new packs!!!!
   "heroUnlock": {
     "price": 750,
     "guaranteed": true
-  }
+  },
+  "customOffers": []
 }
