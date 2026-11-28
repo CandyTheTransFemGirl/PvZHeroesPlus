@@ -3,43 +3,53 @@
   "classes": [
     {
       "name": "Guardian",
-      "faction": "Plant"
+      "faction": "Plant",
+      "icon": "PvZH_Guardian_Icon.webp"
     },
     {
       "name": "Kabloom",
-      "faction": "Plant"
+      "faction": "Plant",
+      "icon": "PvZH_Kabloom_Icon.png"
     },
     {
       "name": "Mega-Grow",
-      "faction": "Plant"
+      "faction": "Plant",
+      "icon": "PvZH_Mega-Grow_Icon.webp"
     },
     {
       "name": "Smarty",
-      "faction": "Plant"
+      "faction": "Plant",
+      "icon": "PvZH_Smarty_Icon.webp"
     },
     {
       "name": "Solar",
-      "faction": "Plant"
+      "faction": "Plant",
+      "icon": "PvZH_Solar_Icon.png"
     },
     {
       "name": "Beastly",
-      "faction": "Zombie"
+      "faction": "Zombie",
+      "icon": "PvZH_Beastly_Icon.png"
     },
     {
       "name": "Brainy",
-      "faction": "Zombie"
+      "faction": "Zombie",
+      "icon": "PvZH_Brainy_Icon.webp"
     },
     {
       "name": "Crazy",
-      "faction": "Zombie"
+      "faction": "Zombie",
+      "icon": "PvZH_Crazy_Icon.png"
     },
     {
       "name": "Hearty",
-      "faction": "Zombie"
+      "faction": "Zombie",
+      "icon": "PvZH_Hearty_Icon.png"
     },
     {
       "name": "Sneaky",
-      "faction": "Zombie"
+      "faction": "Zombie",
+      "icon": "PvZH_Sneaky_Icon.webp"
     }
   ],
   "heroes": [
@@ -52,7 +62,8 @@
         "Smarty"
       ],
       "introduced": "Premium",
-      "availableInSet1": true
+      "availableInSet1": true,
+      "art": "Green_ShadowH.webp"
     },
     {
       "id": "solar_flare",
@@ -63,7 +74,8 @@
         "Solar"
       ],
       "introduced": "Premium",
-      "availableInSet1": true
+      "availableInSet1": true,
+      "art": "Solar_FlareH.png"
     },
     {
       "id": "wall_knight",
@@ -74,7 +86,8 @@
         "Solar"
       ],
       "introduced": "Premium",
-      "availableInSet1": true
+      "availableInSet1": true,
+      "art": "Wall-KnightH.png"
     },
     {
       "id": "chompzilla",
@@ -85,7 +98,8 @@
         "Solar"
       ],
       "introduced": "Premium",
-      "availableInSet1": true
+      "availableInSet1": true,
+      "art": "ChompzillaH.png"
     },
     {
       "id": "spudow",
@@ -96,7 +110,8 @@
         "Kabloom"
       ],
       "introduced": "Premium",
-      "availableInSet1": true
+      "availableInSet1": true,
+      "art": "SpudowH.png"
     },
     {
       "id": "citron",
@@ -107,7 +122,8 @@
         "Smarty"
       ],
       "introduced": "Premium",
-      "availableInSet1": true
+      "availableInSet1": true,
+      "art": "CitronH.png"
     },
     {
       "id": "grass_knuckles",
@@ -118,7 +134,8 @@
         "Mega-Grow"
       ],
       "introduced": "Premium",
-      "availableInSet1": true
+      "availableInSet1": true,
+      "art": "Grass_KnucklesH.png"
     },
     {
       "id": "nightcap",
@@ -129,7 +146,8 @@
         "Smarty"
       ],
       "introduced": "Premium",
-      "availableInSet1": true
+      "availableInSet1": true,
+      "art": "NightcapH.png"
     },
     {
       "id": "rose",
@@ -140,7 +158,8 @@
         "Solar"
       ],
       "introduced": "Premium",
-      "availableInSet1": true
+      "availableInSet1": true,
+      "art": "RoseH.png"
     },
     {
       "id": "captain_combustible",
@@ -151,7 +170,8 @@
         "Mega-Grow"
       ],
       "introduced": "Premium",
-      "availableInSet1": true
+      "availableInSet1": true,
+      "art": "Captain_CombustibleH.png"
     },
     {
       "id": "beta_carrotina",
@@ -162,7 +182,8 @@
         "Smarty"
       ],
       "introduced": "Galactic Gardens",
-      "availableInSet1": false
+      "availableInSet1": false,
+      "art": "Beta-CarrotinaH.png"
     },
     {
       "id": "super_brainz",
@@ -173,7 +194,8 @@
         "Sneaky"
       ],
       "introduced": "Premium",
-      "availableInSet1": true
+      "availableInSet1": true,
+      "art": "Super_BrainzH.png"
     },
     {
       "id": "the_smash",
@@ -184,7 +206,8 @@
         "Hearty"
       ],
       "introduced": "Premium",
-      "availableInSet1": true
+      "availableInSet1": true,
+      "art": "The_SmashH.png"
     },
     {
       "id": "impfinity",
@@ -195,7 +218,8 @@
         "Sneaky"
       ],
       "introduced": "Premium",
-      "availableInSet1": true
+      "availableInSet1": true,
+      "art": "ImpfinityH.png"
     },
     {
       "id": "rustbolt",
@@ -206,7 +230,8 @@
         "Hearty"
       ],
       "introduced": "Premium",
-      "availableInSet1": true
+      "availableInSet1": true,
+      "art": "RustboltH.png"
     },
     {
       "id": "electric_boogaloo",
@@ -217,7 +242,8 @@
         "Crazy"
       ],
       "introduced": "Premium",
-      "availableInSet1": true
+      "availableInSet1": true,
+      "art": "Electric_BoogalooH.png"
     },
     {
       "id": "brain_freeze",
@@ -228,7 +254,8 @@
         "Sneaky"
       ],
       "introduced": "Premium",
-      "availableInSet1": true
+      "availableInSet1": true,
+      "art": "Brain_FreezeH.png"
     },
     {
       "id": "professor_brainstorm",
@@ -239,7 +266,8 @@
         "Crazy"
       ],
       "introduced": "Premium",
-      "availableInSet1": true
+      "availableInSet1": true,
+      "art": "Professor_BrainstormH.png"
     },
     {
       "id": "immorticia",
@@ -250,7 +278,8 @@
         "Brainy"
       ],
       "introduced": "Premium",
-      "availableInSet1": true
+      "availableInSet1": true,
+      "art": "ImmorticiaH.png"
     },
     {
       "id": "z_mech",
@@ -261,7 +290,8 @@
         "Hearty"
       ],
       "introduced": "Premium",
-      "availableInSet1": true
+      "availableInSet1": true,
+      "art": "Z-MechH.png"
     },
     {
       "id": "neptuna",
@@ -272,7 +302,8 @@
         "Sneaky"
       ],
       "introduced": "Premium",
-      "availableInSet1": true
+      "availableInSet1": true,
+      "art": "NeptunaH.png"
     },
     {
       "id": "huge_gigantacus",
@@ -283,7 +314,8 @@
         "Sneaky"
       ],
       "introduced": "Galactic Gardens",
-      "availableInSet1": false
+      "availableInSet1": false,
+      "art": "Huge-GigantacusH.webp"
     }
   ]
 }
