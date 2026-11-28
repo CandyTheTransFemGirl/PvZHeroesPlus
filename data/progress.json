@@ -2,9 +2,37 @@
   "schemaVersion": 1,
   "gems": 0,
   "sparks": 0,
-  "owned": {},
+  "owned": {
+    "cabbage_pult": 4,
+    "cattail": 4,
+    "fertilizer": 4,
+    "flourish": 4,
+    "grow-shroom": 4,
+    "peashooter": 4,
+    "smoosh-shroom": 4,
+    "repeater": 4,
+    "snow_pea": 4,
+    "snowdrop": 4,
+    "threepeater": 4,
+    "torchwood": 4,
+    "weenie_beanie": 4,
+    "cardboard_robot_zombie": 4,
+    "drum_major": 4,
+    "fishy_imp": 4,
+    "fun-dead_raiser": 4,
+    "imp": 4,
+    "lurch_for_lunch": 4,
+    "mini_ninja": 4,
+    "paparazzi_zombie": 4,
+    "smelly_zombie": 4,
+    "smoke_bomb": 4
+  },
   "decks": [],
-  "heroes": [],
+  "heroes": [
+    "green_shadow",
+    "super_brainz"
+  ],
   "plantMission": 1,
-  "zombieMission": 1
+  "zombieMission": 1,
+  "starterGrantVersion": 1
 }
