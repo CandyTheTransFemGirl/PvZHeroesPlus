@@ -1,0 +1,135 @@
+{
+  "artwork": {
+    "cabbage_pult": {
+      "portrait": "Cabbage-PultH.webp",
+      "cardImage": "CabbagePultCardImage.webp",
+      "alternateArt": "HD_Cabbage-Pult(PvZH).webp"
+    },
+    "cattail": {
+      "portrait": "CattailH.webp",
+      "cardImage": null,
+      "alternateArt": null
+    },
+    "fertilizer": {
+      "portrait": "FertilizeH.webp",
+      "cardImage": "FertilizerCardImage.webp",
+      "alternateArt": "Fertilizer_new_card.png"
+    },
+    "flourish": {
+      "portrait": "FlourishH.webp",
+      "cardImage": "FlourishCardImage.png",
+      "alternateArt": "Flourish_new_card.png"
+    },
+    "grow-shroom": {
+      "portrait": "Grow-ShroomH.webp",
+      "cardImage": null,
+      "alternateArt": null
+    },
+    "peashooter": {
+      "portrait": "PeashooterH.webp",
+      "cardImage": null,
+      "alternateArt": "HD_Peashooter_(PvZH).webp"
+    },
+    "smoosh-shroom": {
+      "portrait": "Smoosh-ShroomH.webp",
+      "cardImage": null,
+      "alternateArt": "SmooshShroomHD.png"
+    },
+    "repeater": {
+      "portrait": "RepeaterH.png",
+      "cardImage": null,
+      "alternateArt": null
+    },
+    "snow_pea": {
+      "portrait": "Snow_PeaH.webp",
+      "cardImage": null,
+      "alternateArt": null
+    },
+    "snowdrop": {
+      "portrait": "SnowdropH.webp",
+      "cardImage": null,
+      "alternateArt": "SnowdropHD.png"
+    },
+    "threepeater": {
+      "portrait": "ThreepeaterH.webp",
+      "cardImage": null,
+      "alternateArt": null
+    },
+    "torchwood": {
+      "portrait": "TorchwoodH.webp",
+      "cardImage": "TorchwoodCardImage.webp",
+      "alternateArt": "Torchwood_card.png"
+    },
+    "weenie_beanie": {
+      "portrait": "Weenie_BeanieH.webp",
+      "cardImage": null,
+      "alternateArt": "HD_Weenie_Beanie.png"
+    },
+    "cardboard_robot_zombie": {
+      "portrait": "Cardboard_Robot_ZombieH.webp",
+      "cardImage": null,
+      "alternateArt": null
+    },
+    "drum_major": {
+      "portrait": "Drum_MajorH.webp",
+      "cardImage": null,
+      "alternateArt": "HDrumm_Ajor.png"
+    },
+    "fishy_imp": {
+      "portrait": "Fishy_ImpH.webp",
+      "cardImage": null,
+      "alternateArt": "FishyImpHDRender.png"
+    },
+    "fun-dead_raiser": {
+      "portrait": "Fun-Dead_RaiserH.webp",
+      "cardImage": "FunDeadRaiserCardSprite.png",
+      "alternateArt": null
+    },
+    "imp": {
+      "portrait": "ImpH.webp",
+      "cardImage": null,
+      "alternateArt": null
+    },
+    "lurch_for_lunch": {
+      "portrait": "Lurch_for_LunchH.webp",
+      "cardImage": "LurchForLunchCardSprite.png",
+      "alternateArt": null
+    },
+    "mini_ninja": {
+      "portrait": "Mini-NinjaH.webp",
+      "cardImage": null,
+      "alternateArt": null
+    },
+    "paparazzi_zombie": {
+      "portrait": "Paparazzi_ZombieH.webp",
+      "cardImage": null,
+      "alternateArt": null
+    },
+    "smelly_zombie": {
+      "portrait": "Smelly_ZombieH.webp",
+      "cardImage": null,
+      "alternateArt": "SmellyZombieHD.png"
+    },
+    "smoke_bomb": {
+      "portrait": "Smoke_BombH.webp",
+      "cardImage": null,
+      "alternateArt": null
+    }
+  },
+  "uiAssets": {
+    "strength": "40px-StrengthPvZH.webp",
+    "health": "40px-HeartPvZH.webp",
+    "sun": "40px-SunPvZH.webp",
+    "brain": "40px-BrainPvZH.webp"
+  },
+  "overrides": {
+    "mini_ninja": {
+      "traits": [
+        "Anti-Hero 2"
+      ],
+      "abilitySummary": null,
+      "infoSource": "https://plantsvszombies.wiki.gg/wiki/Mini-Ninja"
+    }
+  },
+  "activeSet": 1
+}
