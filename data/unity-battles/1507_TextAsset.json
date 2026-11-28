@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_Penelopea_7",
+  "m_Script": "{\"QuestId\":\"H_Penelopea_7\",\"GoalAmt\":1,\"RewardTiers\":[10],\"RelevantFactions\":0,\"Title\":\"HERO_QUEST_GREENSHADOW_7_TITLE\",\"Description\":\"HERO_QUEST_GREENSHADOW_7_DESC\",\"Trigger\":3,\"Incrementer\":0,\"Constraints\":[{\"Key\":1,\"Value\":[{\"Exclude\":false,\"CardEntry\":{\"Faction\":2,\"CardGuid\":133,\"Guid\":\"1a68871b-6f3e-414c-8b5b-3d93583592e1\",\"NumCopies\":1},\"$type\":\"PvZCards.Quests.QuestConstraints.CardIdConstraintData\"},{\"Attack\":3,\"Operator\":2,\"$type\":\"PvZCards.Quests.QuestConstraints.AttackConstraintData\"}]},{\"Key\":0,\"Value\":[{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"}]}]}"
+}

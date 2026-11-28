@@ -1,0 +1,29 @@
+[
+  {
+    "QuestId": "H_Penelopea_4",
+    "GoalAmt": 1,
+    "RewardTiers": [],
+    "RelevantFactions": 0,
+    "Title": "HERO_QUEST_GREENSHADOW_4_TITLE",
+    "Description": "HERO_QUEST_GREENSHADOW_4_DESC",
+    "Trigger": 20,
+    "Incrementer": 5,
+    "Constraints": [
+      {
+        "Key": 0,
+        "Value": [
+          {
+            "Exclude": false,
+            "CardEntry": {
+              "Faction": 2,
+              "CardGuid": 43,
+              "Guid": "045dd030-f276-4f53-92e0-ca1363474b60",
+              "NumCopies": 1
+            },
+            "$type": "PvZCards.Quests.QuestConstraints.CardIdConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

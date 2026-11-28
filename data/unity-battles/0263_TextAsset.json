@@ -1,0 +1,4 @@
+{
+  "m_Name": "L_RankedWin",
+  "m_Script": "{\"QuestId\":\"L_RankedWin\",\"Title\":\"QUEST_WIN_RANKED_TITLE\",\"Description\":\"QUEST_WIN_RANKED_DESCRIPTION\",\"RewardTiers\":[0],\"RelevantFactions\":2,\"QuestEvents\":[{\"Wins\":1,\"GameType\":2,\"Faction\":2,\"Color\":0,\"HeroId\":\"\",\"TriggerConfig\":{\"Type\":5,\"CardId\":0,\"TurnNumber\":0,\"RecordType\":40},\"QuestId\":\"L_RankedWin\",\"EventId\":\"WinCriteria\",\"$type\":\"PvZCards.Core.Data.WinCriteriaQuestEventConfig\"}]}"
+}

@@ -1,0 +1,41 @@
+[
+  {
+    "QuestId": "R_Play_2_Gravestone",
+    "GoalAmt": 2,
+    "RewardTiers": [
+      0
+    ],
+    "RelevantFactions": 1,
+    "Title": "QUEST_PLAY_2_GRAVESTONE_TITLE",
+    "Description": "QUEST_PLAY_2_GRAVESTONE_DESCRIPTION",
+    "Trigger": 0,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 1,
+        "Value": [
+          {
+            "ComponentType": "PvZCards.Engine.Components.FaceDown",
+            "Name": "Gravestone",
+            "$type": "PvZCards.Quests.QuestConstraints.HasComponentConstraintData"
+          },
+          {
+            "Query": {
+              "$type": "PvZCards.Engine.Queries.FighterQuery"
+            },
+            "Name": "Fighter",
+            "$type": "PvZCards.Quests.QuestConstraints.GenericQueryConstraintData"
+          },
+          {
+            "Faction": 1,
+            "$type": "PvZCards.Quests.QuestConstraints.FactionConstraintData"
+          },
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

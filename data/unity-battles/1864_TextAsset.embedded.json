@@ -1,0 +1,69 @@
+[
+  {
+    "QuestId": "H_BrainFreeze_6",
+    "GoalAmt": 3,
+    "RewardTiers": [
+      0
+    ],
+    "RelevantFactions": 1,
+    "Title": "HERO_QUEST_BRAINFREEZE_6_TITLE",
+    "Description": "HERO_QUEST_BRAINFREEZE_6_DESC",
+    "Trigger": 0,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 1,
+        "Value": [
+          {
+            "Faction": 1,
+            "$type": "PvZCards.Quests.QuestConstraints.FactionConstraintData"
+          },
+          {
+            "SubType": 10,
+            "$type": "PvZCards.Quests.QuestConstraints.SubtypeConstraintData"
+          },
+          {
+            "Query": {
+              "$type": "PvZCards.Engine.Queries.TrickQuery"
+            },
+            "Name": "Trick",
+            "$type": "PvZCards.Quests.QuestConstraints.GenericQueryConstraintData"
+          },
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          }
+        ]
+      },
+      {
+        "Key": 4,
+        "Value": [
+          {
+            "Count": 1,
+            "ComparisonOperator": 2,
+            "Constraints": [
+              {
+                "Exclude": false,
+                "CardEntry": {
+                  "Faction": 2,
+                  "CardGuid": 208,
+                  "Guid": "0ceb92dd-2a98-47ec-be7e-59174caf3d2b",
+                  "NumCopies": 1
+                },
+                "$type": "PvZCards.Quests.QuestConstraints.CardIdConstraintData"
+              },
+              {
+                "Query": {
+                  "$type": "PvZCards.Engine.Queries.InLaneQuery"
+                },
+                "Name": "In Lane",
+                "$type": "PvZCards.Quests.QuestConstraints.GenericQueryConstraintData"
+              }
+            ],
+            "$type": "PvZCards.Quests.QuestConstraints.EntityCountContraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

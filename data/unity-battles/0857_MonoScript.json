@@ -1,0 +1,25 @@
+{
+  "m_Name": "DailyBattleConfigScriptableObject",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 119,
+    "bytes[1]": 39,
+    "bytes[2]": 212,
+    "bytes[3]": 22,
+    "bytes[4]": 214,
+    "bytes[5]": 179,
+    "bytes[6]": 136,
+    "bytes[7]": 248,
+    "bytes[8]": 118,
+    "bytes[9]": 145,
+    "bytes[10]": 55,
+    "bytes[11]": 25,
+    "bytes[12]": 156,
+    "bytes[13]": 145,
+    "bytes[14]": 121,
+    "bytes[15]": 7
+  },
+  "m_ClassName": "DailyBattleConfigScriptableObject",
+  "m_Namespace": "PvZCards.DailyBattle",
+  "m_AssemblyName": "Assembly-CSharp"
+}

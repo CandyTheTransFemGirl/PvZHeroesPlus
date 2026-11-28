@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_Cyborg_3",
+  "m_Script": "{\"QuestId\":\"H_Cyborg_3\",\"GoalAmt\":1,\"RewardTiers\":[10],\"RelevantFactions\":1,\"Title\":\"HERO_QUEST_RUSTBOLT_3_TITLE\",\"Description\":\"HERO_QUEST_RUSTBOLT_3_DESC\",\"Trigger\":7,\"Incrementer\":0,\"Constraints\":[{\"Key\":0,\"Value\":[{\"Exclude\":false,\"CardEntry\":{\"Faction\":2,\"CardGuid\":189,\"Guid\":\"c4e36e6b-abef-496b-9eb7-cdbc3fead0ba\",\"NumCopies\":1},\"$type\":\"PvZCards.Quests.QuestConstraints.CardIdConstraintData\"},{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"}]}]}"
+}

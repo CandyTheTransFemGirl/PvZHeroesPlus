@@ -1,0 +1,4 @@
+{
+  "m_Name": "R_Play_2_Plant_Water",
+  "m_Script": "{\"QuestId\":\"R_Play_2_Plant_Water\",\"GoalAmt\":2,\"RewardTiers\":[0],\"RelevantFactions\":0,\"Title\":\"QUEST_PLAY_2_PLANT_IN_WATER_TITLE\",\"Description\":\"QUEST_PLAY_2_PLANT_IN_WATER_DESCRIPTION\",\"Trigger\":0,\"Incrementer\":0,\"Constraints\":[{\"Key\":1,\"Value\":[{\"Faction\":0,\"$type\":\"PvZCards.Quests.QuestConstraints.FactionConstraintData\"},{\"Query\":{\"$type\":\"PvZCards.Engine.Queries.FighterQuery\"},\"Name\":\"Fighter\",\"$type\":\"PvZCards.Quests.QuestConstraints.GenericQueryConstraintData\"},{\"Query\":{\"TerrainType\":\"PvZCards.Engine.Components.WaterTerrain\",\"$type\":\"PvZCards.Engine.Queries.OnTerrainQuery\"},\"Name\":\"On Water\",\"$type\":\"PvZCards.Quests.QuestConstraints.GenericQueryConstraintData\"},{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"}]}]}"
+}

@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_Citron_3",
+  "m_Script": "{\"QuestId\":\"H_Citron_3\",\"GoalAmt\":3,\"RewardTiers\":[10],\"RelevantFactions\":0,\"Title\":\"HERO_QUEST_CITRON_3_TITLE\",\"Description\":\"HERO_QUEST_CITRON_3_DESC\",\"Trigger\":0,\"Incrementer\":0,\"Constraints\":[{\"Key\":1,\"Value\":[{\"Faction\":0,\"$type\":\"PvZCards.Quests.QuestConstraints.FactionConstraintData\"},{\"ComponentType\":\"PvZCards.Engine.Components.Teamup\",\"Name\":\"Teamup\",\"$type\":\"PvZCards.Quests.QuestConstraints.HasComponentConstraintData\"},{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"}]}]}"
+}

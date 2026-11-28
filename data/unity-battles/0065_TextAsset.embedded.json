@@ -1,0 +1,43 @@
+[
+  {
+    "QuestId": "H_HugeGiganticus_4",
+    "GoalAmt": 1,
+    "RewardTiers": [],
+    "RelevantFactions": 1,
+    "Title": "HERO_QUEST_HUGEGIGANTICUS_4_TITLE",
+    "Description": "HERO_QUEST_HUGEGIGANTICUS_4_DESC",
+    "Trigger": 20,
+    "Incrementer": 5,
+    "Constraints": [
+      {
+        "Key": 1,
+        "Value": [
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          },
+          {
+            "ComponentType": "PvZCards.Engine.Components.Superpower",
+            "Name": "Superpower (includes Signature)",
+            "$type": "PvZCards.Quests.QuestConstraints.HasComponentConstraintData"
+          }
+        ]
+      },
+      {
+        "Key": 0,
+        "Value": [
+          {
+            "Exclude": false,
+            "CardEntry": {
+              "Faction": 1,
+              "CardGuid": 498,
+              "Guid": "Brain Silo",
+              "NumCopies": 1
+            },
+            "$type": "PvZCards.Quests.QuestConstraints.CardIdConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

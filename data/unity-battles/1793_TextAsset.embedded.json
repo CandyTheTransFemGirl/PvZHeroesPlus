@@ -1,0 +1,41 @@
+[
+  {
+    "QuestId": "H_Gargantuar_2",
+    "GoalAmt": 2,
+    "RewardTiers": [
+      0
+    ],
+    "RelevantFactions": 1,
+    "Title": "HERO_QUEST_THESMASH_2_TITLE",
+    "Description": "HERO_QUEST_THESMASH_2_DESC",
+    "Trigger": 0,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 1,
+        "Value": [
+          {
+            "Faction": 1,
+            "$type": "PvZCards.Quests.QuestConstraints.FactionConstraintData"
+          },
+          {
+            "SunCost": 4,
+            "Operator": 2,
+            "$type": "PvZCards.Quests.QuestConstraints.SunCountConstraintData"
+          },
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          },
+          {
+            "Query": {
+              "$type": "PvZCards.Engine.Queries.FighterQuery"
+            },
+            "Name": "Fighter",
+            "$type": "PvZCards.Quests.QuestConstraints.GenericQueryConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

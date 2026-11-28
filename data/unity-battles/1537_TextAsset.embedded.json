@@ -1,0 +1,29 @@
+[
+  {
+    "QuestId": "H_Chomper_3",
+    "GoalAmt": 6,
+    "RewardTiers": [
+      10
+    ],
+    "RelevantFactions": 0,
+    "Title": "HERO_QUEST_CHOMPZILLA_3_TITLE",
+    "Description": "HERO_QUEST_CHOMPZILLA_3_DESC",
+    "Trigger": 8,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 0,
+        "Value": [
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          },
+          {
+            "Faction": 0,
+            "$type": "PvZCards.Quests.QuestConstraints.FactionConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

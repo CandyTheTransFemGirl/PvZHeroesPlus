@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_ZMech_7",
+  "m_Script": "{\"QuestId\":\"H_ZMech_7\",\"GoalAmt\":5,\"RewardTiers\":[10],\"RelevantFactions\":1,\"Title\":\"HERO_QUEST_ZMECH_7_TITLE\",\"Description\":\"HERO_QUEST_ZMECH_7_DESC\",\"Trigger\":0,\"Incrementer\":0,\"Constraints\":[{\"Key\":1,\"Value\":[{\"Exclude\":false,\"CardEntry\":{\"Faction\":1,\"CardGuid\":4,\"Guid\":\"6d77251a-5596-4d56-83eb-4e775c0bc56c\",\"NumCopies\":1},\"$type\":\"PvZCards.Quests.QuestConstraints.CardIdConstraintData\"},{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"},{\"Query\":{\"Query\":{\"$type\":\"PvZCards.Engine.Queries.InUnopposedLaneQuery\"},\"$type\":\"PvZCards.Engine.Queries.NotQuery\"},\"Name\":\"Opposed In Lane\",\"$type\":\"PvZCards.Quests.QuestConstraints.GenericQueryConstraintData\"}]}]}"
+}

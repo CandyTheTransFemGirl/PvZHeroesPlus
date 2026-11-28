@@ -1,0 +1,2367 @@
+[
+  {
+    "CategoryDefaults": [
+      {
+        "Category": 1,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": 1.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "Category": 2,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -3.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "Category": 3,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "Category": 6,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": 6.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "Category": 5,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": 24.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      }
+    ],
+    "LocalNoteEntries": [
+      {
+        "NoteId": "SS",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": 4.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "SS",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -24.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "SL",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": 4.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "SL",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -24.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "CC",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "CC",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "CH",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "CH",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "CI",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "CI",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "GK",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "GK",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "GS",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "GS",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "NC",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "NC",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "RO",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "RO",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "SF",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "SF",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "SP",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "SP",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "WK",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "WK",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "BF",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "BF",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "EB",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "EB",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "IM",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "IM",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "IF",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "IF",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "NE",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "NE",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "PB",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "PB",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "RB",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "RB",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "SB",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "SB",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "TS",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "TS",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "ZM",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "ZM",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "Quest_Option_1",
+        "Category": 3,
+        "GatsKey": "",
+        "TextLocKey": "NOTIFICATION_QUEST_1",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "Quest_Option_2",
+        "Category": 3,
+        "GatsKey": "",
+        "TextLocKey": "NOTIFICATION_QUEST_2",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "Quest_Option_3",
+        "Category": 3,
+        "GatsKey": "",
+        "TextLocKey": "NOTIFICATION_QUEST_3",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "Reactivation",
+        "Category": 6,
+        "GatsKey": "",
+        "TextLocKey": "NOTIFICATION_REMINDER_2",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "Initial_Install",
+        "Category": 5,
+        "GatsKey": "",
+        "TextLocKey": "NOTIFICATION_REMINDER",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "Reactivation_2",
+        "Category": 7,
+        "GatsKey": "",
+        "TextLocKey": "NOTIFICATION_REMINDER_3",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": 216.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ6GS",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ6CI",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ6RO",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ6GK",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ6CC",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ6NC",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ6SF",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ6SP",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ6CH",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ6WK",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ6SB",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ6ZM",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ6BF",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ6IM",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ6NE",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ6PB",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ6EB",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ6TS",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ6RB",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ6IF",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ10GS",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ10CI",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ10RO",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ10GK",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ10CC",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ10NC",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ10SF",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ10SP",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ10CH",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ10WK",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ10SB",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ10ZM",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ10BF",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ10IM",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ10NE",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ10PB",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ10EB",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ10TS",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ10RB",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ10IF",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ6GS",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -6.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ6CI",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -6.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ6RO",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -6.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ6GK",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -6.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ6CC",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -6.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ6NC",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -6.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ6SF",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -6.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ6SP",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -6.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ6CH",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -6.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ6WK",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -6.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ6SB",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -6.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ6ZM",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -6.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ6BF",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -6.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ6IM",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -6.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ6NE",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -6.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ6PB",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -6.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ6EB",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -6.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ6TS",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -6.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ6RB",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -6.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ6IF",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -6.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ10GS",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -12.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ10CI",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -12.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ10RO",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -12.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ10GK",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -12.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ10CC",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -12.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ10NC",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -12.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ10SF",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -12.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ10SP",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -12.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ10CH",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -12.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ10WK",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -12.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ10SB",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -12.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ10ZM",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -12.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ10BF",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -12.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ10IM",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -12.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ10NE",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -12.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ10PB",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -12.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ10EB",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -12.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ10TS",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -12.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ10RB",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -12.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "HQ10IF",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -12.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "Gem1",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "Gem1",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -12.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "Gem2",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "Gem2",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -12.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "H_BF",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "H_CC",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "H_CH",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "H_CI",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "H_EB",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "H_GK",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "H_GS",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "H_IF",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "H_IM",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "H_NE",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "H_NC",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "H_PB",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "H_RO",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "H_RB",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "H_SF",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "H_SB",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "H_SP",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "H_TS",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "H_WK",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "H_ZM",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "LIMITED1",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "LIMITED2",
+        "Category": 1,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": false,
+        "SchedulingDetails": {
+          "FireTime": 0.0,
+          "DelayTime": 0.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "H_BF",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -1.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "H_CC",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -1.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "H_CH",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -1.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "H_CI",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -1.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "H_EB",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -1.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "H_GK",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -1.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "H_GS",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -1.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "H_IF",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -1.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "H_IM",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -1.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "H_NE",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -1.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "H_NC",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -1.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "H_PB",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -1.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "H_RO",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -1.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "H_RB",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -1.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "H_SF",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -1.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "H_SB",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -1.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "H_SP",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -1.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "H_TS",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -1.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "H_WK",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -1.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "H_ZM",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -1.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "LIMITED1",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -1.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      },
+      {
+        "NoteId": "LIMITED2",
+        "Category": 2,
+        "GatsKey": "",
+        "TextLocKey": "fromStore",
+        "OverrideDefaults": true,
+        "SchedulingDetails": {
+          "FireTime": -1.0,
+          "DelayTime": -1.0,
+          "Retry": false,
+          "RetryDelayTime": 0.0
+        }
+      }
+    ]
+  }
+]

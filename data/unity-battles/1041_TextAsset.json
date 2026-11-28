@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_Citron_8",
+  "m_Script": "{\"QuestId\":\"H_Citron_8\",\"GoalAmt\":1,\"RewardTiers\":[0],\"RelevantFactions\":0,\"Title\":\"HERO_QUEST_CITRON_8_TITLE\",\"Description\":\"HERO_QUEST_CITRON_8_DESC\",\"Trigger\":20,\"Incrementer\":5,\"Constraints\":[{\"Key\":0,\"Value\":[{\"Exclude\":false,\"CardEntry\":{\"Faction\":2,\"CardGuid\":76,\"Guid\":\"b8299cd4-ab57-4484-8dd7-9b5c0a61a0bd\",\"NumCopies\":1},\"$type\":\"PvZCards.Quests.QuestConstraints.CardIdConstraintData\"}]}]}"
+}

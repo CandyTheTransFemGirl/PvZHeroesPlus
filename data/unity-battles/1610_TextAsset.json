@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_Impfinity_8",
+  "m_Script": "{\"QuestId\":\"H_Impfinity_8\",\"GoalAmt\":1,\"RewardTiers\":[0],\"RelevantFactions\":1,\"Title\":\"HERO_QUEST_IMPFINITY_8_TITLE\",\"Description\":\"HERO_QUEST_IMPFINITY_8_DESC\",\"Trigger\":20,\"Incrementer\":5,\"Constraints\":[{\"Key\":0,\"Value\":[{\"Exclude\":false,\"CardEntry\":{\"Faction\":2,\"CardGuid\":241,\"Guid\":\"1f60d02d-bd76-4f25-8c54-1d66808bd28a\",\"NumCopies\":1},\"$type\":\"PvZCards.Quests.QuestConstraints.CardIdConstraintData\"}]}]}"
+}

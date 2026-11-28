@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_Rose_4",
+  "m_Script": "{\"QuestId\":\"H_Rose_4\",\"GoalAmt\":1,\"RewardTiers\":[],\"RelevantFactions\":0,\"Title\":\"HERO_QUEST_ROSE_4_TITLE\",\"Description\":\"HERO_QUEST_ROSE_4_DESC\",\"Trigger\":20,\"Incrementer\":5,\"Constraints\":[{\"Key\":0,\"Value\":[{\"Exclude\":false,\"CardEntry\":{\"Faction\":2,\"CardGuid\":140,\"Guid\":\"96789300-5280-486d-a5ea-007de33d15f4\",\"NumCopies\":1},\"$type\":\"PvZCards.Quests.QuestConstraints.CardIdConstraintData\"}]}]}"
+}

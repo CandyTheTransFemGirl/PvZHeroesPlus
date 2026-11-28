@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_NightCap_4",
+  "m_Script": "{\"QuestId\":\"H_NightCap_4\",\"GoalAmt\":1,\"RewardTiers\":[],\"RelevantFactions\":0,\"Title\":\"HERO_QUEST_NIGHTCAP_4_TITLE\",\"Description\":\"HERO_QUEST_NIGHTCAP_4_DESC\",\"Trigger\":20,\"Incrementer\":5,\"Constraints\":[{\"Key\":0,\"Value\":[{\"Exclude\":false,\"CardEntry\":{\"Faction\":2,\"CardGuid\":98,\"Guid\":\"75f7fdda-1d3e-4b8f-8ffb-4db6c72c7533\",\"NumCopies\":1},\"$type\":\"PvZCards.Quests.QuestConstraints.CardIdConstraintData\"}]}]}"
+}

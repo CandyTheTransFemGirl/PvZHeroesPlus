@@ -1,0 +1,4 @@
+{
+  "m_Name": "F_UnlockZombieHQ",
+  "m_Script": "{\"QuestId\":\"F_UnlockZombieHQ\",\"Title\":\"QUEST_F_UNLOCK_ZOMBIE_HQ_TITLE\",\"Description\":\"QUEST_F_UNLOCK_ZOMBIE_HQ_DESCRIPTION\",\"RewardTiers\":[12],\"RelevantFactions\":1,\"QuestEvents\":[{\"GamesPlayedToFulfill\":4,\"QuestId\":\"F_UnlockZombieHQ\",\"EventId\":\"FeatureUnlock\",\"$type\":\"PvZCards.Quests.FeatureUnlockQuestEventConfig\"}]}"
+}

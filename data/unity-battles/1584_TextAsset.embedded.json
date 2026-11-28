@@ -1,0 +1,31 @@
+[
+  {
+    "QuestId": "H_Cyborg_8",
+    "GoalAmt": 1,
+    "RewardTiers": [
+      0
+    ],
+    "RelevantFactions": 1,
+    "Title": "HERO_QUEST_RUSTBOLT_8_TITLE",
+    "Description": "HERO_QUEST_RUSTBOLT_8_DESC",
+    "Trigger": 20,
+    "Incrementer": 5,
+    "Constraints": [
+      {
+        "Key": 0,
+        "Value": [
+          {
+            "Exclude": false,
+            "CardEntry": {
+              "Faction": 2,
+              "CardGuid": 187,
+              "Guid": "6a10c22c-b7a3-4756-bdfa-b5f608a58c6c",
+              "NumCopies": 1
+            },
+            "$type": "PvZCards.Quests.QuestConstraints.CardIdConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

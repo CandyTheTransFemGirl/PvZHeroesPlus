@@ -1,0 +1,31 @@
+[
+  {
+    "QuestId": "H_Scortchwood_8",
+    "GoalAmt": 1,
+    "RewardTiers": [
+      0
+    ],
+    "RelevantFactions": 0,
+    "Title": "HERO_QUEST_CAPTAINCOMBUSTIBLE_8_TITLE",
+    "Description": "HERO_QUEST_CAPTAINCOMBUSTIBLE_8_DESC",
+    "Trigger": 20,
+    "Incrementer": 5,
+    "Constraints": [
+      {
+        "Key": 0,
+        "Value": [
+          {
+            "Exclude": false,
+            "CardEntry": {
+              "Faction": 2,
+              "CardGuid": 120,
+              "Guid": "9fd8f05f-d64c-4d7d-ab74-f483a650ce7a",
+              "NumCopies": 1
+            },
+            "$type": "PvZCards.Quests.QuestConstraints.CardIdConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

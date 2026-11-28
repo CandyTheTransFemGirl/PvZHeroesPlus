@@ -1,0 +1,126 @@
+[
+  [
+    {
+      "Id": "H_CptBrainz_1",
+      "Rewards": {
+        "gems": 15,
+        "silver": 0,
+        "sparks": 0,
+        "pack": [],
+        "cardId": null
+      },
+      "OverviewLocKey": "HERO_QUEST_SUPERBRAINZ_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    },
+    {
+      "Id": "H_CptBrainz_2",
+      "Rewards": {
+        "gems": 15,
+        "silver": 0,
+        "sparks": 0,
+        "pack": [],
+        "cardId": null
+      },
+      "OverviewLocKey": "HERO_QUEST_SUPERBRAINZ_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    },
+    {
+      "Id": "H_CptBrainz_3",
+      "Rewards": {
+        "gems": 0,
+        "silver": 0,
+        "sparks": 50,
+        "pack": [],
+        "cardId": null
+      },
+      "OverviewLocKey": "HERO_QUEST_SUPERBRAINZ_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    },
+    {
+      "Id": "H_CptBrainz_4",
+      "Rewards": {
+        "gems": 0,
+        "silver": 0,
+        "sparks": 0,
+        "pack": [],
+        "cardId": 238
+      },
+      "OverviewLocKey": "HERO_QUEST_SUPERBRAINZ_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    },
+    {
+      "Id": "H_CptBrainz_5",
+      "Rewards": {
+        "gems": 15,
+        "silver": 0,
+        "sparks": 0,
+        "pack": [],
+        "cardId": null
+      },
+      "OverviewLocKey": "HERO_QUEST_SUPERBRAINZ_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    },
+    {
+      "Id": "H_CptBrainz_6",
+      "Rewards": {
+        "gems": 15,
+        "silver": 0,
+        "sparks": 0,
+        "pack": [],
+        "cardId": null
+      },
+      "OverviewLocKey": "HERO_QUEST_SUPERBRAINZ_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    },
+    {
+      "Id": "H_CptBrainz_7",
+      "Rewards": {
+        "gems": 0,
+        "silver": 0,
+        "sparks": 250,
+        "pack": [],
+        "cardId": null
+      },
+      "OverviewLocKey": "HERO_QUEST_SUPERBRAINZ_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    },
+    {
+      "Id": "H_CptBrainz_8",
+      "Rewards": {
+        "gems": 15,
+        "silver": 0,
+        "sparks": 0,
+        "pack": [],
+        "cardId": null
+      },
+      "OverviewLocKey": "HERO_QUEST_SUPERBRAINZ_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    },
+    {
+      "Id": "H_CptBrainz_9",
+      "Rewards": {
+        "gems": 0,
+        "silver": 0,
+        "sparks": 200,
+        "pack": [],
+        "cardId": null
+      },
+      "OverviewLocKey": "HERO_QUEST_SUPERBRAINZ_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    },
+    {
+      "Id": "H_CptBrainz_10",
+      "Rewards": {
+        "gems": 0,
+        "silver": 0,
+        "sparks": 0,
+        "pack": [
+          "DoomAndBloom_SuperBrainz"
+        ],
+        "cardId": null
+      },
+      "OverviewLocKey": "HERO_QUEST_SUPERBRAINZ_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    }
+  ]
+]

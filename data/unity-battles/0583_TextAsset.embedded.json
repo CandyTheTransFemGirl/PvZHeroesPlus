@@ -1,0 +1,45 @@
+[
+  {
+    "QuestId": "H_NightCap_5",
+    "GoalAmt": 1,
+    "RewardTiers": [
+      0
+    ],
+    "RelevantFactions": 0,
+    "Title": "HERO_QUEST_NIGHTCAP_5_TITLE",
+    "Description": "HERO_QUEST_NIGHTCAP_5_DESC",
+    "Trigger": 3,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 1,
+        "Value": [
+          {
+            "Attack": 6,
+            "Operator": 2,
+            "$type": "PvZCards.Quests.QuestConstraints.AttackConstraintData"
+          },
+          {
+            "Exclude": false,
+            "CardEntry": {
+              "Faction": 0,
+              "CardGuid": 98,
+              "Guid": "75f7fdda-1d3e-4b8f-8ffb-4db6c72c7533",
+              "NumCopies": 1
+            },
+            "$type": "PvZCards.Quests.QuestConstraints.CardIdConstraintData"
+          }
+        ]
+      },
+      {
+        "Key": 0,
+        "Value": [
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

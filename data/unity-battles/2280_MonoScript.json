@@ -1,0 +1,25 @@
+{
+  "m_Name": "TitleUpdateNarrativeScriptableObject",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 95,
+    "bytes[1]": 4,
+    "bytes[2]": 201,
+    "bytes[3]": 46,
+    "bytes[4]": 62,
+    "bytes[5]": 80,
+    "bytes[6]": 179,
+    "bytes[7]": 62,
+    "bytes[8]": 129,
+    "bytes[9]": 239,
+    "bytes[10]": 139,
+    "bytes[11]": 114,
+    "bytes[12]": 170,
+    "bytes[13]": 125,
+    "bytes[14]": 209,
+    "bytes[15]": 224
+  },
+  "m_ClassName": "TitleUpdateNarrativeScriptableObject",
+  "m_Namespace": "PvZCards.LandingScreen",
+  "m_AssemblyName": "Assembly-CSharp"
+}

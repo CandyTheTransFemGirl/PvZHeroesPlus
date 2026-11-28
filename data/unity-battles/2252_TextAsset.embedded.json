@@ -1,0 +1,45 @@
+[
+  {
+    "QuestId": "H_HugeGiganticus_8",
+    "GoalAmt": 1,
+    "RewardTiers": [
+      0
+    ],
+    "RelevantFactions": 1,
+    "Title": "HERO_QUEST_HUGEGIGANTICUS_8_TITLE",
+    "Description": "HERO_QUEST_HUGEGIGANTICUS_8_DESC",
+    "Trigger": 20,
+    "Incrementer": 5,
+    "Constraints": [
+      {
+        "Key": 1,
+        "Value": [
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          },
+          {
+            "ComponentType": "PvZCards.Engine.Components.Superpower",
+            "Name": "Superpower (includes Signature)",
+            "$type": "PvZCards.Quests.QuestConstraints.HasComponentConstraintData"
+          }
+        ]
+      },
+      {
+        "Key": 0,
+        "Value": [
+          {
+            "Exclude": false,
+            "CardEntry": {
+              "Faction": 1,
+              "CardGuid": 540,
+              "Guid": "Cosmic Imp",
+              "NumCopies": 1
+            },
+            "$type": "PvZCards.Quests.QuestConstraints.CardIdConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_Gargantuar_7",
+  "m_Script": "{\"QuestId\":\"H_Gargantuar_7\",\"GoalAmt\":3,\"RewardTiers\":[10],\"RelevantFactions\":1,\"Title\":\"HERO_QUEST_THESMASH_7_TITLE\",\"Description\":\"HERO_QUEST_THESMASH_7_DESC\",\"Trigger\":16,\"Incrementer\":0,\"Constraints\":[{\"Key\":1,\"Value\":[{\"Faction\":1,\"$type\":\"PvZCards.Quests.QuestConstraints.FactionConstraintData\"},{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"}]}]}"
+}

@@ -1,0 +1,33 @@
+[
+  {
+    "QuestId": "R_Play5Squashevent",
+    "GoalAmt": 5,
+    "RewardTiers": [
+      0
+    ],
+    "RelevantFactions": 0,
+    "Title": "QUEST_PLAY_5_SQUASH_EVENT_TITLE",
+    "Description": "QUEST_PLAY_5_SQUASH_EVENT_DESCRIPTION",
+    "Trigger": 0,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 1,
+        "Value": [
+          {
+            "SubType": 32,
+            "$type": "PvZCards.Quests.QuestConstraints.SubtypeConstraintData"
+          },
+          {
+            "Faction": 0,
+            "$type": "PvZCards.Quests.QuestConstraints.FactionConstraintData"
+          },
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

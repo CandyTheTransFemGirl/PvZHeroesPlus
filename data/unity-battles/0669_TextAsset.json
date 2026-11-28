@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_BetaCarrotina_4",
+  "m_Script": "{\"QuestId\":\"H_BetaCarrotina_4\",\"GoalAmt\":1,\"RewardTiers\":[],\"RelevantFactions\":0,\"Title\":\"HERO_QUEST_BETACARROTINA_4_TITLE\",\"Description\":\"HERO_QUEST_BETACARROTINA_4_DESC\",\"Trigger\":20,\"Incrementer\":5,\"Constraints\":[{\"Key\":1,\"Value\":[{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"},{\"ComponentType\":\"PvZCards.Engine.Components.Superpower\",\"Name\":\"Superpower (includes Signature)\",\"$type\":\"PvZCards.Quests.QuestConstraints.HasComponentConstraintData\"}]},{\"Key\":0,\"Value\":[{\"Exclude\":false,\"CardEntry\":{\"Faction\":0,\"CardGuid\":417,\"Guid\":\"Gravitational Pull\",\"NumCopies\":1},\"$type\":\"PvZCards.Quests.QuestConstraints.CardIdConstraintData\"}]}]}"
+}

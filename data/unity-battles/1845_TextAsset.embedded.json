@@ -1,0 +1,35 @@
+[
+  {
+    "QuestId": "H_WallKnight_6",
+    "GoalAmt": 6,
+    "RewardTiers": [
+      0
+    ],
+    "RelevantFactions": 0,
+    "Title": "HERO_QUEST_WALLKNIGHT_6_TITLE",
+    "Description": "HERO_QUEST_WALLKNIGHT_6_DESC",
+    "Trigger": 3,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 0,
+        "Value": [
+          {
+            "Exclude": false,
+            "CardEntry": {
+              "Faction": 2,
+              "CardGuid": 92,
+              "Guid": "00f8f7f7-47ed-435e-91cf-1bccf134d528",
+              "NumCopies": 1
+            },
+            "$type": "PvZCards.Quests.QuestConstraints.CardIdConstraintData"
+          },
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,45 @@
+[
+  {
+    "QuestId": "H_ZMech_5",
+    "GoalAmt": 1,
+    "RewardTiers": [
+      0
+    ],
+    "RelevantFactions": 1,
+    "Title": "HERO_QUEST_ZMECH_5_TITLE",
+    "Description": "HERO_QUEST_ZMECH_5_DESC",
+    "Trigger": 3,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 1,
+        "Value": [
+          {
+            "Exclude": false,
+            "CardEntry": {
+              "Faction": 2,
+              "CardGuid": 186,
+              "Guid": "c5355f21-cee7-4c06-9104-48c50f082e42",
+              "NumCopies": 1
+            },
+            "$type": "PvZCards.Quests.QuestConstraints.CardIdConstraintData"
+          },
+          {
+            "Attack": 5,
+            "Operator": 2,
+            "$type": "PvZCards.Quests.QuestConstraints.AttackConstraintData"
+          }
+        ]
+      },
+      {
+        "Key": 0,
+        "Value": [
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

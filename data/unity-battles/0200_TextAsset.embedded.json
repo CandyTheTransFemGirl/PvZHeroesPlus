@@ -1,0 +1,43 @@
+[
+  {
+    "QuestId": "H_Impfinity_5",
+    "GoalAmt": 8,
+    "RewardTiers": [
+      0
+    ],
+    "RelevantFactions": 1,
+    "Title": "HERO_QUEST_IMPFINITY_5_TITLE",
+    "Description": "HERO_QUEST_IMPFINITY_5_DESC",
+    "Trigger": 1,
+    "Incrementer": 1,
+    "Constraints": [
+      {
+        "Key": 1,
+        "Value": [
+          {
+            "Faction": 0,
+            "$type": "PvZCards.Quests.QuestConstraints.FactionConstraintData"
+          }
+        ]
+      },
+      {
+        "Key": 0,
+        "Value": [
+          {
+            "Faction": 1,
+            "$type": "PvZCards.Quests.QuestConstraints.FactionConstraintData"
+          },
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          },
+          {
+            "ComponentType": "PvZCards.Engine.Components.Strikethrough",
+            "Name": "Strikethrough",
+            "$type": "PvZCards.Quests.QuestConstraints.HasComponentConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "QuestId": "F_UnlockPlantHero2",
+    "Title": "QUEST_F_UNLOCK_PLANT_HERO_2_TITLE",
+    "Description": "QFU_PLANT_HERO_2_DESCRIPTION",
+    "RewardTiers": [
+      8
+    ],
+    "RelevantFactions": 0,
+    "QuestEvents": [
+      {
+        "GamesPlayedToFulfill": 1,
+        "QuestId": "F_UnlockPlantHero2",
+        "EventId": "FeatureUnlock",
+        "$type": "PvZCards.Quests.FeatureUnlockQuestEventConfig"
+      }
+    ]
+  }
+]

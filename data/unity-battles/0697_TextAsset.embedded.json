@@ -1,0 +1,126 @@
+[
+  [
+    {
+      "Id": "H_Rose_1",
+      "Rewards": {
+        "gems": 10,
+        "silver": 0,
+        "sparks": 0,
+        "pack": [],
+        "cardId": 280
+      },
+      "OverviewLocKey": "HERO_QUEST_ROSE_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    },
+    {
+      "Id": "H_Rose_2",
+      "Rewards": {
+        "gems": 15,
+        "silver": 0,
+        "sparks": 0,
+        "pack": [],
+        "cardId": 280
+      },
+      "OverviewLocKey": "HERO_QUEST_ROSE_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    },
+    {
+      "Id": "H_Rose_3",
+      "Rewards": {
+        "gems": 0,
+        "silver": 0,
+        "sparks": 50,
+        "pack": [],
+        "cardId": null
+      },
+      "OverviewLocKey": "HERO_QUEST_ROSE_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    },
+    {
+      "Id": "H_Rose_4",
+      "Rewards": {
+        "gems": 0,
+        "silver": 0,
+        "sparks": 0,
+        "pack": [],
+        "cardId": 128
+      },
+      "OverviewLocKey": "HERO_QUEST_ROSE_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    },
+    {
+      "Id": "H_Rose_5",
+      "Rewards": {
+        "gems": 20,
+        "silver": 0,
+        "sparks": 0,
+        "pack": [],
+        "cardId": null
+      },
+      "OverviewLocKey": "HERO_QUEST_ROSE_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    },
+    {
+      "Id": "H_Rose_6",
+      "Rewards": {
+        "gems": 25,
+        "silver": 0,
+        "sparks": 0,
+        "pack": [],
+        "cardId": null
+      },
+      "OverviewLocKey": "HERO_QUEST_ROSE_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    },
+    {
+      "Id": "H_Rose_7",
+      "Rewards": {
+        "gems": 0,
+        "silver": 0,
+        "sparks": 240,
+        "pack": [],
+        "cardId": null
+      },
+      "OverviewLocKey": "HERO_QUEST_ROSE_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    },
+    {
+      "Id": "H_Rose_8",
+      "Rewards": {
+        "gems": 0,
+        "silver": 0,
+        "sparks": 0,
+        "pack": [],
+        "cardId": 134
+      },
+      "OverviewLocKey": "HERO_QUEST_ROSE_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    },
+    {
+      "Id": "H_Rose_9",
+      "Rewards": {
+        "gems": 0,
+        "silver": 0,
+        "sparks": 200,
+        "pack": [],
+        "cardId": null
+      },
+      "OverviewLocKey": "HERO_QUEST_ROSE_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    },
+    {
+      "Id": "H_Rose_10",
+      "Rewards": {
+        "gems": 0,
+        "silver": 0,
+        "sparks": 0,
+        "pack": [
+          "DoomAndBloom_Rose"
+        ],
+        "cardId": null
+      },
+      "OverviewLocKey": "HERO_QUEST_ROSE_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    }
+  ]
+]

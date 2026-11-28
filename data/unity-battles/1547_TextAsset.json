@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_BrainFreeze_3",
+  "m_Script": "{\"QuestId\":\"H_BrainFreeze_3\",\"GoalAmt\":4,\"RewardTiers\":[10],\"RelevantFactions\":1,\"Title\":\"HERO_QUEST_BRAINFREEZE_3_TITLE\",\"Description\":\"HERO_QUEST_BRAINFREEZE_3_DESC\",\"Trigger\":3,\"Incrementer\":0,\"Constraints\":[{\"Key\":0,\"Value\":[{\"Exclude\":false,\"CardEntry\":{\"Faction\":2,\"CardGuid\":208,\"Guid\":\"0ceb92dd-2a98-47ec-be7e-59174caf3d2b\",\"NumCopies\":1},\"$type\":\"PvZCards.Quests.QuestConstraints.CardIdConstraintData\"},{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"}]},{\"Key\":1,\"Value\":[{\"Faction\":1,\"$type\":\"PvZCards.Quests.QuestConstraints.FactionConstraintData\"}]}]}"
+}

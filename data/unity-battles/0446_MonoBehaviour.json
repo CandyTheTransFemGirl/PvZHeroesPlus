@@ -1,0 +1,13 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 8307767811648503074
+  },
+  "m_Name": "TitleUpdateNarrativeConfig",
+  "NarrativeName": "Set2_Intro"
+}

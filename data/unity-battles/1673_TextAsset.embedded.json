@@ -1,0 +1,29 @@
+[
+  {
+    "QuestId": "H_Cyborg_4",
+    "GoalAmt": 1,
+    "RewardTiers": [],
+    "RelevantFactions": 1,
+    "Title": "HERO_QUEST_RUSTBOLT_4_TITLE",
+    "Description": "HERO_QUEST_RUSTBOLT_4_DESC",
+    "Trigger": 20,
+    "Incrementer": 5,
+    "Constraints": [
+      {
+        "Key": 0,
+        "Value": [
+          {
+            "Exclude": false,
+            "CardEntry": {
+              "Faction": 2,
+              "CardGuid": 175,
+              "Guid": "9d127a5d-f8bb-4b6a-a143-19aab4e6c013",
+              "NumCopies": 1
+            },
+            "$type": "PvZCards.Quests.QuestConstraints.CardIdConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

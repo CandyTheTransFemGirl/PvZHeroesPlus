@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_Spudow_4",
+  "m_Script": "{\"QuestId\":\"H_Spudow_4\",\"GoalAmt\":1,\"RewardTiers\":[],\"RelevantFactions\":0,\"Title\":\"HERO_QUEST_SPUDOW_4_TITLE\",\"Description\":\"HERO_QUEST_SPUDOW_4_DESC\",\"Trigger\":20,\"Incrementer\":5,\"Constraints\":[{\"Key\":0,\"Value\":[{\"Exclude\":false,\"CardEntry\":{\"Faction\":2,\"CardGuid\":84,\"Guid\":\"38fa5de6-cde9-4de7-9c46-7882bf25182b\",\"NumCopies\":1},\"$type\":\"PvZCards.Quests.QuestConstraints.CardIdConstraintData\"}]}]}"
+}

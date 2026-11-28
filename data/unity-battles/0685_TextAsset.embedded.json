@@ -1,0 +1,31 @@
+[
+  {
+    "QuestId": "L_WinAsSolar",
+    "GoalAmt": 1,
+    "RewardTiers": [
+      0
+    ],
+    "RelevantFactions": 0,
+    "Title": "QUEST_WIN_AS_SOLAR_TITLE",
+    "Description": "QUEST_WIN_AS_SOLAR_DESCRIPTION",
+    "Trigger": 22,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 4,
+        "Value": [
+          {
+            "Hero": {
+              "HeroId": "Sunflower"
+            },
+            "$type": "PvZCards.Quests.QuestConstraints.SelectedHeroConstraintData"
+          },
+          {
+            "IsLocalPlayer": false,
+            "$type": "PvZCards.Quests.QuestConstraints.TargetIsLocalPlayerConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

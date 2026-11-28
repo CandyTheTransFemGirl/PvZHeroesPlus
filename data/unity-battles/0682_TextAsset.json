@@ -1,0 +1,4 @@
+{
+  "m_Name": "R_10Mushrooms",
+  "m_Script": "{\"QuestId\":\"R_10Mushrooms\",\"GoalAmt\":10,\"RewardTiers\":[0],\"RelevantFactions\":0,\"Title\":\"QUEST_PLAY_10_MUSHROOM_TITLE\",\"Description\":\"QUEST_PLAY_10_MUSHROOM_DESCRIPTION\",\"Trigger\":0,\"Incrementer\":0,\"Constraints\":[{\"Key\":1,\"Value\":[{\"SubType\":4,\"$type\":\"PvZCards.Quests.QuestConstraints.SubtypeConstraintData\"},{\"Faction\":0,\"$type\":\"PvZCards.Quests.QuestConstraints.FactionConstraintData\"},{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"}]}]}"
+}

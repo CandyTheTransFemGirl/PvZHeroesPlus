@@ -1,0 +1,4 @@
+{
+  "m_Name": "R_30Imps",
+  "m_Script": "{\"QuestId\":\"R_30Imps\",\"GoalAmt\":30,\"RewardTiers\":[4],\"RelevantFactions\":1,\"Title\":\"QUEST_HEROES_ELITE_TITLE\",\"Description\":\"QUEST_PLAY_30_IMP_DESCRIPTION\",\"Trigger\":0,\"Incrementer\":0,\"Constraints\":[{\"Key\":1,\"Value\":[{\"SubType\":9,\"$type\":\"PvZCards.Quests.QuestConstraints.SubtypeConstraintData\"},{\"Faction\":1,\"$type\":\"PvZCards.Quests.QuestConstraints.FactionConstraintData\"},{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"}]}]}"
+}

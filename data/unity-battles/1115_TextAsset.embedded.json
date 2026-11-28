@@ -1,0 +1,45 @@
+[
+  {
+    "QuestId": "H_Witch_3",
+    "GoalAmt": 1,
+    "RewardTiers": [
+      10
+    ],
+    "RelevantFactions": 1,
+    "Title": "HERO_QUEST_IMMORTICIA_3_TITLE",
+    "Description": "HERO_QUEST_IMMORTICIA_3_DESC",
+    "Trigger": 3,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 1,
+        "Value": [
+          {
+            "Exclude": false,
+            "CardEntry": {
+              "Faction": 2,
+              "CardGuid": 168,
+              "Guid": "2046244f-4138-4f18-99b4-b53d55795579",
+              "NumCopies": 1
+            },
+            "$type": "PvZCards.Quests.QuestConstraints.CardIdConstraintData"
+          },
+          {
+            "Attack": 3,
+            "Operator": 2,
+            "$type": "PvZCards.Quests.QuestConstraints.AttackConstraintData"
+          }
+        ]
+      },
+      {
+        "Key": 0,
+        "Value": [
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

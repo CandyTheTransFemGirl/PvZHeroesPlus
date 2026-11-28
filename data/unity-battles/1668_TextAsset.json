@@ -1,0 +1,4 @@
+{
+  "m_Name": "R_Recycle3Cards",
+  "m_Script": "{\"QuestId\":\"R_Recycle3Cards\",\"GoalAmt\":3,\"RewardTiers\":[1],\"RelevantFactions\":2,\"Title\":\"QUEST_CRAFTING_RECYCLE_3_TITLE\",\"Description\":\"QUEST_CRAFTING_RECYCLE_3_DESCRIPTION\",\"Trigger\":23,\"Incrementer\":5,\"Constraints\":{}}"
+}

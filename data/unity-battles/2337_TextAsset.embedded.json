@@ -1,0 +1,45 @@
+[
+  {
+    "QuestId": "H_Sunflower_9",
+    "GoalAmt": 1,
+    "RewardTiers": [
+      10
+    ],
+    "RelevantFactions": 0,
+    "Title": "HERO_QUEST_SOLARFLARE_9_TITLE",
+    "Description": "HERO_QUEST_SOLARFLARE_9_DESC",
+    "Trigger": 3,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 1,
+        "Value": [
+          {
+            "Exclude": false,
+            "CardEntry": {
+              "Faction": 2,
+              "CardGuid": 161,
+              "Guid": "20d61ef9-56f4-4c34-b37b-116d023956bf",
+              "NumCopies": 1
+            },
+            "$type": "PvZCards.Quests.QuestConstraints.CardIdConstraintData"
+          },
+          {
+            "Attack": 9,
+            "Operator": 2,
+            "$type": "PvZCards.Quests.QuestConstraints.AttackConstraintData"
+          }
+        ]
+      },
+      {
+        "Key": 0,
+        "Value": [
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

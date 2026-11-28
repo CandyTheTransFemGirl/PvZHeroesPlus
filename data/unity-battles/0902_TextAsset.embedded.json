@@ -1,0 +1,15 @@
+[
+  {
+    "QuestId": "R_Craft_1_Card_event",
+    "GoalAmt": 1,
+    "RewardTiers": [
+      0
+    ],
+    "RelevantFactions": 2,
+    "Title": "QUEST_CRAFTING_CRAFT_1_TITLE",
+    "Description": "QUEST_CRAFTING_CRAFT_1_DESCRIPTION",
+    "Trigger": 20,
+    "Incrementer": 5,
+    "Constraints": {}
+  }
+]

@@ -1,0 +1,4 @@
+{
+  "m_Name": "R_Win1Smarty",
+  "m_Script": "{\"QuestId\":\"R_Win1Smarty\",\"GoalAmt\":1,\"RewardTiers\":[0],\"RelevantFactions\":0,\"Title\":\"QUEST_WIN_1_AS_SMARTY_TITLE\",\"Description\":\"QUEST_WIN_1_AS_SMARTY_DESCRIPTION\",\"Trigger\":22,\"Incrementer\":0,\"Constraints\":[{\"Key\":4,\"Value\":[{\"Colors\":[8],\"$type\":\"PvZCards.Quests.QuestConstraints.SelectedColorConstraintData\"},{\"IsLocalPlayer\":false,\"$type\":\"PvZCards.Quests.QuestConstraints.TargetIsLocalPlayerConstraintData\"}]}]}"
+}

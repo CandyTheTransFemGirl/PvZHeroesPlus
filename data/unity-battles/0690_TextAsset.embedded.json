@@ -1,0 +1,179 @@
+[
+  {
+    "Id": "botd_week37_day2",
+    "Name": null,
+    "Status": 0,
+    "MustPlayAllPlayableCards": false,
+    "DisableSurprisePhase": false,
+    "DelayHeroIntros": false,
+    "HideSurpriseVisual": false,
+    "DisableDynamicDifficulty": false,
+    "EloGainMultiplier": 1.0,
+    "OpponentElo": 1500,
+    "EnableReadySetPlant": false,
+    "SkipHeroSelect": false,
+    "OpponentConfig": {
+      "Parameters": {
+        "Faction": 1,
+        "MinimumDeckSize": 0,
+        "InitialCardsToDrawFromDeck": 0,
+        "InitialCardsToDrawFromSuperpowerPool": 0,
+        "NumCardsToDrawPerTurn": 1,
+        "InitialSunCount": 18,
+        "ShuffleDeckAtStartOfGame": true,
+        "ShuffleSuperpowerPoolAtStartOfGame": true,
+        "MulliganAtStartOfGame": true,
+        "MaxHandSize": 10,
+        "InitialHealth": 12,
+        "SuperBlockChance": 15,
+        "DiesWhenDrawingOnEmpty": true,
+        "HasTimedTurns": false,
+        "CreateAllCardsInDeck": false,
+        "SuperBlockTable": {
+          "TableEntries": [
+            {
+              "RngWeight": 0,
+              "ChargeAmount": 0
+            }
+          ]
+        },
+        "BlockMeterMax": 80,
+        "SuperBlockHealthThreshold": 2147483647
+      },
+      "HeroSelection": 0,
+      "HeroId": "HugeGigantacus",
+      "DeckId": "Deck_HugeGigantacus_RDinosaur",
+      "SuperblockMultiplier": 0.0
+    },
+    "PlayerConfig": {
+      "Parameters": {
+        "Faction": 0,
+        "MinimumDeckSize": 0,
+        "InitialCardsToDrawFromDeck": 8,
+        "InitialCardsToDrawFromSuperpowerPool": 0,
+        "NumCardsToDrawPerTurn": 1,
+        "InitialSunCount": 18,
+        "ShuffleDeckAtStartOfGame": false,
+        "ShuffleSuperpowerPoolAtStartOfGame": false,
+        "MulliganAtStartOfGame": false,
+        "MaxHandSize": 10,
+        "InitialHealth": 1,
+        "SuperBlockChance": 15,
+        "DiesWhenDrawingOnEmpty": true,
+        "HasTimedTurns": false,
+        "CreateAllCardsInDeck": false,
+        "SuperBlockTable": {
+          "TableEntries": [
+            {
+              "RngWeight": 33,
+              "ChargeAmount": 10
+            },
+            {
+              "RngWeight": 34,
+              "ChargeAmount": 20
+            },
+            {
+              "RngWeight": 33,
+              "ChargeAmount": 30
+            }
+          ]
+        },
+        "BlockMeterMax": 80,
+        "SuperBlockHealthThreshold": 2147483647
+      },
+      "HeroSelection": 0,
+      "HeroId": "WallKnight",
+      "DeckId": "Deck_WallKnight_R2",
+      "SuperblockMultiplier": 0.0
+    },
+    "BoardConfig": {
+      "LaneEntries": [
+        {
+          "LaneType": 0,
+          "Cards": [
+            52
+          ]
+        },
+        {
+          "LaneType": 1,
+          "Cards": []
+        },
+        {
+          "LaneType": 1,
+          "Cards": []
+        },
+        {
+          "LaneType": 1,
+          "Cards": [
+            482,
+            569
+          ]
+        },
+        {
+          "LaneType": 2,
+          "Cards": [
+            257
+          ]
+        }
+      ],
+      "BoardAbilities": [
+        583
+      ],
+      "PlantsBoardName": "Feastivus",
+      "ZombiesBoardName": "Zombopolis"
+    },
+    "PreGameConfig": {
+      "Name": "Node_botd_week37_day2:Name",
+      "Description": "Node_botd_week37_day2:Description",
+      "Narrative": "PvZH_Adv_Rose_Page01_red"
+    },
+    "PostGameConfig": {
+      "RewardPackId": "",
+      "Narrative": "",
+      "RewardPackIds": []
+    },
+    "RepresentationConfig": {
+      "Type": 3,
+      "Id": "",
+      "Guid": 103
+    },
+    "GameEvents": [
+      {
+        "TriggerConfig": {
+          "Type": 1,
+          "CardId": 280,
+          "TurnNumber": 0,
+          "RecordType": 11
+        },
+        "DismissConfig": {
+          "Type": 0,
+          "TimeToWait": 0.0
+        },
+        "ViewType": 2,
+        "X": 0.0,
+        "Y": 1.5,
+        "TextKey": "Node_botd_week37_day2:6_MessageText",
+        "Delay": 0.0,
+        "MustTapThrough": true,
+        "TelemetryEvent": 0,
+        "Narrator": 1,
+        "$type": "PvZCards.Core.Data.MessageEventConfig"
+      },
+      {
+        "CardIds": [
+          298,
+          298,
+          298,
+          83,
+          598,
+          480,
+          347,
+          347,
+          347
+        ],
+        "PlayerFaction": 0,
+        "$type": "PvZCards.Core.Data.AddCardToTopOfDeckConfig"
+      }
+    ]
+  }
+]

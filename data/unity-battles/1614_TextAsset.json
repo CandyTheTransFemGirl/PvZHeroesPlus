@@ -1,0 +1,4 @@
+{
+  "m_Name": "new_player_inventory",
+  "m_Script": "{\n\t\"gems\": 0,\n\t\"heroes\": {\n\t\t\"Penelopea\": 1,\n\t\t\"CptBrainz\": 1\n\t},\n\t\"cards\": {\n\t}\n}"
+}

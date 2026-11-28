@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_Cyborg_6",
+  "m_Script": "{\"QuestId\":\"H_Cyborg_6\",\"GoalAmt\":3,\"RewardTiers\":[0],\"RelevantFactions\":1,\"Title\":\"HERO_QUEST_RUSTBOLT_6_TITLE\",\"Description\":\"HERO_QUEST_RUSTBOLT_6_DESC\",\"Trigger\":11,\"Incrementer\":0,\"Constraints\":[{\"Key\":1,\"Value\":[{\"Faction\":1,\"$type\":\"PvZCards.Quests.QuestConstraints.FactionConstraintData\"},{\"Query\":{\"$type\":\"PvZCards.Engine.Queries.FighterQuery\"},\"Name\":\"Fighter\",\"$type\":\"PvZCards.Quests.QuestConstraints.GenericQueryConstraintData\"}]},{\"Key\":0,\"Value\":[{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"}]}]}"
+}

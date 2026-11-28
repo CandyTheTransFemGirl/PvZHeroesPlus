@@ -1,0 +1,4 @@
+{
+  "m_Name": "R_Win1AsZMech",
+  "m_Script": "{\"QuestId\":\"R_Win1AsZMech\",\"GoalAmt\":1,\"RewardTiers\":[0],\"RelevantFactions\":1,\"Title\":\"QUEST_WIN_1_AS_ZMECH_TITLE\",\"Description\":\"QUEST_WIN_1_AS_ZMECH_DESCRIPTION\",\"Trigger\":22,\"Incrementer\":0,\"Constraints\":[{\"Key\":4,\"Value\":[{\"Hero\":{\"HeroId\":\"ZMech\"},\"$type\":\"PvZCards.Quests.QuestConstraints.SelectedHeroConstraintData\"},{\"IsLocalPlayer\":false,\"$type\":\"PvZCards.Quests.QuestConstraints.TargetIsLocalPlayerConstraintData\"}]}]}"
+}

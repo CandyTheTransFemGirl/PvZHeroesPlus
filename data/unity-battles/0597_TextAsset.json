@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_Grass_Knuckles_7",
+  "m_Script": "{\"QuestId\":\"H_Grass_Knuckles_7\",\"GoalAmt\":12,\"RewardTiers\":[10],\"RelevantFactions\":0,\"Title\":\"HERO_QUEST_GRASSKNUCKLES_7_TITLE\",\"Description\":\"HERO_QUEST_GRASSKNUCKLES_7_DESC\",\"Trigger\":1,\"Incrementer\":1,\"Constraints\":[{\"Key\":1,\"Value\":[{\"Faction\":1,\"$type\":\"PvZCards.Quests.QuestConstraints.FactionConstraintData\"},{\"ComponentType\":\"PvZCards.Engine.Components.Player\",\"Name\":\"Player\",\"$type\":\"PvZCards.Quests.QuestConstraints.HasComponentConstraintData\"}]},{\"Key\":0,\"Value\":[{\"Faction\":0,\"$type\":\"PvZCards.Quests.QuestConstraints.FactionConstraintData\"},{\"ComponentType\":\"PvZCards.Engine.Components.Truestrike\",\"Name\":\"Truestrike\",\"$type\":\"PvZCards.Quests.QuestConstraints.HasComponentConstraintData\"},{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"}]}]}"
+}

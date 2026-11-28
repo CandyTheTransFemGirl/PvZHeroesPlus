@@ -1,0 +1,33 @@
+[
+  {
+    "QuestId": "H_BrainFreeze_2",
+    "GoalAmt": 3,
+    "RewardTiers": [
+      0
+    ],
+    "RelevantFactions": 1,
+    "Title": "HERO_QUEST_BRAINFREEZE_2_TITLE",
+    "Description": "HERO_QUEST_BRAINFREEZE_2_DESC",
+    "Trigger": 0,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 1,
+        "Value": [
+          {
+            "Faction": 1,
+            "$type": "PvZCards.Quests.QuestConstraints.FactionConstraintData"
+          },
+          {
+            "SubType": 10,
+            "$type": "PvZCards.Quests.QuestConstraints.SubtypeConstraintData"
+          },
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

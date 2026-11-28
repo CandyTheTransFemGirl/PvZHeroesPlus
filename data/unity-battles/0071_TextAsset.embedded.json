@@ -1,0 +1,51 @@
+[
+  {
+    "QuestId": "H_Professor_5",
+    "GoalAmt": 3,
+    "RewardTiers": [
+      0
+    ],
+    "RelevantFactions": 1,
+    "Title": "HERO_QUEST_PROFESSORBRAINSTORM_5_TITLE",
+    "Description": "HERO_QUEST_PROFESSORBRAINSTORM_5_DESC",
+    "Trigger": 3,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 1,
+        "Value": [
+          {
+            "Faction": 1,
+            "$type": "PvZCards.Quests.QuestConstraints.FactionConstraintData"
+          },
+          {
+            "Query": {
+              "$type": "PvZCards.Engine.Queries.FighterQuery"
+            },
+            "Name": "Fighter",
+            "$type": "PvZCards.Quests.QuestConstraints.GenericQueryConstraintData"
+          }
+        ]
+      },
+      {
+        "Key": 0,
+        "Value": [
+          {
+            "Exclude": false,
+            "CardEntry": {
+              "Faction": 2,
+              "CardGuid": 174,
+              "Guid": "684e153f-f50c-42cd-8a84-046c581629b8",
+              "NumCopies": 1
+            },
+            "$type": "PvZCards.Quests.QuestConstraints.CardIdConstraintData"
+          },
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

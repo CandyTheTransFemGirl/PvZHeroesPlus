@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_Disco_7",
+  "m_Script": "{\"QuestId\":\"H_Disco_7\",\"GoalAmt\":16,\"RewardTiers\":[10],\"RelevantFactions\":1,\"Title\":\"HERO_QUEST_ELECTRICBOOGALOO_7_TITLE\",\"Description\":\"HERO_QUEST_ELECTRICBOOGALOO_7_DESC\",\"Trigger\":1,\"Incrementer\":1,\"Constraints\":[{\"Key\":0,\"Value\":[{\"Exclude\":false,\"CardEntry\":{\"Faction\":2,\"CardGuid\":223,\"Guid\":\"41c22056-f0e2-4d4e-b292-88bd3b94d76f\",\"NumCopies\":1},\"$type\":\"PvZCards.Quests.QuestConstraints.CardIdConstraintData\"},{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"}]},{\"Key\":1,\"Value\":[{\"Faction\":0,\"$type\":\"PvZCards.Quests.QuestConstraints.FactionConstraintData\"},{\"ComponentType\":\"PvZCards.Engine.Components.Player\",\"Name\":\"Player\",\"$type\":\"PvZCards.Quests.QuestConstraints.HasComponentConstraintData\"}]}]}"
+}

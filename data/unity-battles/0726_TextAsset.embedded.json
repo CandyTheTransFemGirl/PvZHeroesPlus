@@ -1,0 +1,29 @@
+[
+  {
+    "QuestId": "R_Win10Plants",
+    "GoalAmt": 10,
+    "RewardTiers": [
+      4
+    ],
+    "RelevantFactions": 0,
+    "Title": "QUEST_HEROES_ELITE_TITLE",
+    "Description": "QUEST_WIN_10_AS_PLANTS_DESCRIPTION",
+    "Trigger": 22,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 4,
+        "Value": [
+          {
+            "IsLocalPlayer": false,
+            "$type": "PvZCards.Quests.QuestConstraints.TargetIsLocalPlayerConstraintData"
+          },
+          {
+            "Faction": 0,
+            "$type": "PvZCards.Quests.QuestConstraints.PlayerFactionContraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

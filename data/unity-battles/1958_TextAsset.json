@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_WallKnight_9",
+  "m_Script": "{\"QuestId\":\"H_WallKnight_9\",\"GoalAmt\":6,\"RewardTiers\":[10],\"RelevantFactions\":0,\"Title\":\"HERO_QUEST_WALLKNIGHT_9_TITLE\",\"Description\":\"HERO_QUEST_WALLKNIGHT_9_DESC\",\"Trigger\":3,\"Incrementer\":0,\"Constraints\":[{\"Key\":1,\"Value\":[{\"Faction\":0,\"$type\":\"PvZCards.Quests.QuestConstraints.FactionConstraintData\"},{\"SubType\":5,\"$type\":\"PvZCards.Quests.QuestConstraints.SubtypeConstraintData\"}]},{\"Key\":2,\"Value\":[{\"Comparer\":{\"DataKey\":4,\"Operator\":2,\"ComparisonValue\":1},\"$type\":\"PvZCards.Quests.QuestConstraints.EffectDataConstraintData\"}]},{\"Key\":0,\"Value\":[{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"}]}]}"
+}

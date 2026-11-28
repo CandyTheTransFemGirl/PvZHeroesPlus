@@ -1,0 +1,4 @@
+{
+  "m_Name": "WallKnight",
+  "m_Script": "{\"Guid\":\"WallKnight\",\"AssetId\":\"Prefabs/Heroes/WallKnight\",\"Faction\":0,\"Colors\":20,\"SuperpowerCardIds\":[72,155,96,86],\"DescriptionLocTag\":\"Description_Wall-Knight\",\"levels\":[]}"
+}

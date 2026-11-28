@@ -1,0 +1,43 @@
+[
+  {
+    "QuestId": "H_Penelopea_5",
+    "GoalAmt": 2,
+    "RewardTiers": [
+      0
+    ],
+    "RelevantFactions": 0,
+    "Title": "HERO_QUEST_GREENSHADOW_5_TITLE",
+    "Description": "HERO_QUEST_GREENSHADOW_5_DESC",
+    "Trigger": 0,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 1,
+        "Value": [
+          {
+            "Exclude": false,
+            "CardEntry": {
+              "Faction": 2,
+              "CardGuid": 43,
+              "Guid": "045dd030-f276-4f53-92e0-ca1363474b60",
+              "NumCopies": 1
+            },
+            "$type": "PvZCards.Quests.QuestConstraints.CardIdConstraintData"
+          },
+          {
+            "Query": {
+              "TerrainType": "PvZCards.Engine.Components.HighgroundTerrain",
+              "$type": "PvZCards.Engine.Queries.OnTerrainQuery"
+            },
+            "Name": "On Highground",
+            "$type": "PvZCards.Quests.QuestConstraints.GenericQueryConstraintData"
+          },
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

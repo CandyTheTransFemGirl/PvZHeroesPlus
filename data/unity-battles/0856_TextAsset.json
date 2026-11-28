@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_CptBrainz_9",
+  "m_Script": "{\"QuestId\":\"H_CptBrainz_9\",\"GoalAmt\":40,\"RewardTiers\":[10],\"RelevantFactions\":1,\"Title\":\"HERO_QUEST_SUPERBRAINZ_9_TITLE\",\"Description\":\"HERO_QUEST_SUPERBRAINZ_9_DESC\",\"Trigger\":1,\"Incrementer\":1,\"Constraints\":[{\"Key\":1,\"Value\":[{\"ComponentType\":\"PvZCards.Engine.Components.Player\",\"Name\":\"Player\",\"$type\":\"PvZCards.Quests.QuestConstraints.HasComponentConstraintData\"}]},{\"Key\":0,\"Value\":[{\"Faction\":1,\"$type\":\"PvZCards.Quests.QuestConstraints.FactionConstraintData\"},{\"Ability\":9,\"$type\":\"PvZCards.Quests.QuestConstraints.NamedAbilityConstraintData\"},{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"}]}]}"
+}

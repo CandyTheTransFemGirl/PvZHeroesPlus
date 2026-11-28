@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_Neptuna_8",
+  "m_Script": "{\"QuestId\":\"H_Neptuna_8\",\"GoalAmt\":1,\"RewardTiers\":[0],\"RelevantFactions\":1,\"Title\":\"HERO_QUEST_NEPTUNA_8_TITLE\",\"Description\":\"HERO_QUEST_NEPTUNA_8_DESC\",\"Trigger\":20,\"Incrementer\":5,\"Constraints\":[{\"Key\":0,\"Value\":[{\"Exclude\":false,\"CardEntry\":{\"Faction\":2,\"CardGuid\":198,\"Guid\":\"d7ef14f3-ba20-4133-9015-253c4af90a8e\",\"NumCopies\":1},\"$type\":\"PvZCards.Quests.QuestConstraints.CardIdConstraintData\"}]}]}"
+}

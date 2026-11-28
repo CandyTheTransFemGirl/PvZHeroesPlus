@@ -1,0 +1,13 @@
+[
+  {
+    "QuestId": "NewQuest",
+    "GoalAmt": 0,
+    "RewardTiers": [],
+    "RelevantFactions": 0,
+    "Title": null,
+    "Description": null,
+    "Trigger": 0,
+    "Incrementer": 0,
+    "Constraints": {}
+  }
+]

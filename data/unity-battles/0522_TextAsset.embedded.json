@@ -1,0 +1,48 @@
+[
+  {
+    "QuestId": "H_Rose_5",
+    "GoalAmt": 3,
+    "RewardTiers": [
+      0
+    ],
+    "RelevantFactions": 0,
+    "Title": "HERO_QUEST_ROSE_5_TITLE",
+    "Description": "HERO_QUEST_ROSE_5_DESC",
+    "Trigger": 10,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 1,
+        "Value": [
+          {
+            "Faction": 1,
+            "$type": "PvZCards.Quests.QuestConstraints.FactionConstraintData"
+          },
+          {
+            "Query": {
+              "Query": {
+                "$type": "PvZCards.Engine.Queries.InUnopposedLaneQuery"
+              },
+              "$type": "PvZCards.Engine.Queries.NotQuery"
+            },
+            "Name": "Opposed In Lane",
+            "$type": "PvZCards.Quests.QuestConstraints.GenericQueryConstraintData"
+          }
+        ]
+      },
+      {
+        "Key": 0,
+        "Value": [
+          {
+            "Faction": 0,
+            "$type": "PvZCards.Quests.QuestConstraints.FactionConstraintData"
+          },
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

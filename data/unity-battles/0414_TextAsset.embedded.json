@@ -1,0 +1,33 @@
+[
+  {
+    "QuestId": "R_3Peas",
+    "GoalAmt": 3,
+    "RewardTiers": [
+      0
+    ],
+    "RelevantFactions": 0,
+    "Title": "QUEST_PLAY_3_PEAS_TITLE",
+    "Description": "QUEST_PLAY_3_PEAS_DESCRIPTION",
+    "Trigger": 0,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 1,
+        "Value": [
+          {
+            "SubType": 0,
+            "$type": "PvZCards.Quests.QuestConstraints.SubtypeConstraintData"
+          },
+          {
+            "Faction": 0,
+            "$type": "PvZCards.Quests.QuestConstraints.FactionConstraintData"
+          },
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "QuestId": "H_BetaCarrotina_6",
+    "GoalAmt": 9,
+    "RewardTiers": [
+      0
+    ],
+    "RelevantFactions": 0,
+    "Title": "HERO_QUEST_BETACARROTINA_6_TITLE",
+    "Description": "HERO_QUEST_BETACARROTINA_6_DESC",
+    "Trigger": 8,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 0,
+        "Value": [
+          {
+            "Faction": 0,
+            "$type": "PvZCards.Quests.QuestConstraints.FactionConstraintData"
+          },
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

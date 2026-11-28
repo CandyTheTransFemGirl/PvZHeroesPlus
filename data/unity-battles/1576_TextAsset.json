@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_HugeGiganticus_6",
+  "m_Script": "{\"QuestId\":\"H_HugeGiganticus_6\",\"GoalAmt\":5,\"RewardTiers\":[0],\"RelevantFactions\":1,\"Title\":\"HERO_QUEST_HUGEGIGANTICUS_6_TITLE\",\"Description\":\"HERO_QUEST_HUGEGIGANTICUS_6_DESC\",\"Trigger\":10,\"Incrementer\":0,\"Constraints\":[{\"Key\":1,\"Value\":[{\"Faction\":0,\"$type\":\"PvZCards.Quests.QuestConstraints.FactionConstraintData\"}]},{\"Key\":0,\"Value\":[{\"Faction\":1,\"$type\":\"PvZCards.Quests.QuestConstraints.FactionConstraintData\"},{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"}]}]}"
+}

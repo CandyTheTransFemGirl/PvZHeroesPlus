@@ -1,0 +1,126 @@
+[
+  [
+    {
+      "Id": "H_Neptuna_1",
+      "Rewards": {
+        "gems": 15,
+        "silver": 0,
+        "sparks": 0,
+        "pack": [],
+        "cardId": null
+      },
+      "OverviewLocKey": "HERO_QUEST_NEPTUNA_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    },
+    {
+      "Id": "H_Neptuna_2",
+      "Rewards": {
+        "gems": 15,
+        "silver": 0,
+        "sparks": 0,
+        "pack": [],
+        "cardId": null
+      },
+      "OverviewLocKey": "HERO_QUEST_NEPTUNA_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    },
+    {
+      "Id": "H_Neptuna_3",
+      "Rewards": {
+        "gems": 0,
+        "silver": 0,
+        "sparks": 50,
+        "pack": [],
+        "cardId": null
+      },
+      "OverviewLocKey": "HERO_QUEST_NEPTUNA_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    },
+    {
+      "Id": "H_Neptuna_4",
+      "Rewards": {
+        "gems": 0,
+        "silver": 0,
+        "sparks": 0,
+        "pack": [],
+        "cardId": 323
+      },
+      "OverviewLocKey": "HERO_QUEST_NEPTUNA_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    },
+    {
+      "Id": "H_Neptuna_5",
+      "Rewards": {
+        "gems": 15,
+        "silver": 0,
+        "sparks": 0,
+        "pack": [],
+        "cardId": null
+      },
+      "OverviewLocKey": "HERO_QUEST_NEPTUNA_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    },
+    {
+      "Id": "H_Neptuna_6",
+      "Rewards": {
+        "gems": 15,
+        "silver": 0,
+        "sparks": 0,
+        "pack": [],
+        "cardId": null
+      },
+      "OverviewLocKey": "HERO_QUEST_NEPTUNA_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    },
+    {
+      "Id": "H_Neptuna_7",
+      "Rewards": {
+        "gems": 0,
+        "silver": 0,
+        "sparks": 250,
+        "pack": [],
+        "cardId": null
+      },
+      "OverviewLocKey": "HERO_QUEST_NEPTUNA_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    },
+    {
+      "Id": "H_Neptuna_8",
+      "Rewards": {
+        "gems": 15,
+        "silver": 0,
+        "sparks": 0,
+        "pack": [],
+        "cardId": null
+      },
+      "OverviewLocKey": "HERO_QUEST_NEPTUNA_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    },
+    {
+      "Id": "H_Neptuna_9",
+      "Rewards": {
+        "gems": 0,
+        "silver": 0,
+        "sparks": 200,
+        "pack": [],
+        "cardId": null
+      },
+      "OverviewLocKey": "HERO_QUEST_NEPTUNA_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    },
+    {
+      "Id": "H_Neptuna_10",
+      "Rewards": {
+        "gems": 0,
+        "silver": 0,
+        "sparks": 0,
+        "pack": [
+          "DoomAndBloom_Neptuna"
+        ],
+        "cardId": null
+      },
+      "OverviewLocKey": "HERO_QUEST_NEPTUNA_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    }
+  ]
+]

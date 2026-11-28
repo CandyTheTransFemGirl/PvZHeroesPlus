@@ -1,0 +1,29 @@
+[
+  {
+    "QuestId": "H_ZMech_4",
+    "GoalAmt": 1,
+    "RewardTiers": [],
+    "RelevantFactions": 1,
+    "Title": "HERO_QUEST_ZMECH_4_TITLE",
+    "Description": "HERO_QUEST_ZMECH_4_DESC",
+    "Trigger": 20,
+    "Incrementer": 5,
+    "Constraints": [
+      {
+        "Key": 0,
+        "Value": [
+          {
+            "Exclude": false,
+            "CardEntry": {
+              "Faction": 2,
+              "CardGuid": 186,
+              "Guid": "c5355f21-cee7-4c06-9104-48c50f082e42",
+              "NumCopies": 1
+            },
+            "$type": "PvZCards.Quests.QuestConstraints.CardIdConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

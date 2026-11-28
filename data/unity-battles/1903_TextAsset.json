@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_WallKnight_7",
+  "m_Script": "{\"QuestId\":\"H_WallKnight_7\",\"GoalAmt\":3,\"RewardTiers\":[10],\"RelevantFactions\":0,\"Title\":\"HERO_QUEST_WALLKNIGHT_7_TITLE\",\"Description\":\"HERO_QUEST_WALLKNIGHT_7_DESC\",\"Trigger\":7,\"Incrementer\":0,\"Constraints\":[{\"Key\":1,\"Value\":[{\"Faction\":1,\"$type\":\"PvZCards.Quests.QuestConstraints.FactionConstraintData\"}]},{\"Key\":0,\"Value\":[{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"},{\"Exclude\":false,\"CardEntry\":{\"Faction\":2,\"CardGuid\":11,\"Guid\":\"097a247f-676a-41fa-9bd2-1f7fbdd315ba\",\"NumCopies\":1},\"$type\":\"PvZCards.Quests.QuestConstraints.CardIdConstraintData\"}]}]}"
+}

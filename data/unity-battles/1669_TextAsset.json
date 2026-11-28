@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_ZMech_6",
+  "m_Script": "{\"QuestId\":\"H_ZMech_6\",\"GoalAmt\":5,\"RewardTiers\":[0],\"RelevantFactions\":1,\"Title\":\"HERO_QUEST_ZMECH_6_TITLE\",\"Description\":\"HERO_QUEST_ZMECH_6_DESC\",\"Trigger\":3,\"Incrementer\":0,\"Constraints\":[{\"Key\":1,\"Value\":[{\"Faction\":1,\"$type\":\"PvZCards.Quests.QuestConstraints.FactionConstraintData\"}]},{\"Key\":0,\"Value\":[{\"Exclude\":false,\"CardEntry\":{\"Faction\":2,\"CardGuid\":200,\"Guid\":\"1ce967f1-eb5b-44e7-9323-c965bf421ff0\",\"NumCopies\":1},\"$type\":\"PvZCards.Quests.QuestConstraints.CardIdConstraintData\"},{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"}]}]}"
+}

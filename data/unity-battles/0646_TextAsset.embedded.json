@@ -1,0 +1,126 @@
+[
+  [
+    {
+      "Id": "H_HugeGiganticus_1",
+      "Rewards": {
+        "gems": 10,
+        "silver": 0,
+        "sparks": 0,
+        "pack": [],
+        "cardId": null
+      },
+      "OverviewLocKey": "HERO_QUEST_HUGEGIGANTICUS_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    },
+    {
+      "Id": "H_HugeGiganticus_2",
+      "Rewards": {
+        "gems": 10,
+        "silver": 0,
+        "sparks": 0,
+        "pack": [],
+        "cardId": null
+      },
+      "OverviewLocKey": "HERO_QUEST_HUGEGIGANTICUS_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    },
+    {
+      "Id": "H_HugeGiganticus_3",
+      "Rewards": {
+        "gems": 0,
+        "silver": 0,
+        "sparks": 50,
+        "pack": [],
+        "cardId": null
+      },
+      "OverviewLocKey": "HERO_QUEST_HUGEGIGANTICUS_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    },
+    {
+      "Id": "H_HugeGiganticus_4",
+      "Rewards": {
+        "gems": 0,
+        "silver": 0,
+        "sparks": 0,
+        "pack": [],
+        "cardId": 498
+      },
+      "OverviewLocKey": "HERO_QUEST_HUGEGIGANTICUS_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    },
+    {
+      "Id": "H_HugeGiganticus_5",
+      "Rewards": {
+        "gems": 10,
+        "silver": 0,
+        "sparks": 0,
+        "pack": [],
+        "cardId": null
+      },
+      "OverviewLocKey": "HERO_QUEST_HUGEGIGANTICUS_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    },
+    {
+      "Id": "H_HugeGiganticus_6",
+      "Rewards": {
+        "gems": 10,
+        "silver": 0,
+        "sparks": 0,
+        "pack": [],
+        "cardId": null
+      },
+      "OverviewLocKey": "HERO_QUEST_HUGEGIGANTICUS_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    },
+    {
+      "Id": "H_HugeGiganticus_7",
+      "Rewards": {
+        "gems": 0,
+        "silver": 0,
+        "sparks": 250,
+        "pack": [],
+        "cardId": null
+      },
+      "OverviewLocKey": "HERO_QUEST_HUGEGIGANTICUS_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    },
+    {
+      "Id": "H_HugeGiganticus_8",
+      "Rewards": {
+        "gems": 10,
+        "silver": 0,
+        "sparks": 0,
+        "pack": [],
+        "cardId": null
+      },
+      "OverviewLocKey": "HERO_QUEST_HUGEGIGANTICUS_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    },
+    {
+      "Id": "H_HugeGiganticus_9",
+      "Rewards": {
+        "gems": 0,
+        "silver": 0,
+        "sparks": 200,
+        "pack": [],
+        "cardId": null
+      },
+      "OverviewLocKey": "HERO_QUEST_HUGEGIGANTICUS_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    },
+    {
+      "Id": "H_HugeGiganticus_10",
+      "Rewards": {
+        "gems": 0,
+        "silver": 0,
+        "sparks": 0,
+        "pack": [
+          "DoomAndBloom_BrainFreeze"
+        ],
+        "cardId": null
+      },
+      "OverviewLocKey": "HERO_QUEST_HUGEGIGANTICUS_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    }
+  ]
+]

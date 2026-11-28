@@ -1,0 +1,25 @@
+[
+  {
+    "QuestId": "R_PlayBeanQuest",
+    "GoalAmt": 1,
+    "RewardTiers": [
+      0
+    ],
+    "RelevantFactions": 0,
+    "Title": "QUEST_PLAY_1_BEAN_TITLE",
+    "Description": "QUEST_PLAY_1_BEAN_DESCRIPTION",
+    "Trigger": 0,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 1,
+        "Value": [
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

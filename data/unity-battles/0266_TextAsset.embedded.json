@@ -1,0 +1,51 @@
+[
+  {
+    "overrides": {
+      "gold": {
+        "allowClientUpdates": true
+      }
+    },
+    "defaults": {
+      "allowClientUpdates": false
+    },
+    "groups": {
+      "PenelopeaShardGroup": [
+        "PenelopeaShard",
+        "WildShard"
+      ],
+      "CptBrainzShardGroup": [
+        "CptBrainzShard",
+        "WildShard"
+      ],
+      "gold": [
+        "gold"
+      ],
+      "PlantShardGroup": [
+        "WildShard",
+        "PenelopeaShard",
+        "SunflowerShard",
+        "WallKnightShard",
+        "ChomperShard",
+        "SpudowShard",
+        "CitronShard",
+        "Grass_KnucklesShard",
+        "NightCapShard",
+        "RoseShard",
+        "ScortchwoodShard"
+      ],
+      "ZombieShardGroup": [
+        "WildShard",
+        "CptBrainzShard",
+        "GargantuarShard",
+        "ImpfinityShard",
+        "CyborgShard",
+        "DiscoShard",
+        "BrainFreezeShard",
+        "ProfessorShard",
+        "WitchShard",
+        "ZMechShard",
+        "NeptunaShard"
+      ]
+    }
+  }
+]

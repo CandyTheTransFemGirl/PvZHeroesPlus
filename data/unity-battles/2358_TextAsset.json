@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_Scortchwood_7",
+  "m_Script": "{\"QuestId\":\"H_Scortchwood_7\",\"GoalAmt\":15,\"RewardTiers\":[10],\"RelevantFactions\":0,\"Title\":\"HERO_QUEST_CAPTAINCOMBUSTIBLE_7_TITLE\",\"Description\":\"HERO_QUEST_CAPTAINCOMBUSTIBLE_7_DESC\",\"Trigger\":1,\"Incrementer\":1,\"Constraints\":[{\"Key\":0,\"Value\":[{\"Faction\":0,\"$type\":\"PvZCards.Quests.QuestConstraints.FactionConstraintData\"},{\"Query\":{\"$type\":\"PvZCards.Engine.Queries.TrickQuery\"},\"Name\":\"Trick\",\"$type\":\"PvZCards.Quests.QuestConstraints.GenericQueryConstraintData\"},{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"}]}]}"
+}

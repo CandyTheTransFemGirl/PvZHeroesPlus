@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_WallKnight_8",
+  "m_Script": "{\"QuestId\":\"H_WallKnight_8\",\"GoalAmt\":1,\"RewardTiers\":[0],\"RelevantFactions\":0,\"Title\":\"HERO_QUEST_WALLKNIGHT_8_TITLE\",\"Description\":\"HERO_QUEST_WALLKNIGHT_8_DESC\",\"Trigger\":20,\"Incrementer\":5,\"Constraints\":[{\"Key\":0,\"Value\":[{\"Exclude\":false,\"CardEntry\":{\"Faction\":2,\"CardGuid\":81,\"Guid\":\"fb0b76aa-ee92-4fd8-9847-7475127ea599\",\"NumCopies\":1},\"$type\":\"PvZCards.Quests.QuestConstraints.CardIdConstraintData\"}]}]}"
+}

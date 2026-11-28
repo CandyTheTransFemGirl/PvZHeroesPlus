@@ -1,0 +1,29 @@
+[
+  {
+    "QuestId": "H_Grass_Knuckles_4",
+    "GoalAmt": 1,
+    "RewardTiers": [],
+    "RelevantFactions": 0,
+    "Title": "HERO_QUEST_GRASSKNUCKLES_4_TITLE",
+    "Description": "HERO_QUEST_GRASSKNUCKLES_4_DESC",
+    "Trigger": 20,
+    "Incrementer": 5,
+    "Constraints": [
+      {
+        "Key": 0,
+        "Value": [
+          {
+            "Exclude": false,
+            "CardEntry": {
+              "Faction": 2,
+              "CardGuid": 78,
+              "Guid": "bff0d95a-5aa1-4b80-b62c-c98e82f51dee",
+              "NumCopies": 1
+            },
+            "$type": "PvZCards.Quests.QuestConstraints.CardIdConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

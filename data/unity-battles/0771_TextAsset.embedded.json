@@ -1,0 +1,144 @@
+[
+  {
+    "Id": "PVE_Node_Plant_020",
+    "Name": null,
+    "Status": 0,
+    "MustPlayAllPlayableCards": false,
+    "DisableSurprisePhase": false,
+    "DelayHeroIntros": false,
+    "HideSurpriseVisual": false,
+    "DisableDynamicDifficulty": false,
+    "EloGainMultiplier": 1.0,
+    "EnableReadySetPlant": false,
+    "SkipHeroSelect": false,
+    "OpponentConfig": {
+      "Parameters": {
+        "Faction": 1,
+        "MinimumDeckSize": 0,
+        "InitialCardsToDrawFromDeck": 4,
+        "InitialCardsToDrawFromSuperpowerPool": 1,
+        "NumCardsToDrawPerTurn": 1,
+        "InitialSunCount": 1,
+        "ShuffleDeckAtStartOfGame": true,
+        "ShuffleSuperpowerPoolAtStartOfGame": true,
+        "MulliganAtStartOfGame": true,
+        "MaxHandSize": 10,
+        "InitialHealth": 20,
+        "SuperBlockChance": 15,
+        "DiesWhenDrawingOnEmpty": true,
+        "HasTimedTurns": false,
+        "SuperBlockTable": {
+          "TableEntries": [
+            {
+              "RngWeight": 10,
+              "ChargeAmount": 5
+            },
+            {
+              "RngWeight": 55,
+              "ChargeAmount": 15
+            },
+            {
+              "RngWeight": 30,
+              "ChargeAmount": 30
+            },
+            {
+              "RngWeight": 5,
+              "ChargeAmount": 100
+            }
+          ]
+        },
+        "BlockMeterMax": 100,
+        "SuperBlockHealthThreshold": 2147483647
+      },
+      "HeroSelection": 0,
+      "HeroId": "Disco",
+      "DeckId": "SMART_PVE_Deck_Zombie_020",
+      "SuperblockMultiplier": 0.0
+    },
+    "PlayerConfig": {
+      "Parameters": {
+        "Faction": 0,
+        "MinimumDeckSize": 0,
+        "InitialCardsToDrawFromDeck": 4,
+        "InitialCardsToDrawFromSuperpowerPool": 1,
+        "NumCardsToDrawPerTurn": 1,
+        "InitialSunCount": 1,
+        "ShuffleDeckAtStartOfGame": true,
+        "ShuffleSuperpowerPoolAtStartOfGame": true,
+        "MulliganAtStartOfGame": true,
+        "MaxHandSize": 10,
+        "InitialHealth": 20,
+        "SuperBlockChance": 15,
+        "DiesWhenDrawingOnEmpty": true,
+        "HasTimedTurns": false,
+        "SuperBlockTable": {
+          "TableEntries": [
+            {
+              "RngWeight": 10,
+              "ChargeAmount": 5
+            },
+            {
+              "RngWeight": 55,
+              "ChargeAmount": 15
+            },
+            {
+              "RngWeight": 30,
+              "ChargeAmount": 30
+            },
+            {
+              "RngWeight": 5,
+              "ChargeAmount": 100
+            }
+          ]
+        },
+        "BlockMeterMax": 100,
+        "SuperBlockHealthThreshold": 2147483647
+      },
+      "HeroSelection": 1,
+      "HeroId": "Penelopea",
+      "DeckId": "",
+      "SuperblockMultiplier": 0.0
+    },
+    "BoardConfig": {
+      "LaneEntries": [
+        {
+          "LaneType": 0,
+          "Cards": []
+        },
+        {
+          "LaneType": 1,
+          "Cards": []
+        },
+        {
+          "LaneType": 1,
+          "Cards": []
+        },
+        {
+          "LaneType": 1,
+          "Cards": []
+        },
+        {
+          "LaneType": 2,
+          "Cards": []
+        }
+      ],
+      "PlantsBoardName": "Disco",
+      "ZombiesBoardName": "Disco"
+    },
+    "PreGameConfig": {
+      "Name": "Node_PVE_Node_Plant_020:Name",
+      "Description": "Node_PVE_Node_Plant_020:Description",
+      "Narrative": null
+    },
+    "PostGameConfig": {
+      "RewardPackId": "PlaceholderPack",
+      "Narrative": null
+    },
+    "RepresentationConfig": {
+      "Type": 1,
+      "Id": "Disco",
+      "Guid": 0
+    },
+    "GameEvents": []
+  }
+]

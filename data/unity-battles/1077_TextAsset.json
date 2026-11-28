@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_CptBrainz_4",
+  "m_Script": "{\"QuestId\":\"H_CptBrainz_4\",\"GoalAmt\":1,\"RewardTiers\":[],\"RelevantFactions\":1,\"Title\":\"HERO_QUEST_SUPERBRAINZ_4_TITLE\",\"Description\":\"HERO_QUEST_SUPERBRAINZ_4_DESC\",\"Trigger\":20,\"Incrementer\":5,\"Constraints\":[{\"Key\":0,\"Value\":[{\"Exclude\":false,\"CardEntry\":{\"Faction\":2,\"CardGuid\":238,\"Guid\":\"f91f9738-5bf4-4f18-8a14-754fc18dd401\",\"NumCopies\":1},\"$type\":\"PvZCards.Quests.QuestConstraints.CardIdConstraintData\"}]}]}"
+}

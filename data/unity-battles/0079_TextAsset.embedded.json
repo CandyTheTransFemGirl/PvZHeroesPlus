@@ -1,0 +1,12 @@
+[
+  {
+    "QuestId": "Professor_Quest1",
+    "Title": "",
+    "Description": "",
+    "RewardTiers": [
+      0
+    ],
+    "RelevantFactions": 1,
+    "QuestEvents": []
+  }
+]

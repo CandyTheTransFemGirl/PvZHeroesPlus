@@ -1,0 +1,4 @@
+{
+  "m_Name": "R_Win3Hungry",
+  "m_Script": "{\"QuestId\":\"R_Win3Hungry\",\"GoalAmt\":3,\"RewardTiers\":[0],\"RelevantFactions\":1,\"Title\":\"QUEST_WIN_3_AS_HUNGRY_TITLE\",\"Description\":\"QUEST_WIN_3_AS_HUNGRY_DESCRIPTION\",\"Trigger\":22,\"Incrementer\":0,\"Constraints\":[{\"Key\":4,\"Value\":[{\"Colors\":[256],\"$type\":\"PvZCards.Quests.QuestConstraints.SelectedColorConstraintData\"},{\"IsLocalPlayer\":false,\"$type\":\"PvZCards.Quests.QuestConstraints.TargetIsLocalPlayerConstraintData\"}]}]}"
+}

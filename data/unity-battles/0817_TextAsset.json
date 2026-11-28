@@ -1,0 +1,4 @@
+{
+  "m_Name": "R_Play_Fireworks_Zombie_event",
+  "m_Script": "{\"QuestId\":\"R_Play_Fireworks_Zombie_event\",\"GoalAmt\":1,\"RewardTiers\":[0],\"RelevantFactions\":0,\"Title\":\"QUEST_PLAY_FIREWORKS_ZOMBIE_EVENT_TITLE\",\"Description\":\"QUEST_PLAY_FIREWORKS_ZOMBIE_EVENT_DESCRIPTION\",\"Trigger\":0,\"Incrementer\":0,\"Constraints\":[{\"Key\":1,\"Value\":[{\"Query\":{\"$type\":\"PvZCards.Engine.Queries.FighterQuery\"},\"Name\":\"Fighter\",\"$type\":\"PvZCards.Quests.QuestConstraints.GenericQueryConstraintData\"},{\"Faction\":1,\"$type\":\"PvZCards.Quests.QuestConstraints.FactionConstraintData\"},{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"},{\"Exclude\":false,\"CardEntry\":{\"Faction\":1,\"CardGuid\":230,\"Guid\":\"37e7c15b-f476-4167-8dba-38acb11e8f82\",\"NumCopies\":1},\"$type\":\"PvZCards.Quests.QuestConstraints.CardIdConstraintData\"}]}]}"
+}

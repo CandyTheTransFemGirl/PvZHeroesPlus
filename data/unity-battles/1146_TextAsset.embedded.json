@@ -1,0 +1,29 @@
+[
+  {
+    "QuestId": "H_Chomper_4",
+    "GoalAmt": 1,
+    "RewardTiers": [],
+    "RelevantFactions": 0,
+    "Title": "HERO_QUEST_CHOMPZILLA_4_TITLE",
+    "Description": "HERO_QUEST_CHOMPZILLA_4_DESC",
+    "Trigger": 20,
+    "Incrementer": 5,
+    "Constraints": [
+      {
+        "Key": 0,
+        "Value": [
+          {
+            "Exclude": false,
+            "CardEntry": {
+              "Faction": 2,
+              "CardGuid": 153,
+              "Guid": "c8ea45d6-f8a3-4c3b-bd8f-b9f0ae6c8b4a",
+              "NumCopies": 1
+            },
+            "$type": "PvZCards.Quests.QuestConstraints.CardIdConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

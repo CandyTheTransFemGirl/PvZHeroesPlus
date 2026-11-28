@@ -1,0 +1,126 @@
+[
+  [
+    {
+      "Id": "H_Professor_1",
+      "Rewards": {
+        "gems": 15,
+        "silver": 0,
+        "sparks": 0,
+        "pack": [],
+        "cardId": null
+      },
+      "OverviewLocKey": "HERO_QUEST_PROFESSORBRAINSTORM_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    },
+    {
+      "Id": "H_Professor_2",
+      "Rewards": {
+        "gems": 15,
+        "silver": 0,
+        "sparks": 0,
+        "pack": [],
+        "cardId": null
+      },
+      "OverviewLocKey": "HERO_QUEST_PROFESSORBRAINSTORM_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    },
+    {
+      "Id": "H_Professor_3",
+      "Rewards": {
+        "gems": 0,
+        "silver": 0,
+        "sparks": 50,
+        "pack": [],
+        "cardId": null
+      },
+      "OverviewLocKey": "HERO_QUEST_PROFESSORBRAINSTORM_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    },
+    {
+      "Id": "H_Professor_4",
+      "Rewards": {
+        "gems": 0,
+        "silver": 0,
+        "sparks": 0,
+        "pack": [],
+        "cardId": 174
+      },
+      "OverviewLocKey": "HERO_QUEST_PROFESSORBRAINSTORM_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    },
+    {
+      "Id": "H_Professor_5",
+      "Rewards": {
+        "gems": 15,
+        "silver": 0,
+        "sparks": 0,
+        "pack": [],
+        "cardId": null
+      },
+      "OverviewLocKey": "HERO_QUEST_PROFESSORBRAINSTORM_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    },
+    {
+      "Id": "H_Professor_6",
+      "Rewards": {
+        "gems": 15,
+        "silver": 0,
+        "sparks": 0,
+        "pack": [],
+        "cardId": null
+      },
+      "OverviewLocKey": "HERO_QUEST_PROFESSORBRAINSTORM_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    },
+    {
+      "Id": "H_Professor_7",
+      "Rewards": {
+        "gems": 0,
+        "silver": 0,
+        "sparks": 250,
+        "pack": [],
+        "cardId": null
+      },
+      "OverviewLocKey": "HERO_QUEST_PROFESSORBRAINSTORM_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    },
+    {
+      "Id": "H_Professor_8",
+      "Rewards": {
+        "gems": 15,
+        "silver": 0,
+        "sparks": 0,
+        "pack": [],
+        "cardId": null
+      },
+      "OverviewLocKey": "HERO_QUEST_PROFESSORBRAINSTORM_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    },
+    {
+      "Id": "H_Professor_9",
+      "Rewards": {
+        "gems": 0,
+        "silver": 0,
+        "sparks": 200,
+        "pack": [],
+        "cardId": null
+      },
+      "OverviewLocKey": "HERO_QUEST_PROFESSORBRAINSTORM_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    },
+    {
+      "Id": "H_Professor_10",
+      "Rewards": {
+        "gems": 0,
+        "silver": 0,
+        "sparks": 0,
+        "pack": [
+          "DoomAndBloom_ProfessorBrainstorm"
+        ],
+        "cardId": null
+      },
+      "OverviewLocKey": "HERO_QUEST_PROFESSORBRAINSTORM_OVERVIEW",
+      "$type": "PvZCards.Game.QuestChainJson"
+    }
+  ]
+]

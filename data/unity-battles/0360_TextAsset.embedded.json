@@ -1,0 +1,33 @@
+[
+  {
+    "QuestId": "H_Disco_2",
+    "GoalAmt": 3,
+    "RewardTiers": [
+      0
+    ],
+    "RelevantFactions": 1,
+    "Title": "HERO_QUEST_ELECTRICBOOGALOO_2_TITLE",
+    "Description": "HERO_QUEST_ELECTRICBOOGALOO_2_DESC",
+    "Trigger": 0,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 1,
+        "Value": [
+          {
+            "Faction": 1,
+            "$type": "PvZCards.Quests.QuestConstraints.FactionConstraintData"
+          },
+          {
+            "SubType": 8,
+            "$type": "PvZCards.Quests.QuestConstraints.SubtypeConstraintData"
+          },
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

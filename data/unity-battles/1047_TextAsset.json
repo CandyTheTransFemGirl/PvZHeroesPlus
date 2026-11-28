@@ -1,0 +1,4 @@
+{
+  "m_Name": "R_Destroy25P",
+  "m_Script": "{\"QuestId\":\"R_Destroy25P\",\"GoalAmt\":25,\"RewardTiers\":[0],\"RelevantFactions\":1,\"Title\":\"QUEST_DESTROY_25_PLANTS_TITLE\",\"Description\":\"QUEST_DESTROY_25_PLANTS_DESCRIPTION\",\"Trigger\":21,\"Incrementer\":0,\"Constraints\":[{\"Key\":1,\"Value\":[{\"Faction\":0,\"$type\":\"PvZCards.Quests.QuestConstraints.FactionConstraintData\"},{\"IsLocallyOwned\":false,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"},{\"Query\":{\"$type\":\"PvZCards.Engine.Queries.FighterQuery\"},\"Name\":\"Fighter\",\"$type\":\"PvZCards.Quests.QuestConstraints.GenericQueryConstraintData\"}]}]}"
+}

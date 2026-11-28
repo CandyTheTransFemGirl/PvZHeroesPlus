@@ -1,0 +1,19 @@
+[
+  {
+    "QuestId": "F_UnlockZombieHero2",
+    "Title": "QUEST_F_UNLOCK_ZOMBIE_HERO_2_TITLE",
+    "Description": "QUEST_F_UNLOCK_ZOMBIE_HERO_2_DESCRIPTION",
+    "RewardTiers": [
+      11
+    ],
+    "RelevantFactions": 1,
+    "QuestEvents": [
+      {
+        "GamesPlayedToFulfill": 15,
+        "QuestId": "F_UnlockZombieHero2",
+        "EventId": "FeatureUnlock",
+        "$type": "PvZCards.Quests.FeatureUnlockQuestEventConfig"
+      }
+    ]
+  }
+]

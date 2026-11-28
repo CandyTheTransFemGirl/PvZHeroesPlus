@@ -1,0 +1,39 @@
+[
+  {
+    "QuestId": "R_Do200DamageAsZombie",
+    "GoalAmt": 200,
+    "RewardTiers": [
+      4
+    ],
+    "RelevantFactions": 1,
+    "Title": "QUEST_HEROES_ELITE_TITLE",
+    "Description": "QUEST_DO_200_DAMAGE_AS_ZOMBIE_DESCRIPTION",
+    "Trigger": 1,
+    "Incrementer": 1,
+    "Constraints": [
+      {
+        "Key": 1,
+        "Value": [
+          {
+            "Faction": 0,
+            "$type": "PvZCards.Quests.QuestConstraints.FactionConstraintData"
+          },
+          {
+            "ComponentType": "PvZCards.Engine.Components.Player",
+            "Name": "Player",
+            "$type": "PvZCards.Quests.QuestConstraints.HasComponentConstraintData"
+          }
+        ]
+      },
+      {
+        "Key": 0,
+        "Value": [
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

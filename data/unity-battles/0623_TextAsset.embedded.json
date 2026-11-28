@@ -1,0 +1,38 @@
+[
+  {
+    "QuestId": "R_Bounce_1_Card",
+    "GoalAmt": 1,
+    "RewardTiers": [
+      0
+    ],
+    "RelevantFactions": 2,
+    "Title": "QUEST_BOUNCE_1_CARD_TITLE",
+    "Description": "QUEST_BOUNCE_1_CARD_DESCRIPTION",
+    "Trigger": 9,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 0,
+        "Value": [
+          {
+            "Faction": 2,
+            "$type": "PvZCards.Quests.QuestConstraints.FactionConstraintData"
+          },
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          }
+        ]
+      },
+      {
+        "Key": 1,
+        "Value": [
+          {
+            "Faction": 2,
+            "$type": "PvZCards.Quests.QuestConstraints.FactionConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "QuestId": "F_UnlockMulligan",
+    "Title": "QUEST_F_UNLOCK_MULLIGAN_TITLE",
+    "Description": "QUEST_F_UNLOCK_MULLIGAN_DESCRIPTION",
+    "RewardTiers": [
+      7
+    ],
+    "RelevantFactions": 0,
+    "QuestEvents": [
+      {
+        "GamesPlayedToFulfill": 3,
+        "QuestId": "F_UnlockMulligan",
+        "EventId": "FeatureUnlock",
+        "$type": "PvZCards.Quests.FeatureUnlockQuestEventConfig"
+      }
+    ]
+  }
+]

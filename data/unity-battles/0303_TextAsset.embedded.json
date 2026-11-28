@@ -1,0 +1,31 @@
+[
+  {
+    "QuestId": "H_Spudow_8",
+    "GoalAmt": 1,
+    "RewardTiers": [
+      0
+    ],
+    "RelevantFactions": 0,
+    "Title": "HERO_QUEST_SPUDOW_8_TITLE",
+    "Description": "HERO_QUEST_SPUDOW_8_DESC",
+    "Trigger": 20,
+    "Incrementer": 5,
+    "Constraints": [
+      {
+        "Key": 0,
+        "Value": [
+          {
+            "Exclude": false,
+            "CardEntry": {
+              "Faction": 2,
+              "CardGuid": 293,
+              "Guid": "2be6972d-45fa-4589-95f8-ec6c2fdabb2e",
+              "NumCopies": 1
+            },
+            "$type": "PvZCards.Quests.QuestConstraints.CardIdConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

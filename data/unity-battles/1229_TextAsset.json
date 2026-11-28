@@ -1,0 +1,4 @@
+{
+  "m_Name": "L_TeamBuilder",
+  "m_Script": "{\"QuestId\":\"L_TeamBuilder\",\"Title\":\"QUEST_BUILDER_TITLE\",\"Description\":\"QUEST_BUILDER_DESCRIPTION\",\"RewardTiers\":[2],\"RelevantFactions\":2,\"QuestEvents\":[{\"ScreenName\":\"TeamBuilder\",\"TriggerConfig\":{\"Type\":0,\"CardId\":0,\"TurnNumber\":0,\"RecordType\":0},\"QuestId\":\"L_TeamBuilder\",\"EventId\":\"NavigateToScreen\",\"$type\":\"PvZCards.Core.Data.NavigateToScreenQuestEventConfig\"}]}"
+}

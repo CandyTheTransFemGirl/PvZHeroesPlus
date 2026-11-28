@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_Sunflower_7",
+  "m_Script": "{\"QuestId\":\"H_Sunflower_7\",\"GoalAmt\":6,\"RewardTiers\":[10],\"RelevantFactions\":0,\"Title\":\"HERO_QUEST_SOLARFLARE_7_TITLE\",\"Description\":\"HERO_QUEST_SOLARFLARE_7_DESC\",\"Trigger\":19,\"Incrementer\":4,\"Constraints\":[{\"Key\":1,\"Value\":[{\"Faction\":0,\"$type\":\"PvZCards.Quests.QuestConstraints.FactionConstraintData\"}]},{\"Key\":0,\"Value\":[{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"}]}]}"
+}

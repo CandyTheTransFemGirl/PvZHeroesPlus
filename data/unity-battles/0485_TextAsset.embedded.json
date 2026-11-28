@@ -1,0 +1,44 @@
+[
+  {
+    "QuestId": "H_Spudow_2",
+    "GoalAmt": 1,
+    "RewardTiers": [
+      0
+    ],
+    "RelevantFactions": 0,
+    "Title": "HERO_QUEST_SPUDOW_2_TITLE",
+    "Description": "HERO_QUEST_SPUDOW_2_DESC",
+    "Trigger": 14,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 4,
+        "Value": [
+          {
+            "Count": 1,
+            "ComparisonOperator": 2,
+            "Constraints": [
+              {
+                "Exclude": false,
+                "CardEntry": {
+                  "Faction": 0,
+                  "CardGuid": 107,
+                  "Guid": "627d117b-a687-47ed-99bf-0301850012aa",
+                  "NumCopies": 1
+                },
+                "$type": "PvZCards.Quests.QuestConstraints.CardIdConstraintData"
+              }
+            ],
+            "$type": "PvZCards.Quests.QuestConstraints.EntityCountContraintData"
+          },
+          {
+            "Hero": {
+              "HeroId": "Spudow"
+            },
+            "$type": "PvZCards.Quests.QuestConstraints.SelectedHeroConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

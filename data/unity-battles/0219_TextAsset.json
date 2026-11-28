@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_BrainFreeze_4",
+  "m_Script": "{\"QuestId\":\"H_BrainFreeze_4\",\"GoalAmt\":1,\"RewardTiers\":[],\"RelevantFactions\":1,\"Title\":\"HERO_QUEST_BRAINFREEZE_4_TITLE\",\"Description\":\"HERO_QUEST_BRAINFREEZE_4_DESC\",\"Trigger\":20,\"Incrementer\":5,\"Constraints\":[{\"Key\":0,\"Value\":[{\"Exclude\":false,\"CardEntry\":{\"Faction\":1,\"CardGuid\":204,\"Guid\":\"d9958a86-9798-4597-9b44-b6483f03304a\",\"NumCopies\":1},\"$type\":\"PvZCards.Quests.QuestConstraints.CardIdConstraintData\"}]}]}"
+}

@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_WallKnight_5",
+  "m_Script": "{\"QuestId\":\"H_WallKnight_5\",\"GoalAmt\":1,\"RewardTiers\":[0],\"RelevantFactions\":0,\"Title\":\"HERO_QUEST_WALLKNIGHT_5_TITLE\",\"Description\":\"HERO_QUEST_WALLKNIGHT_5_DESC\",\"Trigger\":14,\"Incrementer\":0,\"Constraints\":[{\"Key\":4,\"Value\":[{\"Turn\":4,\"ComparisonOperator\":0,\"$type\":\"PvZCards.Quests.QuestConstraints.TurnCountContraintData\"},{\"Health\":20,\"ComparisonOperator\":2,\"Faction\":0,\"$type\":\"PvZCards.Quests.QuestConstraints.PlayerHealthContraintData\"}]}]}"
+}

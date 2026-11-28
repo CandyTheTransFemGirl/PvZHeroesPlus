@@ -1,0 +1,38 @@
+[
+  {
+    "QuestId": "H_CptBrainz_5",
+    "GoalAmt": 3,
+    "RewardTiers": [
+      0
+    ],
+    "RelevantFactions": 1,
+    "Title": "HERO_QUEST_SUPERBRAINZ_5_TITLE",
+    "Description": "HERO_QUEST_SUPERBRAINZ_5_DESC",
+    "Trigger": 4,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 0,
+        "Value": [
+          {
+            "Faction": 1,
+            "$type": "PvZCards.Quests.QuestConstraints.FactionConstraintData"
+          },
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          }
+        ]
+      },
+      {
+        "Key": 1,
+        "Value": [
+          {
+            "Faction": 1,
+            "$type": "PvZCards.Quests.QuestConstraints.FactionConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

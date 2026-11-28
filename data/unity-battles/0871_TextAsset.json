@@ -1,0 +1,4 @@
+{
+  "m_Name": "R_3Nuts",
+  "m_Script": "{\"QuestId\":\"R_3Nuts\",\"GoalAmt\":3,\"RewardTiers\":[0],\"RelevantFactions\":0,\"Title\":\"QUEST_PLAY_3_NUT_TITLE\",\"Description\":\"QUEST_PLAY_3_NUT_DESCRIPTION\",\"Trigger\":0,\"Incrementer\":0,\"Constraints\":[{\"Key\":1,\"Value\":[{\"SubType\":5,\"$type\":\"PvZCards.Quests.QuestConstraints.SubtypeConstraintData\"},{\"Faction\":0,\"$type\":\"PvZCards.Quests.QuestConstraints.FactionConstraintData\"},{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"}]}]}"
+}

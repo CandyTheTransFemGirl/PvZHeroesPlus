@@ -1,0 +1,40 @@
+[
+  {
+    "QuestId": "R_Play10Monstersevent",
+    "GoalAmt": 10,
+    "RewardTiers": [
+      0
+    ],
+    "RelevantFactions": 1,
+    "Title": "QUEST_PLAY_10_MONSTERS_EVENT_TITLE",
+    "Description": "QUEST_PLAY_10_MONSTERS_EVENT_DESCRIPTION",
+    "Trigger": 0,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 1,
+        "Value": [
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          },
+          {
+            "Query": {
+              "$type": "PvZCards.Engine.Queries.FighterQuery"
+            },
+            "Name": "Fighter",
+            "$type": "PvZCards.Quests.QuestConstraints.GenericQueryConstraintData"
+          },
+          {
+            "Faction": 1,
+            "$type": "PvZCards.Quests.QuestConstraints.FactionConstraintData"
+          },
+          {
+            "SubType": 39,
+            "$type": "PvZCards.Quests.QuestConstraints.SubtypeConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

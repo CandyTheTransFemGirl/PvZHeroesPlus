@@ -1,0 +1,6870 @@
+[
+  {
+    "GracePeriod": 5356800,
+    "Events": {
+      "7": {
+        "Name": "RegiftingZombie",
+        "EventId": 7,
+        "Card": 402,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1481652000,
+        "EndDate": 1482256800
+      },
+      "8": {
+        "Name": "PearCub",
+        "EventId": 8,
+        "Card": 424,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1482256800,
+        "EndDate": 1482861600
+      },
+      "9": {
+        "Name": "OverstuffedZombie",
+        "EventId": 9,
+        "Card": 495,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1482861600,
+        "EndDate": 1483466400
+      },
+      "10": {
+        "Name": "Toadstool",
+        "EventId": 10,
+        "Card": 480,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1483466400,
+        "EndDate": 1484071200
+      },
+      "93": {
+        "Name": "Toadstool",
+        "EventId": 93,
+        "Card": 480,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1514916000,
+        "EndDate": 1515520800
+      },
+      "94": {
+        "Name": "Toadstool",
+        "EventId": 94,
+        "Card": 480,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1546365600,
+        "EndDate": 1546970400
+      },
+      "95": {
+        "Name": "Toadstool",
+        "EventId": 95,
+        "Card": 480,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1577815200,
+        "EndDate": 1578420000
+      },
+      "96": {
+        "Name": "Toadstool",
+        "EventId": 96,
+        "Card": 480,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1609264800,
+        "EndDate": 1609869600
+      },
+      "97": {
+        "Name": "Toadstool",
+        "EventId": 97,
+        "Card": 480,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1640714400,
+        "EndDate": 1641319200
+      },
+      "98": {
+        "Name": "Toadstool",
+        "EventId": 98,
+        "Card": 480,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1672164000,
+        "EndDate": 1672768800
+      },
+      "99": {
+        "Name": "Toadstool",
+        "EventId": 99,
+        "Card": 480,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1703613600,
+        "EndDate": 1704218400
+      },
+      "100": {
+        "Name": "Toadstool",
+        "EventId": 100,
+        "Card": 480,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1735063200,
+        "EndDate": 1735668000
+      },
+      "101": {
+        "Name": "Toadstool",
+        "EventId": 101,
+        "Card": 480,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1766512800,
+        "EndDate": 1767117600
+      },
+      "11": {
+        "Name": "Gargologist",
+        "EventId": 11,
+        "Card": 536,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1484071200,
+        "EndDate": 1484676000
+      },
+      "103": {
+        "Name": "Gargologist",
+        "EventId": 103,
+        "Card": 536,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1515520800,
+        "EndDate": 1516125600
+      },
+      "104": {
+        "Name": "Gargologist",
+        "EventId": 104,
+        "Card": 536,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1546970400,
+        "EndDate": 1547575200
+      },
+      "105": {
+        "Name": "Gargologist",
+        "EventId": 105,
+        "Card": 536,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1578420000,
+        "EndDate": 1579024800
+      },
+      "106": {
+        "Name": "Gargologist",
+        "EventId": 106,
+        "Card": 536,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1609869600,
+        "EndDate": 1610474400
+      },
+      "107": {
+        "Name": "Gargologist",
+        "EventId": 107,
+        "Card": 536,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1641319200,
+        "EndDate": 1641924000
+      },
+      "108": {
+        "Name": "Gargologist",
+        "EventId": 108,
+        "Card": 536,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1672768800,
+        "EndDate": 1673373600
+      },
+      "109": {
+        "Name": "Gargologist",
+        "EventId": 109,
+        "Card": 536,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1704218400,
+        "EndDate": 1704823200
+      },
+      "110": {
+        "Name": "Gargologist",
+        "EventId": 110,
+        "Card": 536,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1735668000,
+        "EndDate": 1736272800
+      },
+      "111": {
+        "Name": "Gargologist",
+        "EventId": 111,
+        "Card": 536,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1767117600,
+        "EndDate": 1767722400
+      },
+      "12": {
+        "Name": "EnergyDrinkZombie",
+        "EventId": 12,
+        "Card": 494,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1484676000,
+        "EndDate": 1485280800
+      },
+      "113": {
+        "Name": "EnergyDrinkZombie",
+        "EventId": 113,
+        "Card": 494,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1516125600,
+        "EndDate": 1516730400
+      },
+      "114": {
+        "Name": "EnergyDrinkZombie",
+        "EventId": 114,
+        "Card": 494,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1547575200,
+        "EndDate": 1548180000
+      },
+      "115": {
+        "Name": "EnergyDrinkZombie",
+        "EventId": 115,
+        "Card": 494,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1579024800,
+        "EndDate": 1579629600
+      },
+      "116": {
+        "Name": "EnergyDrinkZombie",
+        "EventId": 116,
+        "Card": 494,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1610474400,
+        "EndDate": 1611079200
+      },
+      "117": {
+        "Name": "EnergyDrinkZombie",
+        "EventId": 117,
+        "Card": 494,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1641924000,
+        "EndDate": 1642528800
+      },
+      "118": {
+        "Name": "EnergyDrinkZombie",
+        "EventId": 118,
+        "Card": 494,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1673373600,
+        "EndDate": 1673978400
+      },
+      "119": {
+        "Name": "EnergyDrinkZombie",
+        "EventId": 119,
+        "Card": 494,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1704823200,
+        "EndDate": 1705428000
+      },
+      "120": {
+        "Name": "EnergyDrinkZombie",
+        "EventId": 120,
+        "Card": 494,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1736272800,
+        "EndDate": 1736877600
+      },
+      "121": {
+        "Name": "EnergyDrinkZombie",
+        "EventId": 121,
+        "Card": 494,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1767722400,
+        "EndDate": 1768327200
+      },
+      "13": {
+        "Name": "FireRooster",
+        "EventId": 13,
+        "Card": 550,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1485280800,
+        "EndDate": 1485885600
+      },
+      "123": {
+        "Name": "FireRooster",
+        "EventId": 123,
+        "Card": 550,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1516730400,
+        "EndDate": 1517335200
+      },
+      "124": {
+        "Name": "FireRooster",
+        "EventId": 124,
+        "Card": 550,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1548180000,
+        "EndDate": 1548784800
+      },
+      "125": {
+        "Name": "FireRooster",
+        "EventId": 125,
+        "Card": 550,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1579629600,
+        "EndDate": 1580234400
+      },
+      "126": {
+        "Name": "FireRooster",
+        "EventId": 126,
+        "Card": 550,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1611079200,
+        "EndDate": 1611684000
+      },
+      "127": {
+        "Name": "FireRooster",
+        "EventId": 127,
+        "Card": 550,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1642528800,
+        "EndDate": 1643133600
+      },
+      "128": {
+        "Name": "FireRooster",
+        "EventId": 128,
+        "Card": 550,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1673978400,
+        "EndDate": 1674583200
+      },
+      "129": {
+        "Name": "FireRooster",
+        "EventId": 129,
+        "Card": 550,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1705428000,
+        "EndDate": 1706032800
+      },
+      "130": {
+        "Name": "FireRooster",
+        "EventId": 130,
+        "Card": 550,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1736877600,
+        "EndDate": 1737482400
+      },
+      "131": {
+        "Name": "FireRooster",
+        "EventId": 131,
+        "Card": 550,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1768327200,
+        "EndDate": 1768932000
+      },
+      "14": {
+        "Name": "DefensiveEnd",
+        "EventId": 14,
+        "Card": 534,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1485885600,
+        "EndDate": 1486490400
+      },
+      "133": {
+        "Name": "DefensiveEnd",
+        "EventId": 133,
+        "Card": 534,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1517335200,
+        "EndDate": 1517940000
+      },
+      "134": {
+        "Name": "DefensiveEnd",
+        "EventId": 134,
+        "Card": 534,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1548784800,
+        "EndDate": 1549389600
+      },
+      "135": {
+        "Name": "DefensiveEnd",
+        "EventId": 135,
+        "Card": 534,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1580234400,
+        "EndDate": 1580839200
+      },
+      "136": {
+        "Name": "DefensiveEnd",
+        "EventId": 136,
+        "Card": 534,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1611684000,
+        "EndDate": 1612288800
+      },
+      "137": {
+        "Name": "DefensiveEnd",
+        "EventId": 137,
+        "Card": 534,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1643133600,
+        "EndDate": 1643738400
+      },
+      "138": {
+        "Name": "DefensiveEnd",
+        "EventId": 138,
+        "Card": 534,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1674583200,
+        "EndDate": 1675188000
+      },
+      "139": {
+        "Name": "DefensiveEnd",
+        "EventId": 139,
+        "Card": 534,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1706032800,
+        "EndDate": 1706637600
+      },
+      "140": {
+        "Name": "DefensiveEnd",
+        "EventId": 140,
+        "Card": 534,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1737482400,
+        "EndDate": 1738087200
+      },
+      "141": {
+        "Name": "DefensiveEnd",
+        "EventId": 141,
+        "Card": 534,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1768932000,
+        "EndDate": 1769536800
+      },
+      "15": {
+        "Name": "BloomingHearts",
+        "EventId": 15,
+        "Card": 439,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1486490400,
+        "EndDate": 1487095200
+      },
+      "143": {
+        "Name": "BloomingHearts",
+        "EventId": 143,
+        "Card": 439,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1517940000,
+        "EndDate": 1518544800
+      },
+      "144": {
+        "Name": "BloomingHearts",
+        "EventId": 144,
+        "Card": 439,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1549389600,
+        "EndDate": 1549994400
+      },
+      "145": {
+        "Name": "BloomingHearts",
+        "EventId": 145,
+        "Card": 439,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1580839200,
+        "EndDate": 1581444000
+      },
+      "146": {
+        "Name": "BloomingHearts",
+        "EventId": 146,
+        "Card": 439,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1612288800,
+        "EndDate": 1612893600
+      },
+      "147": {
+        "Name": "BloomingHearts",
+        "EventId": 147,
+        "Card": 439,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1643738400,
+        "EndDate": 1644343200
+      },
+      "148": {
+        "Name": "BloomingHearts",
+        "EventId": 148,
+        "Card": 439,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1675188000,
+        "EndDate": 1675792800
+      },
+      "149": {
+        "Name": "BloomingHearts",
+        "EventId": 149,
+        "Card": 439,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1706637600,
+        "EndDate": 1707242400
+      },
+      "150": {
+        "Name": "BloomingHearts",
+        "EventId": 150,
+        "Card": 439,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1738087200,
+        "EndDate": 1738692000
+      },
+      "151": {
+        "Name": "BloomingHearts",
+        "EventId": 151,
+        "Card": 439,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1769536800,
+        "EndDate": 1770141600
+      },
+      "16": {
+        "Name": "StupidCupid",
+        "EventId": 16,
+        "Card": 520,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1487095200,
+        "EndDate": 1487700000
+      },
+      "153": {
+        "Name": "StupidCupid",
+        "EventId": 153,
+        "Card": 520,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1518544800,
+        "EndDate": 1519149600
+      },
+      "154": {
+        "Name": "StupidCupid",
+        "EventId": 154,
+        "Card": 520,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1549994400,
+        "EndDate": 1550599200
+      },
+      "155": {
+        "Name": "StupidCupid",
+        "EventId": 155,
+        "Card": 520,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1581444000,
+        "EndDate": 1582048800
+      },
+      "156": {
+        "Name": "StupidCupid",
+        "EventId": 156,
+        "Card": 520,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1612893600,
+        "EndDate": 1613498400
+      },
+      "157": {
+        "Name": "StupidCupid",
+        "EventId": 157,
+        "Card": 520,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1644343200,
+        "EndDate": 1644948000
+      },
+      "158": {
+        "Name": "StupidCupid",
+        "EventId": 158,
+        "Card": 520,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1675792800,
+        "EndDate": 1676397600
+      },
+      "159": {
+        "Name": "StupidCupid",
+        "EventId": 159,
+        "Card": 520,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1707242400,
+        "EndDate": 1707847200
+      },
+      "160": {
+        "Name": "StupidCupid",
+        "EventId": 160,
+        "Card": 520,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1738692000,
+        "EndDate": 1739296800
+      },
+      "161": {
+        "Name": "StupidCupid",
+        "EventId": 161,
+        "Card": 520,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1770141600,
+        "EndDate": 1770746400
+      },
+      "17": {
+        "Name": "Sportacus",
+        "EventId": 17,
+        "Card": 555,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1487700000,
+        "EndDate": 1488304800
+      },
+      "163": {
+        "Name": "Sportacus",
+        "EventId": 163,
+        "Card": 555,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1519149600,
+        "EndDate": 1519754400
+      },
+      "164": {
+        "Name": "Sportacus",
+        "EventId": 164,
+        "Card": 555,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1550599200,
+        "EndDate": 1551204000
+      },
+      "165": {
+        "Name": "Sportacus",
+        "EventId": 165,
+        "Card": 555,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1582048800,
+        "EndDate": 1582653600
+      },
+      "166": {
+        "Name": "Sportacus",
+        "EventId": 166,
+        "Card": 555,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1613498400,
+        "EndDate": 1614103200
+      },
+      "167": {
+        "Name": "Sportacus",
+        "EventId": 167,
+        "Card": 555,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1644948000,
+        "EndDate": 1645552800
+      },
+      "168": {
+        "Name": "Sportacus",
+        "EventId": 168,
+        "Card": 555,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1676397600,
+        "EndDate": 1677002400
+      },
+      "169": {
+        "Name": "Sportacus",
+        "EventId": 169,
+        "Card": 555,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1707847200,
+        "EndDate": 1708452000
+      },
+      "170": {
+        "Name": "Sportacus",
+        "EventId": 170,
+        "Card": 555,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1739296800,
+        "EndDate": 1739901600
+      },
+      "171": {
+        "Name": "Sportacus",
+        "EventId": 171,
+        "Card": 555,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1770746400,
+        "EndDate": 1771351200
+      },
+      "18": {
+        "Name": "BonusTrackBuckethead",
+        "EventId": 18,
+        "Card": 553,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1488304800,
+        "EndDate": 1488909600
+      },
+      "173": {
+        "Name": "BonusTrackBuckethead",
+        "EventId": 173,
+        "Card": 553,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1519754400,
+        "EndDate": 1520359200
+      },
+      "174": {
+        "Name": "BonusTrackBuckethead",
+        "EventId": 174,
+        "Card": 553,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1551204000,
+        "EndDate": 1551808800
+      },
+      "175": {
+        "Name": "BonusTrackBuckethead",
+        "EventId": 175,
+        "Card": 553,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1582653600,
+        "EndDate": 1583258400
+      },
+      "176": {
+        "Name": "BonusTrackBuckethead",
+        "EventId": 176,
+        "Card": 553,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1614103200,
+        "EndDate": 1614708000
+      },
+      "177": {
+        "Name": "BonusTrackBuckethead",
+        "EventId": 177,
+        "Card": 553,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1645552800,
+        "EndDate": 1646157600
+      },
+      "178": {
+        "Name": "BonusTrackBuckethead",
+        "EventId": 178,
+        "Card": 553,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1677002400,
+        "EndDate": 1677607200
+      },
+      "179": {
+        "Name": "BonusTrackBuckethead",
+        "EventId": 179,
+        "Card": 553,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1708452000,
+        "EndDate": 1709056800
+      },
+      "180": {
+        "Name": "BonusTrackBuckethead",
+        "EventId": 180,
+        "Card": 553,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1739901600,
+        "EndDate": 1740506400
+      },
+      "181": {
+        "Name": "BonusTrackBuckethead",
+        "EventId": 181,
+        "Card": 553,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1771351200,
+        "EndDate": 1771956000
+      },
+      "19": {
+        "Name": "ElectricBlueberry",
+        "EventId": 19,
+        "Card": 437,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1488909600,
+        "EndDate": 1489514400
+      },
+      "183": {
+        "Name": "ElectricBlueberry",
+        "EventId": 183,
+        "Card": 437,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1520359200,
+        "EndDate": 1520964000
+      },
+      "184": {
+        "Name": "ElectricBlueberry",
+        "EventId": 184,
+        "Card": 437,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1551808800,
+        "EndDate": 1552413600
+      },
+      "185": {
+        "Name": "ElectricBlueberry",
+        "EventId": 185,
+        "Card": 437,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1583258400,
+        "EndDate": 1583863200
+      },
+      "186": {
+        "Name": "ElectricBlueberry",
+        "EventId": 186,
+        "Card": 437,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1614708000,
+        "EndDate": 1615312800
+      },
+      "187": {
+        "Name": "ElectricBlueberry",
+        "EventId": 187,
+        "Card": 437,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1646157600,
+        "EndDate": 1646762400
+      },
+      "188": {
+        "Name": "ElectricBlueberry",
+        "EventId": 188,
+        "Card": 437,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1677607200,
+        "EndDate": 1678212000
+      },
+      "189": {
+        "Name": "ElectricBlueberry",
+        "EventId": 189,
+        "Card": 437,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1709056800,
+        "EndDate": 1709661600
+      },
+      "190": {
+        "Name": "ElectricBlueberry",
+        "EventId": 190,
+        "Card": 437,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1740506400,
+        "EndDate": 1741111200
+      },
+      "191": {
+        "Name": "ElectricBlueberry",
+        "EventId": 191,
+        "Card": 437,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1771956000,
+        "EndDate": 1772560800
+      },
+      "20": {
+        "Name": "LuckyClover",
+        "EventId": 20,
+        "Card": 551,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1489514400,
+        "EndDate": 1490119200
+      },
+      "193": {
+        "Name": "LuckyClover",
+        "EventId": 193,
+        "Card": 551,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1520964000,
+        "EndDate": 1521568800
+      },
+      "194": {
+        "Name": "LuckyClover",
+        "EventId": 194,
+        "Card": 551,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1552413600,
+        "EndDate": 1553018400
+      },
+      "195": {
+        "Name": "LuckyClover",
+        "EventId": 195,
+        "Card": 551,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1583863200,
+        "EndDate": 1584468000
+      },
+      "196": {
+        "Name": "LuckyClover",
+        "EventId": 196,
+        "Card": 551,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1615312800,
+        "EndDate": 1615917600
+      },
+      "197": {
+        "Name": "LuckyClover",
+        "EventId": 197,
+        "Card": 551,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1646762400,
+        "EndDate": 1647367200
+      },
+      "198": {
+        "Name": "LuckyClover",
+        "EventId": 198,
+        "Card": 551,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1678212000,
+        "EndDate": 1678816800
+      },
+      "199": {
+        "Name": "LuckyClover",
+        "EventId": 199,
+        "Card": 551,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1709661600,
+        "EndDate": 1710266400
+      },
+      "200": {
+        "Name": "LuckyClover",
+        "EventId": 200,
+        "Card": 551,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1741111200,
+        "EndDate": 1741716000
+      },
+      "201": {
+        "Name": "LuckyClover",
+        "EventId": 201,
+        "Card": 551,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1772560800,
+        "EndDate": 1773165600
+      },
+      "21": {
+        "Name": "Shamrocket",
+        "EventId": 21,
+        "Card": 554,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1490119200,
+        "EndDate": 1490724000
+      },
+      "203": {
+        "Name": "Shamrocket",
+        "EventId": 203,
+        "Card": 554,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1521568800,
+        "EndDate": 1522173600
+      },
+      "204": {
+        "Name": "Shamrocket",
+        "EventId": 204,
+        "Card": 554,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1553018400,
+        "EndDate": 1553623200
+      },
+      "205": {
+        "Name": "Shamrocket",
+        "EventId": 205,
+        "Card": 554,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1584468000,
+        "EndDate": 1585072800
+      },
+      "206": {
+        "Name": "Shamrocket",
+        "EventId": 206,
+        "Card": 554,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1615917600,
+        "EndDate": 1616522400
+      },
+      "207": {
+        "Name": "Shamrocket",
+        "EventId": 207,
+        "Card": 554,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1647367200,
+        "EndDate": 1647972000
+      },
+      "208": {
+        "Name": "Shamrocket",
+        "EventId": 208,
+        "Card": 554,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1678816800,
+        "EndDate": 1679421600
+      },
+      "209": {
+        "Name": "Shamrocket",
+        "EventId": 209,
+        "Card": 554,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1710266400,
+        "EndDate": 1710871200
+      },
+      "210": {
+        "Name": "Shamrocket",
+        "EventId": 210,
+        "Card": 554,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1741716000,
+        "EndDate": 1742320800
+      },
+      "211": {
+        "Name": "Shamrocket",
+        "EventId": 211,
+        "Card": 554,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1773165600,
+        "EndDate": 1773770400
+      },
+      "22": {
+        "Name": "Spyris",
+        "EventId": 22,
+        "Card": 466,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1490724000,
+        "EndDate": 1491328800
+      },
+      "213": {
+        "Name": "Spyris",
+        "EventId": 213,
+        "Card": 466,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1522173600,
+        "EndDate": 1522778400
+      },
+      "214": {
+        "Name": "Spyris",
+        "EventId": 214,
+        "Card": 466,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1553623200,
+        "EndDate": 1554228000
+      },
+      "215": {
+        "Name": "Spyris",
+        "EventId": 215,
+        "Card": 466,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1585072800,
+        "EndDate": 1585677600
+      },
+      "216": {
+        "Name": "Spyris",
+        "EventId": 216,
+        "Card": 466,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1616522400,
+        "EndDate": 1617127200
+      },
+      "217": {
+        "Name": "Spyris",
+        "EventId": 217,
+        "Card": 466,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1647972000,
+        "EndDate": 1648576800
+      },
+      "218": {
+        "Name": "Spyris",
+        "EventId": 218,
+        "Card": 466,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1679421600,
+        "EndDate": 1680026400
+      },
+      "219": {
+        "Name": "Spyris",
+        "EventId": 219,
+        "Card": 466,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1710871200,
+        "EndDate": 1711476000
+      },
+      "220": {
+        "Name": "Spyris",
+        "EventId": 220,
+        "Card": 466,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1742320800,
+        "EndDate": 1742925600
+      },
+      "221": {
+        "Name": "Spyris",
+        "EventId": 221,
+        "Card": 466,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1773770400,
+        "EndDate": 1774375200
+      },
+      "23": {
+        "Name": "Lily of the Valley",
+        "EventId": 23,
+        "Card": 451,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1491328800,
+        "EndDate": 1491933600
+      },
+      "223": {
+        "Name": "Lily of the Valley",
+        "EventId": 223,
+        "Card": 451,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1522778400,
+        "EndDate": 1523383200
+      },
+      "224": {
+        "Name": "Lily of the Valley",
+        "EventId": 224,
+        "Card": 451,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1554228000,
+        "EndDate": 1554832800
+      },
+      "225": {
+        "Name": "Lily of the Valley",
+        "EventId": 225,
+        "Card": 451,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1585677600,
+        "EndDate": 1586282400
+      },
+      "226": {
+        "Name": "Lily of the Valley",
+        "EventId": 226,
+        "Card": 451,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1617127200,
+        "EndDate": 1617732000
+      },
+      "227": {
+        "Name": "Lily of the Valley",
+        "EventId": 227,
+        "Card": 451,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1648576800,
+        "EndDate": 1649181600
+      },
+      "228": {
+        "Name": "Lily of the Valley",
+        "EventId": 228,
+        "Card": 451,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1680026400,
+        "EndDate": 1680631200
+      },
+      "229": {
+        "Name": "Lily of the Valley",
+        "EventId": 229,
+        "Card": 451,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1711476000,
+        "EndDate": 1712080800
+      },
+      "230": {
+        "Name": "Lily of the Valley",
+        "EventId": 230,
+        "Card": 451,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1742925600,
+        "EndDate": 1743530400
+      },
+      "231": {
+        "Name": "Lily of the Valley",
+        "EventId": 231,
+        "Card": 451,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1774375200,
+        "EndDate": 1774980000
+      },
+      "24": {
+        "Name": "Snake Grass",
+        "EventId": 24,
+        "Card": 452,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1491933600,
+        "EndDate": 1492538400
+      },
+      "233": {
+        "Name": "Snake Grass",
+        "EventId": 233,
+        "Card": 452,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1523383200,
+        "EndDate": 1523988000
+      },
+      "234": {
+        "Name": "Snake Grass",
+        "EventId": 234,
+        "Card": 452,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1554832800,
+        "EndDate": 1555437600
+      },
+      "235": {
+        "Name": "Snake Grass",
+        "EventId": 235,
+        "Card": 452,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1586282400,
+        "EndDate": 1586887200
+      },
+      "236": {
+        "Name": "Snake Grass",
+        "EventId": 236,
+        "Card": 452,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1617732000,
+        "EndDate": 1618336800
+      },
+      "237": {
+        "Name": "Snake Grass",
+        "EventId": 237,
+        "Card": 452,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1649181600,
+        "EndDate": 1649786400
+      },
+      "238": {
+        "Name": "Snake Grass",
+        "EventId": 238,
+        "Card": 452,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1680631200,
+        "EndDate": 1681236000
+      },
+      "239": {
+        "Name": "Snake Grass",
+        "EventId": 239,
+        "Card": 452,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1712080800,
+        "EndDate": 1712685600
+      },
+      "240": {
+        "Name": "Snake Grass",
+        "EventId": 240,
+        "Card": 452,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1743530400,
+        "EndDate": 1744135200
+      },
+      "241": {
+        "Name": "Snake Grass",
+        "EventId": 241,
+        "Card": 452,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1774980000,
+        "EndDate": 1775584800
+      },
+      "25": {
+        "Name": "Zombie High Diver",
+        "EventId": 25,
+        "Card": 547,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1492538400,
+        "EndDate": 1493143200
+      },
+      "243": {
+        "Name": "Zombie High Diver",
+        "EventId": 243,
+        "Card": 547,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1523988000,
+        "EndDate": 1524592800
+      },
+      "244": {
+        "Name": "Zombie High Diver",
+        "EventId": 244,
+        "Card": 547,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1555437600,
+        "EndDate": 1556042400
+      },
+      "245": {
+        "Name": "Zombie High Diver",
+        "EventId": 245,
+        "Card": 547,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1586887200,
+        "EndDate": 1587492000
+      },
+      "246": {
+        "Name": "Zombie High Diver",
+        "EventId": 246,
+        "Card": 547,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1618336800,
+        "EndDate": 1618941600
+      },
+      "247": {
+        "Name": "Zombie High Diver",
+        "EventId": 247,
+        "Card": 547,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1649786400,
+        "EndDate": 1650391200
+      },
+      "248": {
+        "Name": "Zombie High Diver",
+        "EventId": 248,
+        "Card": 547,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1681236000,
+        "EndDate": 1681840800
+      },
+      "249": {
+        "Name": "Zombie High Diver",
+        "EventId": 249,
+        "Card": 547,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1712685600,
+        "EndDate": 1713290400
+      },
+      "250": {
+        "Name": "Zombie High Diver",
+        "EventId": 250,
+        "Card": 547,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1744135200,
+        "EndDate": 1744740000
+      },
+      "251": {
+        "Name": "Zombie High Diver",
+        "EventId": 251,
+        "Card": 547,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1775584800,
+        "EndDate": 1776189600
+      },
+      "26": {
+        "Name": "Health Nut",
+        "EventId": 26,
+        "Card": 423,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1493143200,
+        "EndDate": 1493748000
+      },
+      "253": {
+        "Name": "Health Nut",
+        "EventId": 253,
+        "Card": 423,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1524592800,
+        "EndDate": 1525197600
+      },
+      "254": {
+        "Name": "Health Nut",
+        "EventId": 254,
+        "Card": 423,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1556042400,
+        "EndDate": 1556647200
+      },
+      "255": {
+        "Name": "Health Nut",
+        "EventId": 255,
+        "Card": 423,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1587492000,
+        "EndDate": 1588096800
+      },
+      "256": {
+        "Name": "Health Nut",
+        "EventId": 256,
+        "Card": 423,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1618941600,
+        "EndDate": 1619546400
+      },
+      "257": {
+        "Name": "Health Nut",
+        "EventId": 257,
+        "Card": 423,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1650391200,
+        "EndDate": 1650996000
+      },
+      "258": {
+        "Name": "Health Nut",
+        "EventId": 258,
+        "Card": 423,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1681840800,
+        "EndDate": 1682445600
+      },
+      "259": {
+        "Name": "Health Nut",
+        "EventId": 259,
+        "Card": 423,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1713290400,
+        "EndDate": 1713895200
+      },
+      "260": {
+        "Name": "Health Nut",
+        "EventId": 260,
+        "Card": 423,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1744740000,
+        "EndDate": 1745344800
+      },
+      "261": {
+        "Name": "Health Nut",
+        "EventId": 261,
+        "Card": 423,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1776189600,
+        "EndDate": 1776794400
+      },
+      "27": {
+        "Name": "Banana Split",
+        "EventId": 27,
+        "Card": 472,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1493748000,
+        "EndDate": 1494352800
+      },
+      "263": {
+        "Name": "Banana Split",
+        "EventId": 263,
+        "Card": 472,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1525197600,
+        "EndDate": 1525802400
+      },
+      "264": {
+        "Name": "Banana Split",
+        "EventId": 264,
+        "Card": 472,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1556647200,
+        "EndDate": 1557252000
+      },
+      "265": {
+        "Name": "Banana Split",
+        "EventId": 265,
+        "Card": 472,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1588096800,
+        "EndDate": 1588701600
+      },
+      "266": {
+        "Name": "Banana Split",
+        "EventId": 266,
+        "Card": 472,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1619546400,
+        "EndDate": 1620151200
+      },
+      "267": {
+        "Name": "Banana Split",
+        "EventId": 267,
+        "Card": 472,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1650996000,
+        "EndDate": 1651600800
+      },
+      "268": {
+        "Name": "Banana Split",
+        "EventId": 268,
+        "Card": 472,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1682445600,
+        "EndDate": 1683050400
+      },
+      "269": {
+        "Name": "Banana Split",
+        "EventId": 269,
+        "Card": 472,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1713895200,
+        "EndDate": 1714500000
+      },
+      "270": {
+        "Name": "Banana Split",
+        "EventId": 270,
+        "Card": 472,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1745344800,
+        "EndDate": 1745949600
+      },
+      "271": {
+        "Name": "Banana Split",
+        "EventId": 271,
+        "Card": 472,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1776794400,
+        "EndDate": 1777399200
+      },
+      "28": {
+        "Name": "Garlic",
+        "EventId": 28,
+        "Card": 426,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1494352800,
+        "EndDate": 1494957600
+      },
+      "273": {
+        "Name": "Garlic",
+        "EventId": 273,
+        "Card": 426,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1525802400,
+        "EndDate": 1526407200
+      },
+      "274": {
+        "Name": "Garlic",
+        "EventId": 274,
+        "Card": 426,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1557252000,
+        "EndDate": 1557856800
+      },
+      "275": {
+        "Name": "Garlic",
+        "EventId": 275,
+        "Card": 426,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1588701600,
+        "EndDate": 1589306400
+      },
+      "276": {
+        "Name": "Garlic",
+        "EventId": 276,
+        "Card": 426,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1620151200,
+        "EndDate": 1620756000
+      },
+      "277": {
+        "Name": "Garlic",
+        "EventId": 277,
+        "Card": 426,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1651600800,
+        "EndDate": 1652205600
+      },
+      "278": {
+        "Name": "Garlic",
+        "EventId": 278,
+        "Card": 426,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1683050400,
+        "EndDate": 1683655200
+      },
+      "279": {
+        "Name": "Garlic",
+        "EventId": 279,
+        "Card": 426,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1714500000,
+        "EndDate": 1715104800
+      },
+      "280": {
+        "Name": "Garlic",
+        "EventId": 280,
+        "Card": 426,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1745949600,
+        "EndDate": 1746554400
+      },
+      "281": {
+        "Name": "Garlic",
+        "EventId": 281,
+        "Card": 426,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1777399200,
+        "EndDate": 1778004000
+      },
+      "29": {
+        "Name": "Secret Agent",
+        "EventId": 29,
+        "Card": 492,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1494957600,
+        "EndDate": 1495562400
+      },
+      "283": {
+        "Name": "Secret Agent",
+        "EventId": 283,
+        "Card": 492,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1526407200,
+        "EndDate": 1527012000
+      },
+      "284": {
+        "Name": "Secret Agent",
+        "EventId": 284,
+        "Card": 492,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1557856800,
+        "EndDate": 1558461600
+      },
+      "285": {
+        "Name": "Secret Agent",
+        "EventId": 285,
+        "Card": 492,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1589306400,
+        "EndDate": 1589911200
+      },
+      "286": {
+        "Name": "Secret Agent",
+        "EventId": 286,
+        "Card": 492,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1620756000,
+        "EndDate": 1621360800
+      },
+      "287": {
+        "Name": "Secret Agent",
+        "EventId": 287,
+        "Card": 492,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1652205600,
+        "EndDate": 1652810400
+      },
+      "288": {
+        "Name": "Secret Agent",
+        "EventId": 288,
+        "Card": 492,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1683655200,
+        "EndDate": 1684260000
+      },
+      "289": {
+        "Name": "Secret Agent",
+        "EventId": 289,
+        "Card": 492,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1715104800,
+        "EndDate": 1715709600
+      },
+      "290": {
+        "Name": "Secret Agent",
+        "EventId": 290,
+        "Card": 492,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1746554400,
+        "EndDate": 1747159200
+      },
+      "291": {
+        "Name": "Secret Agent",
+        "EventId": 291,
+        "Card": 492,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1778004000,
+        "EndDate": 1778608800
+      },
+      "30": {
+        "Name": "Imposter",
+        "EventId": 30,
+        "Card": 548,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1495562400,
+        "EndDate": 1496167200
+      },
+      "293": {
+        "Name": "Imposter",
+        "EventId": 293,
+        "Card": 548,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1527012000,
+        "EndDate": 1527616800
+      },
+      "294": {
+        "Name": "Imposter",
+        "EventId": 294,
+        "Card": 548,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1558461600,
+        "EndDate": 1559066400
+      },
+      "295": {
+        "Name": "Imposter",
+        "EventId": 295,
+        "Card": 548,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1589911200,
+        "EndDate": 1590516000
+      },
+      "296": {
+        "Name": "Imposter",
+        "EventId": 296,
+        "Card": 548,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1621360800,
+        "EndDate": 1621965600
+      },
+      "297": {
+        "Name": "Imposter",
+        "EventId": 297,
+        "Card": 548,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1652810400,
+        "EndDate": 1653415200
+      },
+      "298": {
+        "Name": "Imposter",
+        "EventId": 298,
+        "Card": 548,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1684260000,
+        "EndDate": 1684864800
+      },
+      "299": {
+        "Name": "Imposter",
+        "EventId": 299,
+        "Card": 548,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1715709600,
+        "EndDate": 1716314400
+      },
+      "300": {
+        "Name": "Imposter",
+        "EventId": 300,
+        "Card": 548,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1747159200,
+        "EndDate": 1747764000
+      },
+      "301": {
+        "Name": "Imposter",
+        "EventId": 301,
+        "Card": 548,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1778608800,
+        "EndDate": 1779213600
+      },
+      "31": {
+        "Name": "Sun-Shroom",
+        "EventId": 31,
+        "Card": 479,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1496167200,
+        "EndDate": 1496772000
+      },
+      "303": {
+        "Name": "Sun-Shroom",
+        "EventId": 303,
+        "Card": 479,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1527616800,
+        "EndDate": 1528221600
+      },
+      "304": {
+        "Name": "Sun-Shroom",
+        "EventId": 304,
+        "Card": 479,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1559066400,
+        "EndDate": 1559671200
+      },
+      "305": {
+        "Name": "Sun-Shroom",
+        "EventId": 305,
+        "Card": 479,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1590516000,
+        "EndDate": 1591120800
+      },
+      "306": {
+        "Name": "Sun-Shroom",
+        "EventId": 306,
+        "Card": 479,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1621965600,
+        "EndDate": 1622570400
+      },
+      "307": {
+        "Name": "Sun-Shroom",
+        "EventId": 307,
+        "Card": 479,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1653415200,
+        "EndDate": 1654020000
+      },
+      "308": {
+        "Name": "Sun-Shroom",
+        "EventId": 308,
+        "Card": 479,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1684864800,
+        "EndDate": 1685469600
+      },
+      "309": {
+        "Name": "Sun-Shroom",
+        "EventId": 309,
+        "Card": 479,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1716314400,
+        "EndDate": 1716919200
+      },
+      "310": {
+        "Name": "Sun-Shroom",
+        "EventId": 310,
+        "Card": 479,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1747764000,
+        "EndDate": 1748368800
+      },
+      "311": {
+        "Name": "Sun-Shroom",
+        "EventId": 311,
+        "Card": 479,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1779213600,
+        "EndDate": 1779818400
+      },
+      "32": {
+        "Name": "High Voltage Currant",
+        "EventId": 32,
+        "Card": 438,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1496772000,
+        "EndDate": 1497376800
+      },
+      "313": {
+        "Name": "High Voltage Currant",
+        "EventId": 313,
+        "Card": 438,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1528221600,
+        "EndDate": 1528826400
+      },
+      "314": {
+        "Name": "High Voltage Currant",
+        "EventId": 314,
+        "Card": 438,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1559671200,
+        "EndDate": 1560276000
+      },
+      "315": {
+        "Name": "High Voltage Currant",
+        "EventId": 315,
+        "Card": 438,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1591120800,
+        "EndDate": 1591725600
+      },
+      "316": {
+        "Name": "High Voltage Currant",
+        "EventId": 316,
+        "Card": 438,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1622570400,
+        "EndDate": 1623175200
+      },
+      "317": {
+        "Name": "High Voltage Currant",
+        "EventId": 317,
+        "Card": 438,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1654020000,
+        "EndDate": 1654624800
+      },
+      "318": {
+        "Name": "High Voltage Currant",
+        "EventId": 318,
+        "Card": 438,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1685469600,
+        "EndDate": 1686074400
+      },
+      "319": {
+        "Name": "High Voltage Currant",
+        "EventId": 319,
+        "Card": 438,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1716919200,
+        "EndDate": 1717524000
+      },
+      "320": {
+        "Name": "High Voltage Currant",
+        "EventId": 320,
+        "Card": 438,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1748368800,
+        "EndDate": 1748973600
+      },
+      "321": {
+        "Name": "High Voltage Currant",
+        "EventId": 321,
+        "Card": 438,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1779818400,
+        "EndDate": 1780423200
+      },
+      "33": {
+        "Name": "Going Viral",
+        "EventId": 33,
+        "Card": 530,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1497376800,
+        "EndDate": 1497981600
+      },
+      "323": {
+        "Name": "Going Viral",
+        "EventId": 323,
+        "Card": 530,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1528826400,
+        "EndDate": 1529431200
+      },
+      "324": {
+        "Name": "Going Viral",
+        "EventId": 324,
+        "Card": 530,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1560276000,
+        "EndDate": 1560880800
+      },
+      "325": {
+        "Name": "Going Viral",
+        "EventId": 325,
+        "Card": 530,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1591725600,
+        "EndDate": 1592330400
+      },
+      "326": {
+        "Name": "Going Viral",
+        "EventId": 326,
+        "Card": 530,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1623175200,
+        "EndDate": 1623780000
+      },
+      "327": {
+        "Name": "Going Viral",
+        "EventId": 327,
+        "Card": 530,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1654624800,
+        "EndDate": 1655229600
+      },
+      "328": {
+        "Name": "Going Viral",
+        "EventId": 328,
+        "Card": 530,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1686074400,
+        "EndDate": 1686679200
+      },
+      "329": {
+        "Name": "Going Viral",
+        "EventId": 329,
+        "Card": 530,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1717524000,
+        "EndDate": 1718128800
+      },
+      "330": {
+        "Name": "Going Viral",
+        "EventId": 330,
+        "Card": 530,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1748973600,
+        "EndDate": 1749578400
+      },
+      "331": {
+        "Name": "Going Viral",
+        "EventId": 331,
+        "Card": 530,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1780423200,
+        "EndDate": 1781028000
+      },
+      "34": {
+        "Name": "Sonic Bloom",
+        "EventId": 34,
+        "Card": 435,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1497981600,
+        "EndDate": 1498586400
+      },
+      "333": {
+        "Name": "Sonic Bloom",
+        "EventId": 333,
+        "Card": 435,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1529431200,
+        "EndDate": 1530036000
+      },
+      "334": {
+        "Name": "Sonic Bloom",
+        "EventId": 334,
+        "Card": 435,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1560880800,
+        "EndDate": 1561485600
+      },
+      "335": {
+        "Name": "Sonic Bloom",
+        "EventId": 335,
+        "Card": 435,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1592330400,
+        "EndDate": 1592935200
+      },
+      "336": {
+        "Name": "Sonic Bloom",
+        "EventId": 336,
+        "Card": 435,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1623780000,
+        "EndDate": 1624384800
+      },
+      "337": {
+        "Name": "Sonic Bloom",
+        "EventId": 337,
+        "Card": 435,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1655229600,
+        "EndDate": 1655834400
+      },
+      "338": {
+        "Name": "Sonic Bloom",
+        "EventId": 338,
+        "Card": 435,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1686679200,
+        "EndDate": 1687284000
+      },
+      "339": {
+        "Name": "Sonic Bloom",
+        "EventId": 339,
+        "Card": 435,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1718128800,
+        "EndDate": 1718733600
+      },
+      "340": {
+        "Name": "Sonic Bloom",
+        "EventId": 340,
+        "Card": 435,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1749578400,
+        "EndDate": 1750183200
+      },
+      "341": {
+        "Name": "Sonic Bloom",
+        "EventId": 341,
+        "Card": 435,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1781028000,
+        "EndDate": 1781632800
+      },
+      "35": {
+        "Name": "Sychronized Swimmer",
+        "EventId": 35,
+        "Card": 493,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1498586400,
+        "EndDate": 1499191200
+      },
+      "343": {
+        "Name": "Sychronized Swimmer",
+        "EventId": 343,
+        "Card": 493,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1530036000,
+        "EndDate": 1530640800
+      },
+      "344": {
+        "Name": "Sychronized Swimmer",
+        "EventId": 344,
+        "Card": 493,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1561485600,
+        "EndDate": 1562090400
+      },
+      "345": {
+        "Name": "Sychronized Swimmer",
+        "EventId": 345,
+        "Card": 493,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1592935200,
+        "EndDate": 1593540000
+      },
+      "346": {
+        "Name": "Sychronized Swimmer",
+        "EventId": 346,
+        "Card": 493,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1624384800,
+        "EndDate": 1624989600
+      },
+      "347": {
+        "Name": "Sychronized Swimmer",
+        "EventId": 347,
+        "Card": 493,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1655834400,
+        "EndDate": 1656439200
+      },
+      "348": {
+        "Name": "Sychronized Swimmer",
+        "EventId": 348,
+        "Card": 493,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1687284000,
+        "EndDate": 1687888800
+      },
+      "349": {
+        "Name": "Sychronized Swimmer",
+        "EventId": 349,
+        "Card": 493,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1718733600,
+        "EndDate": 1719338400
+      },
+      "350": {
+        "Name": "Sychronized Swimmer",
+        "EventId": 350,
+        "Card": 493,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1750183200,
+        "EndDate": 1750788000
+      },
+      "351": {
+        "Name": "Sychronized Swimmer",
+        "EventId": 351,
+        "Card": 493,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1781632800,
+        "EndDate": 1782237600
+      },
+      "36": {
+        "Name": "Corn Dog",
+        "EventId": 36,
+        "Card": 413,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1499191200,
+        "EndDate": 1499796000
+      },
+      "353": {
+        "Name": "Corn Dog",
+        "EventId": 353,
+        "Card": 413,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1530640800,
+        "EndDate": 1531245600
+      },
+      "354": {
+        "Name": "Corn Dog",
+        "EventId": 354,
+        "Card": 413,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1562090400,
+        "EndDate": 1562695200
+      },
+      "355": {
+        "Name": "Corn Dog",
+        "EventId": 355,
+        "Card": 413,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1593540000,
+        "EndDate": 1594144800
+      },
+      "356": {
+        "Name": "Corn Dog",
+        "EventId": 356,
+        "Card": 413,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1624989600,
+        "EndDate": 1625594400
+      },
+      "357": {
+        "Name": "Corn Dog",
+        "EventId": 357,
+        "Card": 413,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1656439200,
+        "EndDate": 1657044000
+      },
+      "358": {
+        "Name": "Corn Dog",
+        "EventId": 358,
+        "Card": 413,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1687888800,
+        "EndDate": 1688493600
+      },
+      "359": {
+        "Name": "Corn Dog",
+        "EventId": 359,
+        "Card": 413,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1719338400,
+        "EndDate": 1719943200
+      },
+      "360": {
+        "Name": "Corn Dog",
+        "EventId": 360,
+        "Card": 413,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1750788000,
+        "EndDate": 1751392800
+      },
+      "361": {
+        "Name": "Corn Dog",
+        "EventId": 361,
+        "Card": 413,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1782237600,
+        "EndDate": 1782842400
+      },
+      "37": {
+        "Name": "Trapper Zombie",
+        "EventId": 37,
+        "Card": 549,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1499796000,
+        "EndDate": 1500400800
+      },
+      "363": {
+        "Name": "Trapper Zombie",
+        "EventId": 363,
+        "Card": 549,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1531245600,
+        "EndDate": 1531850400
+      },
+      "364": {
+        "Name": "Trapper Zombie",
+        "EventId": 364,
+        "Card": 549,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1562695200,
+        "EndDate": 1563300000
+      },
+      "365": {
+        "Name": "Trapper Zombie",
+        "EventId": 365,
+        "Card": 549,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1594144800,
+        "EndDate": 1594749600
+      },
+      "366": {
+        "Name": "Trapper Zombie",
+        "EventId": 366,
+        "Card": 549,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1625594400,
+        "EndDate": 1626199200
+      },
+      "367": {
+        "Name": "Trapper Zombie",
+        "EventId": 367,
+        "Card": 549,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1657044000,
+        "EndDate": 1657648800
+      },
+      "368": {
+        "Name": "Trapper Zombie",
+        "EventId": 368,
+        "Card": 549,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1688493600,
+        "EndDate": 1689098400
+      },
+      "369": {
+        "Name": "Trapper Zombie",
+        "EventId": 369,
+        "Card": 549,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1719943200,
+        "EndDate": 1720548000
+      },
+      "370": {
+        "Name": "Trapper Zombie",
+        "EventId": 370,
+        "Card": 549,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1751392800,
+        "EndDate": 1751997600
+      },
+      "371": {
+        "Name": "Trapper Zombie",
+        "EventId": 371,
+        "Card": 549,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1782842400,
+        "EndDate": 1783447200
+      },
+      "38": {
+        "Name": "Sap-Fling",
+        "EventId": 38,
+        "Card": 459,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1500400800,
+        "EndDate": 1501005600
+      },
+      "373": {
+        "Name": "Sap-Fling",
+        "EventId": 373,
+        "Card": 459,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1531850400,
+        "EndDate": 1532455200
+      },
+      "374": {
+        "Name": "Sap-Fling",
+        "EventId": 374,
+        "Card": 459,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1563300000,
+        "EndDate": 1563904800
+      },
+      "375": {
+        "Name": "Sap-Fling",
+        "EventId": 375,
+        "Card": 459,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1594749600,
+        "EndDate": 1595354400
+      },
+      "376": {
+        "Name": "Sap-Fling",
+        "EventId": 376,
+        "Card": 459,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1626199200,
+        "EndDate": 1626804000
+      },
+      "377": {
+        "Name": "Sap-Fling",
+        "EventId": 377,
+        "Card": 459,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1657648800,
+        "EndDate": 1658253600
+      },
+      "378": {
+        "Name": "Sap-Fling",
+        "EventId": 378,
+        "Card": 459,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1689098400,
+        "EndDate": 1689703200
+      },
+      "379": {
+        "Name": "Sap-Fling",
+        "EventId": 379,
+        "Card": 459,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1720548000,
+        "EndDate": 1721152800
+      },
+      "380": {
+        "Name": "Sap-Fling",
+        "EventId": 380,
+        "Card": 459,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1751997600,
+        "EndDate": 1752602400
+      },
+      "381": {
+        "Name": "Sap-Fling",
+        "EventId": 381,
+        "Card": 459,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1783447200,
+        "EndDate": 1784052000
+      },
+      "39": {
+        "Name": "Clique Peas",
+        "EventId": 39,
+        "Card": 450,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1501005600,
+        "EndDate": 1501610400
+      },
+      "383": {
+        "Name": "Clique Peas",
+        "EventId": 383,
+        "Card": 450,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1532455200,
+        "EndDate": 1533060000
+      },
+      "384": {
+        "Name": "Clique Peas",
+        "EventId": 384,
+        "Card": 450,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1563904800,
+        "EndDate": 1564509600
+      },
+      "385": {
+        "Name": "Clique Peas",
+        "EventId": 385,
+        "Card": 450,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1595354400,
+        "EndDate": 1595959200
+      },
+      "386": {
+        "Name": "Clique Peas",
+        "EventId": 386,
+        "Card": 450,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1626804000,
+        "EndDate": 1627408800
+      },
+      "387": {
+        "Name": "Clique Peas",
+        "EventId": 387,
+        "Card": 450,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1658253600,
+        "EndDate": 1658858400
+      },
+      "388": {
+        "Name": "Clique Peas",
+        "EventId": 388,
+        "Card": 450,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1689703200,
+        "EndDate": 1690308000
+      },
+      "389": {
+        "Name": "Clique Peas",
+        "EventId": 389,
+        "Card": 450,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1721152800,
+        "EndDate": 1721757600
+      },
+      "390": {
+        "Name": "Clique Peas",
+        "EventId": 390,
+        "Card": 450,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1752602400,
+        "EndDate": 1753207200
+      },
+      "391": {
+        "Name": "Clique Peas",
+        "EventId": 391,
+        "Card": 450,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1784052000,
+        "EndDate": 1784656800
+      },
+      "40": {
+        "Name": "Bad Moon Rising",
+        "EventId": 40,
+        "Card": 586,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1501610400,
+        "EndDate": 1502215200
+      },
+      "393": {
+        "Name": "Bad Moon Rising",
+        "EventId": 393,
+        "Card": 586,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1533060000,
+        "EndDate": 1533664800
+      },
+      "394": {
+        "Name": "Bad Moon Rising",
+        "EventId": 394,
+        "Card": 586,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1564509600,
+        "EndDate": 1565114400
+      },
+      "395": {
+        "Name": "Bad Moon Rising",
+        "EventId": 395,
+        "Card": 586,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1595959200,
+        "EndDate": 1596564000
+      },
+      "396": {
+        "Name": "Bad Moon Rising",
+        "EventId": 396,
+        "Card": 586,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1627408800,
+        "EndDate": 1628013600
+      },
+      "397": {
+        "Name": "Bad Moon Rising",
+        "EventId": 397,
+        "Card": 586,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1658858400,
+        "EndDate": 1659463200
+      },
+      "398": {
+        "Name": "Bad Moon Rising",
+        "EventId": 398,
+        "Card": 586,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1690308000,
+        "EndDate": 1690912800
+      },
+      "399": {
+        "Name": "Bad Moon Rising",
+        "EventId": 399,
+        "Card": 586,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1721757600,
+        "EndDate": 1722362400
+      },
+      "400": {
+        "Name": "Bad Moon Rising",
+        "EventId": 400,
+        "Card": 586,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1753207200,
+        "EndDate": 1753812000
+      },
+      "401": {
+        "Name": "Bad Moon Rising",
+        "EventId": 401,
+        "Card": 586,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1784656800,
+        "EndDate": 1785261600
+      },
+      "41": {
+        "Name": "Forget-Me-Nuts",
+        "EventId": 41,
+        "Card": 588,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1502215200,
+        "EndDate": 1502820000
+      },
+      "403": {
+        "Name": "Forget-Me-Nuts",
+        "EventId": 403,
+        "Card": 588,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1533664800,
+        "EndDate": 1534269600
+      },
+      "404": {
+        "Name": "Forget-Me-Nuts",
+        "EventId": 404,
+        "Card": 588,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1565114400,
+        "EndDate": 1565719200
+      },
+      "405": {
+        "Name": "Forget-Me-Nuts",
+        "EventId": 405,
+        "Card": 588,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1596564000,
+        "EndDate": 1597168800
+      },
+      "406": {
+        "Name": "Forget-Me-Nuts",
+        "EventId": 406,
+        "Card": 588,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1628013600,
+        "EndDate": 1628618400
+      },
+      "407": {
+        "Name": "Forget-Me-Nuts",
+        "EventId": 407,
+        "Card": 588,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1659463200,
+        "EndDate": 1660068000
+      },
+      "408": {
+        "Name": "Forget-Me-Nuts",
+        "EventId": 408,
+        "Card": 588,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1690912800,
+        "EndDate": 1691517600
+      },
+      "409": {
+        "Name": "Forget-Me-Nuts",
+        "EventId": 409,
+        "Card": 588,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1722362400,
+        "EndDate": 1722967200
+      },
+      "410": {
+        "Name": "Forget-Me-Nuts",
+        "EventId": 410,
+        "Card": 588,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1753812000,
+        "EndDate": 1754416800
+      },
+      "411": {
+        "Name": "Forget-Me-Nuts",
+        "EventId": 411,
+        "Card": 588,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1785261600,
+        "EndDate": 1785866400
+      },
+      "42": {
+        "Name": "Hover Goat 3000",
+        "EventId": 42,
+        "Card": 585,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1502820000,
+        "EndDate": 1503424800
+      },
+      "413": {
+        "Name": "Hover Goat 3000",
+        "EventId": 413,
+        "Card": 585,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1534269600,
+        "EndDate": 1534874400
+      },
+      "414": {
+        "Name": "Hover Goat 3000",
+        "EventId": 414,
+        "Card": 585,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1565719200,
+        "EndDate": 1566324000
+      },
+      "415": {
+        "Name": "Hover Goat 3000",
+        "EventId": 415,
+        "Card": 585,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1597168800,
+        "EndDate": 1597773600
+      },
+      "416": {
+        "Name": "Hover Goat 3000",
+        "EventId": 416,
+        "Card": 585,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1628618400,
+        "EndDate": 1629223200
+      },
+      "417": {
+        "Name": "Hover Goat 3000",
+        "EventId": 417,
+        "Card": 585,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1660068000,
+        "EndDate": 1660672800
+      },
+      "418": {
+        "Name": "Hover Goat 3000",
+        "EventId": 418,
+        "Card": 585,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1691517600,
+        "EndDate": 1692122400
+      },
+      "419": {
+        "Name": "Hover Goat 3000",
+        "EventId": 419,
+        "Card": 585,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1722967200,
+        "EndDate": 1723572000
+      },
+      "420": {
+        "Name": "Hover Goat 3000",
+        "EventId": 420,
+        "Card": 585,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1754416800,
+        "EndDate": 1755021600
+      },
+      "421": {
+        "Name": "Hover Goat 3000",
+        "EventId": 421,
+        "Card": 585,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1785866400,
+        "EndDate": 1786471200
+      },
+      "43": {
+        "Name": "Atomic Bombegranate",
+        "EventId": 43,
+        "Card": 589,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1503424800,
+        "EndDate": 1504029600
+      },
+      "423": {
+        "Name": "Atomic Bombegranate",
+        "EventId": 423,
+        "Card": 589,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1534874400,
+        "EndDate": 1535479200
+      },
+      "424": {
+        "Name": "Atomic Bombegranate",
+        "EventId": 424,
+        "Card": 589,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1566324000,
+        "EndDate": 1566928800
+      },
+      "425": {
+        "Name": "Atomic Bombegranate",
+        "EventId": 425,
+        "Card": 589,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1597773600,
+        "EndDate": 1598378400
+      },
+      "426": {
+        "Name": "Atomic Bombegranate",
+        "EventId": 426,
+        "Card": 589,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1629223200,
+        "EndDate": 1629828000
+      },
+      "427": {
+        "Name": "Atomic Bombegranate",
+        "EventId": 427,
+        "Card": 589,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1660672800,
+        "EndDate": 1661277600
+      },
+      "428": {
+        "Name": "Atomic Bombegranate",
+        "EventId": 428,
+        "Card": 589,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1692122400,
+        "EndDate": 1692727200
+      },
+      "429": {
+        "Name": "Atomic Bombegranate",
+        "EventId": 429,
+        "Card": 589,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1723572000,
+        "EndDate": 1724176800
+      },
+      "430": {
+        "Name": "Atomic Bombegranate",
+        "EventId": 430,
+        "Card": 589,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1755021600,
+        "EndDate": 1755626400
+      },
+      "431": {
+        "Name": "Atomic Bombegranate",
+        "EventId": 431,
+        "Card": 589,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1786471200,
+        "EndDate": 1787076000
+      },
+      "44": {
+        "Name": "Imp-Throwing Imp",
+        "EventId": 44,
+        "Card": 587,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1504029600,
+        "EndDate": 1504634400
+      },
+      "433": {
+        "Name": "Imp-Throwing Imp",
+        "EventId": 433,
+        "Card": 587,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1535479200,
+        "EndDate": 1536084000
+      },
+      "434": {
+        "Name": "Imp-Throwing Imp",
+        "EventId": 434,
+        "Card": 587,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1566928800,
+        "EndDate": 1567533600
+      },
+      "435": {
+        "Name": "Imp-Throwing Imp",
+        "EventId": 435,
+        "Card": 587,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1598378400,
+        "EndDate": 1598983200
+      },
+      "436": {
+        "Name": "Imp-Throwing Imp",
+        "EventId": 436,
+        "Card": 587,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1629828000,
+        "EndDate": 1630432800
+      },
+      "437": {
+        "Name": "Imp-Throwing Imp",
+        "EventId": 437,
+        "Card": 587,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1661277600,
+        "EndDate": 1661882400
+      },
+      "438": {
+        "Name": "Imp-Throwing Imp",
+        "EventId": 438,
+        "Card": 587,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1692727200,
+        "EndDate": 1693332000
+      },
+      "439": {
+        "Name": "Imp-Throwing Imp",
+        "EventId": 439,
+        "Card": 587,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1724176800,
+        "EndDate": 1724781600
+      },
+      "440": {
+        "Name": "Imp-Throwing Imp",
+        "EventId": 440,
+        "Card": 587,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1755626400,
+        "EndDate": 1756231200
+      },
+      "441": {
+        "Name": "Imp-Throwing Imp",
+        "EventId": 441,
+        "Card": 587,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1787076000,
+        "EndDate": 1787680800
+      },
+      "45": {
+        "Name": "Thinking Cap",
+        "EventId": 45,
+        "Card": 507,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1504634400,
+        "EndDate": 1505239200
+      },
+      "443": {
+        "Name": "Thinking Cap",
+        "EventId": 443,
+        "Card": 507,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1536084000,
+        "EndDate": 1536688800
+      },
+      "444": {
+        "Name": "Thinking Cap",
+        "EventId": 444,
+        "Card": 507,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1567533600,
+        "EndDate": 1568138400
+      },
+      "445": {
+        "Name": "Thinking Cap",
+        "EventId": 445,
+        "Card": 507,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1598983200,
+        "EndDate": 1599588000
+      },
+      "446": {
+        "Name": "Thinking Cap",
+        "EventId": 446,
+        "Card": 507,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1630432800,
+        "EndDate": 1631037600
+      },
+      "447": {
+        "Name": "Thinking Cap",
+        "EventId": 447,
+        "Card": 507,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1661882400,
+        "EndDate": 1662487200
+      },
+      "448": {
+        "Name": "Thinking Cap",
+        "EventId": 448,
+        "Card": 507,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1693332000,
+        "EndDate": 1693936800
+      },
+      "449": {
+        "Name": "Thinking Cap",
+        "EventId": 449,
+        "Card": 507,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1724781600,
+        "EndDate": 1725386400
+      },
+      "450": {
+        "Name": "Thinking Cap",
+        "EventId": 450,
+        "Card": 507,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1756231200,
+        "EndDate": 1756836000
+      },
+      "451": {
+        "Name": "Thinking Cap",
+        "EventId": 451,
+        "Card": 507,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1787680800,
+        "EndDate": 1788285600
+      },
+      "46": {
+        "Name": "Go-Nuts",
+        "EventId": 46,
+        "Card": 591,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1505239200,
+        "EndDate": 1505844000
+      },
+      "453": {
+        "Name": "Go-Nuts",
+        "EventId": 453,
+        "Card": 591,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1536688800,
+        "EndDate": 1537293600
+      },
+      "454": {
+        "Name": "Go-Nuts",
+        "EventId": 454,
+        "Card": 591,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1568138400,
+        "EndDate": 1568743200
+      },
+      "455": {
+        "Name": "Go-Nuts",
+        "EventId": 455,
+        "Card": 591,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1599588000,
+        "EndDate": 1600192800
+      },
+      "456": {
+        "Name": "Go-Nuts",
+        "EventId": 456,
+        "Card": 591,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1631037600,
+        "EndDate": 1631642400
+      },
+      "457": {
+        "Name": "Go-Nuts",
+        "EventId": 457,
+        "Card": 591,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1662487200,
+        "EndDate": 1663092000
+      },
+      "458": {
+        "Name": "Go-Nuts",
+        "EventId": 458,
+        "Card": 591,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1693936800,
+        "EndDate": 1694541600
+      },
+      "459": {
+        "Name": "Go-Nuts",
+        "EventId": 459,
+        "Card": 591,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1725386400,
+        "EndDate": 1725991200
+      },
+      "460": {
+        "Name": "Go-Nuts",
+        "EventId": 460,
+        "Card": 591,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1756836000,
+        "EndDate": 1757440800
+      },
+      "461": {
+        "Name": "Go-Nuts",
+        "EventId": 461,
+        "Card": 591,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1788285600,
+        "EndDate": 1788890400
+      },
+      "47": {
+        "Name": "Captain Deadbeard",
+        "EventId": 47,
+        "Card": 328,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1505844000,
+        "EndDate": 1506448800
+      },
+      "463": {
+        "Name": "Captain Deadbeard",
+        "EventId": 463,
+        "Card": 328,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1537293600,
+        "EndDate": 1537898400
+      },
+      "464": {
+        "Name": "Captain Deadbeard",
+        "EventId": 464,
+        "Card": 328,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1568743200,
+        "EndDate": 1569348000
+      },
+      "465": {
+        "Name": "Captain Deadbeard",
+        "EventId": 465,
+        "Card": 328,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1600192800,
+        "EndDate": 1600797600
+      },
+      "466": {
+        "Name": "Captain Deadbeard",
+        "EventId": 466,
+        "Card": 328,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1631642400,
+        "EndDate": 1632247200
+      },
+      "467": {
+        "Name": "Captain Deadbeard",
+        "EventId": 467,
+        "Card": 328,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1663092000,
+        "EndDate": 1663696800
+      },
+      "468": {
+        "Name": "Captain Deadbeard",
+        "EventId": 468,
+        "Card": 328,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1694541600,
+        "EndDate": 1695146400
+      },
+      "469": {
+        "Name": "Captain Deadbeard",
+        "EventId": 469,
+        "Card": 328,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1725991200,
+        "EndDate": 1726596000
+      },
+      "470": {
+        "Name": "Captain Deadbeard",
+        "EventId": 470,
+        "Card": 328,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1757440800,
+        "EndDate": 1758045600
+      },
+      "471": {
+        "Name": "Captain Deadbeard",
+        "EventId": 471,
+        "Card": 328,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1788890400,
+        "EndDate": 1789495200
+      },
+      "48": {
+        "Name": "Ketchup Mechanic",
+        "EventId": 48,
+        "Card": 639,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1506448800,
+        "EndDate": 1507053600
+      },
+      "473": {
+        "Name": "Ketchup Mechanic",
+        "EventId": 473,
+        "Card": 639,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1537898400,
+        "EndDate": 1538503200
+      },
+      "474": {
+        "Name": "Ketchup Mechanic",
+        "EventId": 474,
+        "Card": 639,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1569348000,
+        "EndDate": 1569952800
+      },
+      "475": {
+        "Name": "Ketchup Mechanic",
+        "EventId": 475,
+        "Card": 639,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1600797600,
+        "EndDate": 1601402400
+      },
+      "476": {
+        "Name": "Ketchup Mechanic",
+        "EventId": 476,
+        "Card": 639,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1632247200,
+        "EndDate": 1632852000
+      },
+      "477": {
+        "Name": "Ketchup Mechanic",
+        "EventId": 477,
+        "Card": 639,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1663696800,
+        "EndDate": 1664301600
+      },
+      "478": {
+        "Name": "Ketchup Mechanic",
+        "EventId": 478,
+        "Card": 639,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1695146400,
+        "EndDate": 1695751200
+      },
+      "479": {
+        "Name": "Ketchup Mechanic",
+        "EventId": 479,
+        "Card": 639,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1726596000,
+        "EndDate": 1727200800
+      },
+      "480": {
+        "Name": "Ketchup Mechanic",
+        "EventId": 480,
+        "Card": 639,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1758045600,
+        "EndDate": 1758650400
+      },
+      "481": {
+        "Name": "Ketchup Mechanic",
+        "EventId": 481,
+        "Card": 639,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1789495200,
+        "EndDate": 1790100000
+      },
+      "49": {
+        "Name": "Fraidy Cat",
+        "EventId": 49,
+        "Card": 640,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1507053600,
+        "EndDate": 1507658400
+      },
+      "483": {
+        "Name": "Fraidy Cat",
+        "EventId": 483,
+        "Card": 640,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1538503200,
+        "EndDate": 1539108000
+      },
+      "484": {
+        "Name": "Fraidy Cat",
+        "EventId": 484,
+        "Card": 640,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1569952800,
+        "EndDate": 1570557600
+      },
+      "485": {
+        "Name": "Fraidy Cat",
+        "EventId": 485,
+        "Card": 640,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1601402400,
+        "EndDate": 1602007200
+      },
+      "486": {
+        "Name": "Fraidy Cat",
+        "EventId": 486,
+        "Card": 640,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1632852000,
+        "EndDate": 1633456800
+      },
+      "487": {
+        "Name": "Fraidy Cat",
+        "EventId": 487,
+        "Card": 640,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1664301600,
+        "EndDate": 1664906400
+      },
+      "488": {
+        "Name": "Fraidy Cat",
+        "EventId": 488,
+        "Card": 640,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1695751200,
+        "EndDate": 1696356000
+      },
+      "489": {
+        "Name": "Fraidy Cat",
+        "EventId": 489,
+        "Card": 640,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1727200800,
+        "EndDate": 1727805600
+      },
+      "490": {
+        "Name": "Fraidy Cat",
+        "EventId": 490,
+        "Card": 640,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1758650400,
+        "EndDate": 1759255200
+      },
+      "491": {
+        "Name": "Fraidy Cat",
+        "EventId": 491,
+        "Card": 640,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1790100000,
+        "EndDate": 1790704800
+      },
+      "50": {
+        "Name": "Haunted Pumpking",
+        "EventId": 50,
+        "Card": 481,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1507658400,
+        "EndDate": 1508263200
+      },
+      "493": {
+        "Name": "Haunted Pumpking",
+        "EventId": 493,
+        "Card": 481,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1539108000,
+        "EndDate": 1539712800
+      },
+      "494": {
+        "Name": "Haunted Pumpking",
+        "EventId": 494,
+        "Card": 481,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1570557600,
+        "EndDate": 1571162400
+      },
+      "495": {
+        "Name": "Haunted Pumpking",
+        "EventId": 495,
+        "Card": 481,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1602007200,
+        "EndDate": 1602612000
+      },
+      "496": {
+        "Name": "Haunted Pumpking",
+        "EventId": 496,
+        "Card": 481,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1633456800,
+        "EndDate": 1634061600
+      },
+      "497": {
+        "Name": "Haunted Pumpking",
+        "EventId": 497,
+        "Card": 481,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1664906400,
+        "EndDate": 1665511200
+      },
+      "498": {
+        "Name": "Haunted Pumpking",
+        "EventId": 498,
+        "Card": 481,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1696356000,
+        "EndDate": 1696960800
+      },
+      "499": {
+        "Name": "Haunted Pumpking",
+        "EventId": 499,
+        "Card": 481,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1727805600,
+        "EndDate": 1728410400
+      },
+      "500": {
+        "Name": "Haunted Pumpking",
+        "EventId": 500,
+        "Card": 481,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1759255200,
+        "EndDate": 1759860000
+      },
+      "501": {
+        "Name": "Haunted Pumpking",
+        "EventId": 501,
+        "Card": 481,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1790704800,
+        "EndDate": 1791309600
+      },
+      "51": {
+        "Name": "Trick-or-Treater",
+        "EventId": 51,
+        "Card": 408,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1508263200,
+        "EndDate": 1508868000
+      },
+      "503": {
+        "Name": "Trick-or-Treater",
+        "EventId": 503,
+        "Card": 408,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1539712800,
+        "EndDate": 1540317600
+      },
+      "504": {
+        "Name": "Trick-or-Treater",
+        "EventId": 504,
+        "Card": 408,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1571162400,
+        "EndDate": 1571767200
+      },
+      "505": {
+        "Name": "Trick-or-Treater",
+        "EventId": 505,
+        "Card": 408,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1602612000,
+        "EndDate": 1603216800
+      },
+      "506": {
+        "Name": "Trick-or-Treater",
+        "EventId": 506,
+        "Card": 408,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1634061600,
+        "EndDate": 1634666400
+      },
+      "507": {
+        "Name": "Trick-or-Treater",
+        "EventId": 507,
+        "Card": 408,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1665511200,
+        "EndDate": 1666116000
+      },
+      "508": {
+        "Name": "Trick-or-Treater",
+        "EventId": 508,
+        "Card": 408,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1696960800,
+        "EndDate": 1697565600
+      },
+      "509": {
+        "Name": "Trick-or-Treater",
+        "EventId": 509,
+        "Card": 408,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1728410400,
+        "EndDate": 1729015200
+      },
+      "510": {
+        "Name": "Trick-or-Treater",
+        "EventId": 510,
+        "Card": 408,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1759860000,
+        "EndDate": 1760464800
+      },
+      "511": {
+        "Name": "Trick-or-Treater",
+        "EventId": 511,
+        "Card": 408,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1791309600,
+        "EndDate": 1791914400
+      },
+      "52": {
+        "Name": "Jack-o-Lantern",
+        "EventId": 52,
+        "Card": 403,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1508868000,
+        "EndDate": 1509472800
+      },
+      "513": {
+        "Name": "Jack-o-Lantern",
+        "EventId": 513,
+        "Card": 403,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1540317600,
+        "EndDate": 1540922400
+      },
+      "514": {
+        "Name": "Jack-o-Lantern",
+        "EventId": 514,
+        "Card": 403,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1571767200,
+        "EndDate": 1572372000
+      },
+      "515": {
+        "Name": "Jack-o-Lantern",
+        "EventId": 515,
+        "Card": 403,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1603216800,
+        "EndDate": 1603821600
+      },
+      "516": {
+        "Name": "Jack-o-Lantern",
+        "EventId": 516,
+        "Card": 403,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1634666400,
+        "EndDate": 1635271200
+      },
+      "517": {
+        "Name": "Jack-o-Lantern",
+        "EventId": 517,
+        "Card": 403,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1666116000,
+        "EndDate": 1666720800
+      },
+      "518": {
+        "Name": "Jack-o-Lantern",
+        "EventId": 518,
+        "Card": 403,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1697565600,
+        "EndDate": 1698170400
+      },
+      "519": {
+        "Name": "Jack-o-Lantern",
+        "EventId": 519,
+        "Card": 403,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1729015200,
+        "EndDate": 1729620000
+      },
+      "520": {
+        "Name": "Jack-o-Lantern",
+        "EventId": 520,
+        "Card": 403,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1760464800,
+        "EndDate": 1761069600
+      },
+      "521": {
+        "Name": "Jack-o-Lantern",
+        "EventId": 521,
+        "Card": 403,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1791914400,
+        "EndDate": 1792519200
+      },
+      "53": {
+        "Name": "Frankentaur",
+        "EventId": 53,
+        "Card": 688,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1509472800,
+        "EndDate": 1510077600
+      },
+      "523": {
+        "Name": "Frankentaur",
+        "EventId": 523,
+        "Card": 688,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1540922400,
+        "EndDate": 1541527200
+      },
+      "524": {
+        "Name": "Frankentaur",
+        "EventId": 524,
+        "Card": 688,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1572372000,
+        "EndDate": 1572976800
+      },
+      "525": {
+        "Name": "Frankentaur",
+        "EventId": 525,
+        "Card": 688,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1603821600,
+        "EndDate": 1604426400
+      },
+      "526": {
+        "Name": "Frankentaur",
+        "EventId": 526,
+        "Card": 688,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1635271200,
+        "EndDate": 1635876000
+      },
+      "527": {
+        "Name": "Frankentaur",
+        "EventId": 527,
+        "Card": 688,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1666720800,
+        "EndDate": 1667325600
+      },
+      "528": {
+        "Name": "Frankentaur",
+        "EventId": 528,
+        "Card": 688,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1698170400,
+        "EndDate": 1698775200
+      },
+      "529": {
+        "Name": "Frankentaur",
+        "EventId": 529,
+        "Card": 688,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1729620000,
+        "EndDate": 1730224800
+      },
+      "530": {
+        "Name": "Frankentaur",
+        "EventId": 530,
+        "Card": 688,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1761069600,
+        "EndDate": 1761674400
+      },
+      "531": {
+        "Name": "Frankentaur",
+        "EventId": 531,
+        "Card": 688,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1792519200,
+        "EndDate": 1793124000
+      },
+      "54": {
+        "Name": "Sneezing Zombie",
+        "EventId": 54,
+        "Card": 642,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1510077600,
+        "EndDate": 1510682400
+      },
+      "533": {
+        "Name": "Sneezing Zombie",
+        "EventId": 533,
+        "Card": 642,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1541527200,
+        "EndDate": 1542132000
+      },
+      "534": {
+        "Name": "Sneezing Zombie",
+        "EventId": 534,
+        "Card": 642,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1572976800,
+        "EndDate": 1573581600
+      },
+      "535": {
+        "Name": "Sneezing Zombie",
+        "EventId": 535,
+        "Card": 642,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1604426400,
+        "EndDate": 1605031200
+      },
+      "536": {
+        "Name": "Sneezing Zombie",
+        "EventId": 536,
+        "Card": 642,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1635876000,
+        "EndDate": 1636480800
+      },
+      "537": {
+        "Name": "Sneezing Zombie",
+        "EventId": 537,
+        "Card": 642,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1667325600,
+        "EndDate": 1667930400
+      },
+      "538": {
+        "Name": "Sneezing Zombie",
+        "EventId": 538,
+        "Card": 642,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1698775200,
+        "EndDate": 1699380000
+      },
+      "539": {
+        "Name": "Sneezing Zombie",
+        "EventId": 539,
+        "Card": 642,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1730224800,
+        "EndDate": 1730829600
+      },
+      "540": {
+        "Name": "Sneezing Zombie",
+        "EventId": 540,
+        "Card": 642,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1761674400,
+        "EndDate": 1762279200
+      },
+      "541": {
+        "Name": "Sneezing Zombie",
+        "EventId": 541,
+        "Card": 642,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1793124000,
+        "EndDate": 1793728800
+      },
+      "55": {
+        "Name": "Mayflower",
+        "EventId": 55,
+        "Card": 410,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1510682400,
+        "EndDate": 1511287200
+      },
+      "543": {
+        "Name": "Mayflower",
+        "EventId": 543,
+        "Card": 410,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1542132000,
+        "EndDate": 1542736800
+      },
+      "544": {
+        "Name": "Mayflower",
+        "EventId": 544,
+        "Card": 410,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1573581600,
+        "EndDate": 1574186400
+      },
+      "545": {
+        "Name": "Mayflower",
+        "EventId": 545,
+        "Card": 410,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1605031200,
+        "EndDate": 1605636000
+      },
+      "546": {
+        "Name": "Mayflower",
+        "EventId": 546,
+        "Card": 410,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1636480800,
+        "EndDate": 1637085600
+      },
+      "547": {
+        "Name": "Mayflower",
+        "EventId": 547,
+        "Card": 410,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1667930400,
+        "EndDate": 1668535200
+      },
+      "548": {
+        "Name": "Mayflower",
+        "EventId": 548,
+        "Card": 410,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1699380000,
+        "EndDate": 1699984800
+      },
+      "549": {
+        "Name": "Mayflower",
+        "EventId": 549,
+        "Card": 410,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1730829600,
+        "EndDate": 1731434400
+      },
+      "550": {
+        "Name": "Mayflower",
+        "EventId": 550,
+        "Card": 410,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1762279200,
+        "EndDate": 1762884000
+      },
+      "551": {
+        "Name": "Mayflower",
+        "EventId": 551,
+        "Card": 410,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1793728800,
+        "EndDate": 1794333600
+      },
+      "56": {
+        "Name": "Turkey Rider",
+        "EventId": 56,
+        "Card": 405,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1511287200,
+        "EndDate": 1511892000
+      },
+      "553": {
+        "Name": "Turkey Rider",
+        "EventId": 553,
+        "Card": 405,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1542736800,
+        "EndDate": 1543341600
+      },
+      "554": {
+        "Name": "Turkey Rider",
+        "EventId": 554,
+        "Card": 405,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1574186400,
+        "EndDate": 1574791200
+      },
+      "555": {
+        "Name": "Turkey Rider",
+        "EventId": 555,
+        "Card": 405,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1605636000,
+        "EndDate": 1606240800
+      },
+      "556": {
+        "Name": "Turkey Rider",
+        "EventId": 556,
+        "Card": 405,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1637085600,
+        "EndDate": 1637690400
+      },
+      "557": {
+        "Name": "Turkey Rider",
+        "EventId": 557,
+        "Card": 405,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1668535200,
+        "EndDate": 1669140000
+      },
+      "558": {
+        "Name": "Turkey Rider",
+        "EventId": 558,
+        "Card": 405,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1699984800,
+        "EndDate": 1700589600
+      },
+      "559": {
+        "Name": "Turkey Rider",
+        "EventId": 559,
+        "Card": 405,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1731434400,
+        "EndDate": 1732039200
+      },
+      "560": {
+        "Name": "Turkey Rider",
+        "EventId": 560,
+        "Card": 405,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1762884000,
+        "EndDate": 1763488800
+      },
+      "561": {
+        "Name": "Turkey Rider",
+        "EventId": 561,
+        "Card": 405,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1794333600,
+        "EndDate": 1794938400
+      },
+      "57": {
+        "Name": "Overstuffed Zombie",
+        "EventId": 57,
+        "Card": 495,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1511892000,
+        "EndDate": 1512496800
+      },
+      "563": {
+        "Name": "Overstuffed Zombie",
+        "EventId": 563,
+        "Card": 495,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1543341600,
+        "EndDate": 1543946400
+      },
+      "564": {
+        "Name": "Overstuffed Zombie",
+        "EventId": 564,
+        "Card": 495,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1574791200,
+        "EndDate": 1575396000
+      },
+      "565": {
+        "Name": "Overstuffed Zombie",
+        "EventId": 565,
+        "Card": 495,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1606240800,
+        "EndDate": 1606845600
+      },
+      "566": {
+        "Name": "Overstuffed Zombie",
+        "EventId": 566,
+        "Card": 495,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1637690400,
+        "EndDate": 1638295200
+      },
+      "567": {
+        "Name": "Overstuffed Zombie",
+        "EventId": 567,
+        "Card": 495,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1669140000,
+        "EndDate": 1669744800
+      },
+      "568": {
+        "Name": "Overstuffed Zombie",
+        "EventId": 568,
+        "Card": 495,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1700589600,
+        "EndDate": 1701194400
+      },
+      "569": {
+        "Name": "Overstuffed Zombie",
+        "EventId": 569,
+        "Card": 495,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1732039200,
+        "EndDate": 1732644000
+      },
+      "570": {
+        "Name": "Overstuffed Zombie",
+        "EventId": 570,
+        "Card": 495,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1763488800,
+        "EndDate": 1764093600
+      },
+      "571": {
+        "Name": "Overstuffed Zombie",
+        "EventId": 571,
+        "Card": 495,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1794938400,
+        "EndDate": 1795543200
+      },
+      "58": {
+        "Name": "Pear Cub",
+        "EventId": 58,
+        "Card": 424,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1512496800,
+        "EndDate": 1513101600
+      },
+      "573": {
+        "Name": "Pear Cub",
+        "EventId": 573,
+        "Card": 424,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1543946400,
+        "EndDate": 1544551200
+      },
+      "574": {
+        "Name": "Pear Cub",
+        "EventId": 574,
+        "Card": 424,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1575396000,
+        "EndDate": 1576000800
+      },
+      "575": {
+        "Name": "Pear Cub",
+        "EventId": 575,
+        "Card": 424,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1606845600,
+        "EndDate": 1607450400
+      },
+      "576": {
+        "Name": "Pear Cub",
+        "EventId": 576,
+        "Card": 424,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1638295200,
+        "EndDate": 1638900000
+      },
+      "577": {
+        "Name": "Pear Cub",
+        "EventId": 577,
+        "Card": 424,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1669744800,
+        "EndDate": 1670349600
+      },
+      "578": {
+        "Name": "Pear Cub",
+        "EventId": 578,
+        "Card": 424,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1701194400,
+        "EndDate": 1701799200
+      },
+      "579": {
+        "Name": "Pear Cub",
+        "EventId": 579,
+        "Card": 424,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1732644000,
+        "EndDate": 1733248800
+      },
+      "580": {
+        "Name": "Pear Cub",
+        "EventId": 580,
+        "Card": 424,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1764093600,
+        "EndDate": 1764698400
+      },
+      "581": {
+        "Name": "Pear Cub",
+        "EventId": 581,
+        "Card": 424,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1795543200,
+        "EndDate": 1796148000
+      },
+      "59": {
+        "Name": "Unexpected Gifts",
+        "EventId": 59,
+        "Card": 643,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1513101600,
+        "EndDate": 1513706400
+      },
+      "583": {
+        "Name": "Unexpected Gifts",
+        "EventId": 583,
+        "Card": 643,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1544551200,
+        "EndDate": 1545156000
+      },
+      "584": {
+        "Name": "Unexpected Gifts",
+        "EventId": 584,
+        "Card": 643,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1576000800,
+        "EndDate": 1576605600
+      },
+      "585": {
+        "Name": "Unexpected Gifts",
+        "EventId": 585,
+        "Card": 643,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1607450400,
+        "EndDate": 1608055200
+      },
+      "586": {
+        "Name": "Unexpected Gifts",
+        "EventId": 586,
+        "Card": 643,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1638900000,
+        "EndDate": 1639504800
+      },
+      "587": {
+        "Name": "Unexpected Gifts",
+        "EventId": 587,
+        "Card": 643,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1670349600,
+        "EndDate": 1670954400
+      },
+      "588": {
+        "Name": "Unexpected Gifts",
+        "EventId": 588,
+        "Card": 643,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1701799200,
+        "EndDate": 1702404000
+      },
+      "589": {
+        "Name": "Unexpected Gifts",
+        "EventId": 589,
+        "Card": 643,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1733248800,
+        "EndDate": 1733853600
+      },
+      "590": {
+        "Name": "Unexpected Gifts",
+        "EventId": 590,
+        "Card": 643,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1764698400,
+        "EndDate": 1765303200
+      },
+      "591": {
+        "Name": "Unexpected Gifts",
+        "EventId": 591,
+        "Card": 643,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1796148000,
+        "EndDate": 1796752800
+      },
+      "60": {
+        "Name": "Jolly Holly",
+        "EventId": 60,
+        "Card": 409,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1513706400,
+        "EndDate": 1514311200
+      },
+      "593": {
+        "Name": "Jolly Holly",
+        "EventId": 593,
+        "Card": 409,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1545156000,
+        "EndDate": 1545760800
+      },
+      "594": {
+        "Name": "Jolly Holly",
+        "EventId": 594,
+        "Card": 409,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1576605600,
+        "EndDate": 1577210400
+      },
+      "595": {
+        "Name": "Jolly Holly",
+        "EventId": 595,
+        "Card": 409,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1608055200,
+        "EndDate": 1608660000
+      },
+      "596": {
+        "Name": "Jolly Holly",
+        "EventId": 596,
+        "Card": 409,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1639504800,
+        "EndDate": 1640109600
+      },
+      "597": {
+        "Name": "Jolly Holly",
+        "EventId": 597,
+        "Card": 409,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1670954400,
+        "EndDate": 1671559200
+      },
+      "598": {
+        "Name": "Jolly Holly",
+        "EventId": 598,
+        "Card": 409,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1702404000,
+        "EndDate": 1703008800
+      },
+      "599": {
+        "Name": "Jolly Holly",
+        "EventId": 599,
+        "Card": 409,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1733853600,
+        "EndDate": 1734458400
+      },
+      "600": {
+        "Name": "Jolly Holly",
+        "EventId": 600,
+        "Card": 409,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1765303200,
+        "EndDate": 1765908000
+      },
+      "601": {
+        "Name": "Jolly Holly",
+        "EventId": 601,
+        "Card": 409,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1796752800,
+        "EndDate": 1797357600
+      },
+      "61": {
+        "Name": "Regifting Zombie",
+        "EventId": 61,
+        "Card": 402,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1514311200,
+        "EndDate": 1514916000
+      },
+      "603": {
+        "Name": "Regifting Zombie",
+        "EventId": 603,
+        "Card": 402,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1545760800,
+        "EndDate": 1546365600
+      },
+      "604": {
+        "Name": "Regifting Zombie",
+        "EventId": 604,
+        "Card": 402,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1577210400,
+        "EndDate": 1577815200
+      },
+      "605": {
+        "Name": "Regifting Zombie",
+        "EventId": 605,
+        "Card": 402,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1608660000,
+        "EndDate": 1609264800
+      },
+      "606": {
+        "Name": "Regifting Zombie",
+        "EventId": 606,
+        "Card": 402,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1640109600,
+        "EndDate": 1640714400
+      },
+      "607": {
+        "Name": "Regifting Zombie",
+        "EventId": 607,
+        "Card": 402,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1671559200,
+        "EndDate": 1672164000
+      },
+      "608": {
+        "Name": "Regifting Zombie",
+        "EventId": 608,
+        "Card": 402,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1703008800,
+        "EndDate": 1703613600
+      },
+      "609": {
+        "Name": "Regifting Zombie",
+        "EventId": 609,
+        "Card": 402,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1734458400,
+        "EndDate": 1735063200
+      },
+      "610": {
+        "Name": "Regifting Zombie",
+        "EventId": 610,
+        "Card": 402,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1765908000,
+        "EndDate": 1766512800
+      },
+      "611": {
+        "Name": "Regifting Zombie",
+        "EventId": 611,
+        "Card": 402,
+        "Thresholds": [
+          1200,
+          2400,
+          3600,
+          4800
+        ],
+        "StartDate": 1797357600,
+        "EndDate": 1797962400
+      }
+    },
+    "EventPointSkuGroups": {
+      "default": [
+        [
+          "eventPoints.B.T4.1200",
+          "eventPoints.B.T4.1080",
+          "eventPoints.B.T4.960",
+          "eventPoints.B.T4.840",
+          "eventPoints.B.T4.720",
+          "eventPoints.B.T4.600",
+          "eventPoints.B.T4.480",
+          "eventPoints.B.T4.360",
+          "eventPoints.B.T4.240",
+          "eventPoints.B.T4.120",
+          "eventPoints.B.T1.2000"
+        ],
+        [
+          "eventPoints.B.T4.1200",
+          "eventPoints.B.T4.1080",
+          "eventPoints.B.T4.960",
+          "eventPoints.B.T4.840",
+          "eventPoints.B.T4.720",
+          "eventPoints.B.T4.600",
+          "eventPoints.B.T4.480",
+          "eventPoints.B.T4.360",
+          "eventPoints.B.T4.240",
+          "eventPoints.B.T4.120",
+          "eventPoints.B.T1.2000"
+        ],
+        [
+          "eventPoints.B.T4.1200",
+          "eventPoints.B.T4.1080",
+          "eventPoints.B.T4.960",
+          "eventPoints.B.T4.840",
+          "eventPoints.B.T4.720",
+          "eventPoints.B.T4.600",
+          "eventPoints.B.T4.480",
+          "eventPoints.B.T4.360",
+          "eventPoints.B.T4.240",
+          "eventPoints.B.T4.120",
+          "eventPoints.B.T1.2000"
+        ],
+        [
+          "eventPoints.B.T4.120",
+          "eventPoints.B.T4.240",
+          "eventPoints.B.T4.360",
+          "eventPoints.B.T4.480",
+          "eventPoints.B.T4.600",
+          "eventPoints.B.T4.720",
+          "eventPoints.B.T4.840",
+          "eventPoints.B.T4.960",
+          "eventPoints.B.T4.1080",
+          "eventPoints.B.T4.1200",
+          "eventPoints.B.T1.2000"
+        ]
+      ]
+    },
+    "EventBoostSkuGroups": {
+      "default": {
+        "Name": "default",
+        "Skus": [
+          "eventBooster.1"
+        ]
+      }
+    }
+  }
+]

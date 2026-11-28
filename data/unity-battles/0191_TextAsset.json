@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_Gargantuar_4",
+  "m_Script": "{\"QuestId\":\"H_Gargantuar_4\",\"GoalAmt\":1,\"RewardTiers\":[],\"RelevantFactions\":1,\"Title\":\"HERO_QUEST_THESMASH_4_TITLE\",\"Description\":\"HERO_QUEST_THESMASH_4_DESC\",\"Trigger\":20,\"Incrementer\":5,\"Constraints\":[{\"Key\":0,\"Value\":[{\"Exclude\":false,\"CardEntry\":{\"Faction\":2,\"CardGuid\":206,\"Guid\":\"7e3a5247-ac44-4e1c-8e67-9470db7ced26\",\"NumCopies\":1},\"$type\":\"PvZCards.Quests.QuestConstraints.CardIdConstraintData\"}]}]}"
+}

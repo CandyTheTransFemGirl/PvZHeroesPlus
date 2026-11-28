@@ -1,0 +1,30 @@
+[
+  {
+    "QuestId": "H_Disco_1",
+    "GoalAmt": 2,
+    "RewardTiers": [
+      0
+    ],
+    "RelevantFactions": 1,
+    "Title": "HERO_QUEST_ELECTRICBOOGALOO_1_TITLE",
+    "Description": "HERO_QUEST_ELECTRICBOOGALOO_1_DESC",
+    "Trigger": 0,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 1,
+        "Value": [
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          },
+          {
+            "ComponentType": "PvZCards.Engine.Components.Superpower",
+            "Name": "Superpower (includes Signature)",
+            "$type": "PvZCards.Quests.QuestConstraints.HasComponentConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,3966 @@
+[
+  {
+    "dailyLoginCalendarConfigs": [
+      {
+        "title": "JANUARY",
+        "days": [
+          {
+            "day": 1,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 2,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 3,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 4,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 5,
+            "reward": {
+              "Gems": 15,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 6,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 7,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 10,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 8,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 9,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 10,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 11,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 12,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 13,
+            "reward": {
+              "Gems": 10,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 14,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 15,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 16,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 17,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 18,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 19,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 10,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 20,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 21,
+            "reward": {
+              "Gems": 10,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 22,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 23,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 24,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 25,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 26,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 27,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 15,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 28,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 29,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 30,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 31,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          }
+        ]
+      },
+      {
+        "title": "FEBRUARY",
+        "days": [
+          {
+            "day": 1,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 2,
+            "reward": {
+              "Gems": 15,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 3,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 4,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 10,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 5,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 6,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 7,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 8,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 9,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 15,
+              "packId": []
+            }
+          },
+          {
+            "day": 10,
+            "reward": {
+              "Gems": 10,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 11,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 12,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 10,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 13,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 14,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 15,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 16,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 10,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 17,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 15,
+              "packId": []
+            }
+          },
+          {
+            "day": 18,
+            "reward": {
+              "Gems": 10,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 19,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 20,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 21,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 22,
+            "reward": {
+              "Gems": 10,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 23,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 24,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 15,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 25,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 26,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 27,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 28,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 29,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          }
+        ]
+      },
+      {
+        "title": "MARCH",
+        "days": [
+          {
+            "day": 1,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 2,
+            "reward": {
+              "Gems": 10,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 3,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 4,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 10,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 5,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 6,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 7,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 8,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 9,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 10,
+            "reward": {
+              "Gems": 10,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 11,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 12,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 13,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 14,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 15,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 16,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 10,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 17,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 18,
+            "reward": {
+              "Gems": 10,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 19,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 20,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 21,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 22,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 23,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 24,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 10,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 25,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 26,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 27,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 28,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 29,
+            "reward": {
+              "Gems": 10,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 30,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 10,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 31,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          }
+        ]
+      },
+      {
+        "title": "APRIL",
+        "days": [
+          {
+            "day": 1,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 2,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 3,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 4,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 5,
+            "reward": {
+              "Gems": 15,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 6,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 7,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 10,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 8,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 9,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 10,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 11,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 12,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 13,
+            "reward": {
+              "Gems": 10,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 14,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 15,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 10,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 16,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 17,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 18,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 19,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 10,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 20,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 21,
+            "reward": {
+              "Gems": 10,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 22,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 23,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 24,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 25,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 26,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 27,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 15,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 28,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 29,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 30,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          }
+        ]
+      },
+      {
+        "title": "MAY",
+        "days": [
+          {
+            "day": 1,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 2,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 3,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 4,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 5,
+            "reward": {
+              "Gems": 10,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 6,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 7,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 8,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 9,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 10,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 11,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 10,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 12,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 13,
+            "reward": {
+              "Gems": 10,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 14,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 15,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 16,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 17,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 18,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 15,
+              "packId": []
+            }
+          },
+          {
+            "day": 19,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 10,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 20,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 21,
+            "reward": {
+              "Gems": 10,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 22,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 23,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 24,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 25,
+            "reward": {
+              "Gems": 10,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 26,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 27,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 15,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 28,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 29,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 30,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 31,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          }
+        ]
+      },
+      {
+        "title": "JUNE",
+        "days": [
+          {
+            "day": 1,
+            "reward": {
+              "Gems": 10,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 2,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 3,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 10,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 4,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 5,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 6,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 7,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 8,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 9,
+            "reward": {
+              "Gems": 10,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 10,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 11,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 12,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 13,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 14,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 15,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 10,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 16,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 17,
+            "reward": {
+              "Gems": 10,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 18,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 19,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 20,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 21,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 22,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 23,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 15,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 24,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 25,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 26,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 27,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 10,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 28,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 29,
+            "reward": {
+              "Gems": 10,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 30,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          }
+        ]
+      },
+      {
+        "title": "JULY",
+        "days": [
+          {
+            "day": 1,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 2,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 3,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 4,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 5,
+            "reward": {
+              "Gems": 10,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 6,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 7,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 10,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 8,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 9,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 10,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 11,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 12,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 13,
+            "reward": {
+              "Gems": 10,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 14,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 15,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 10,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 16,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 17,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 18,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 19,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 10,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 20,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 21,
+            "reward": {
+              "Gems": 10,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 22,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 23,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 24,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 25,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 26,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 27,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 10,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 28,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 29,
+            "reward": {
+              "Gems": 10,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 30,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 31,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          }
+        ]
+      },
+      {
+        "title": "AUGUST",
+        "days": [
+          {
+            "day": 1,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 2,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 3,
+            "reward": {
+              "Gems": 10,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 4,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 5,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 10,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 6,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 7,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 8,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 9,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 10,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 11,
+            "reward": {
+              "Gems": 10,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 12,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 13,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 10,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 14,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 15,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 16,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 17,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 10,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 18,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 15,
+              "packId": []
+            }
+          },
+          {
+            "day": 19,
+            "reward": {
+              "Gems": 10,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 20,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 21,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 22,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 23,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 24,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 25,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 10,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 26,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 27,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 28,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 29,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 30,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 31,
+            "reward": {
+              "Gems": 10,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          }
+        ]
+      },
+      {
+        "title": "SEPTEMBER",
+        "days": [
+          {
+            "day": 1,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 15,
+              "packId": []
+            }
+          },
+          {
+            "day": 2,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 10,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 3,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 4,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 5,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 6,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 7,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 15,
+              "packId": []
+            }
+          },
+          {
+            "day": 8,
+            "reward": {
+              "Gems": 10,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 9,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 10,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 11,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 12,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 13,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 14,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 10,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 15,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 16,
+            "reward": {
+              "Gems": 15,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 17,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 18,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 19,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 20,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 21,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 22,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 10,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 23,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 24,
+            "reward": {
+              "Gems": 10,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 25,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 26,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 27,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 28,
+            "reward": {
+              "Gems": 10,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 29,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 30,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 10,
+              "Tickets": 0,
+              "packId": []
+            }
+          }
+        ]
+      },
+      {
+        "title": "OCTOBER",
+        "days": [
+          {
+            "day": 1,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 2,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 3,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 4,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 5,
+            "reward": {
+              "Gems": 15,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 6,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 7,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 10,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 8,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 9,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 10,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 11,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 12,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 13,
+            "reward": {
+              "Gems": 10,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 14,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 15,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 16,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 17,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 18,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 19,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 10,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 20,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 21,
+            "reward": {
+              "Gems": 10,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 22,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 23,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 24,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 25,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 26,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 27,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 15,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 28,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 29,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 30,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 31,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          }
+        ]
+      },
+      {
+        "title": "NOVEMBER",
+        "days": [
+          {
+            "day": 1,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 2,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 3,
+            "reward": {
+              "Gems": 10,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 4,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 5,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 10,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 6,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 7,
+            "reward": {
+              "Gems": 10,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 8,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 9,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 10,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 11,
+            "reward": {
+              "Gems": 15,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 12,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 13,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 10,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 14,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 15,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 16,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 17,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 10,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 18,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 15,
+              "packId": []
+            }
+          },
+          {
+            "day": 19,
+            "reward": {
+              "Gems": 10,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 20,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 21,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 22,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 23,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 24,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 20,
+              "packId": []
+            }
+          },
+          {
+            "day": 25,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 20,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 26,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 27,
+            "reward": {
+              "Gems": 10,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 28,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 20,
+              "packId": []
+            }
+          },
+          {
+            "day": 29,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 10,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 30,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          }
+        ]
+      },
+      {
+        "title": "DECEMBER",
+        "days": [
+          {
+            "day": 1,
+            "reward": {
+              "Gems": 10,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 2,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 3,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 10,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 4,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 5,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 6,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 7,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 8,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 9,
+            "reward": {
+              "Gems": 10,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 10,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 11,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 12,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 13,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 14,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 15,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 10,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 16,
+            "reward": {
+              "Gems": 10,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 17,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 5,
+              "packId": []
+            }
+          },
+          {
+            "day": 18,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 19,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 20,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 21,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 22,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 23,
+            "reward": {
+              "Gems": 10,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 24,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 25,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 10,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 26,
+            "reward": {
+              "Gems": 5,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 27,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 28,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 5,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 29,
+            "reward": {
+              "Gems": 10,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "day": 30,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 10,
+              "packId": []
+            }
+          },
+          {
+            "day": 31,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 10,
+              "Tickets": 0,
+              "packId": []
+            }
+          }
+        ]
+      }
+    ],
+    "streakRewardsSetConfig": [
+      {
+        "setNumber": 1,
+        "streakRewardConfigs": [
+          {
+            "streakDay": 8,
+            "reward": {
+              "Gems": 20,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "streakDay": 15,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 25,
+              "packId": [
+                "DailyLoginRewardPack_1"
+              ]
+            }
+          },
+          {
+            "streakDay": 28,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 20,
+              "Tickets": 0,
+              "packId": [
+                "DailyLoginRewardPack_2"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "setNumber": 2,
+        "streakRewardConfigs": [
+          {
+            "streakDay": 8,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 20,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "streakDay": 15,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 25,
+              "packId": [
+                "DailyLoginRewardPack_1"
+              ]
+            }
+          },
+          {
+            "streakDay": 28,
+            "reward": {
+              "Gems": 20,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": [
+                "DailyLoginRewardPack_2"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "setNumber": 3,
+        "streakRewardConfigs": [
+          {
+            "streakDay": 8,
+            "reward": {
+              "Gems": 20,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "streakDay": 15,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 25,
+              "packId": [
+                "DailyLoginRewardPack_1"
+              ]
+            }
+          },
+          {
+            "streakDay": 28,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 20,
+              "Tickets": 0,
+              "packId": [
+                "DailyLoginRewardPack_2"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "setNumber": 4,
+        "streakRewardConfigs": [
+          {
+            "streakDay": 8,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 20,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "streakDay": 15,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 25,
+              "packId": [
+                "DailyLoginRewardPack_1"
+              ]
+            }
+          },
+          {
+            "streakDay": 28,
+            "reward": {
+              "Gems": 20,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": [
+                "DailyLoginRewardPack_2"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "setNumber": 5,
+        "streakRewardConfigs": [
+          {
+            "streakDay": 8,
+            "reward": {
+              "Gems": 20,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "streakDay": 15,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 25,
+              "packId": [
+                "DailyLoginRewardPack_1"
+              ]
+            }
+          },
+          {
+            "streakDay": 28,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 20,
+              "Tickets": 0,
+              "packId": [
+                "DailyLoginRewardPack_2"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "setNumber": 6,
+        "streakRewardConfigs": [
+          {
+            "streakDay": 8,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 20,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "streakDay": 15,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 25,
+              "packId": [
+                "DailyLoginRewardPack_1"
+              ]
+            }
+          },
+          {
+            "streakDay": 28,
+            "reward": {
+              "Gems": 20,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": [
+                "DailyLoginRewardPack_2"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "setNumber": 7,
+        "streakRewardConfigs": [
+          {
+            "streakDay": 8,
+            "reward": {
+              "Gems": 30,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "streakDay": 15,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 50,
+              "packId": [
+                "DailyLoginRewardPack_1"
+              ]
+            }
+          },
+          {
+            "streakDay": 28,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 30,
+              "Tickets": 0,
+              "packId": [
+                "DailyLoginRewardPack_2"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "setNumber": 8,
+        "streakRewardConfigs": [
+          {
+            "streakDay": 8,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 30,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "streakDay": 15,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 50,
+              "packId": [
+                "DailyLoginRewardPack_1"
+              ]
+            }
+          },
+          {
+            "streakDay": 28,
+            "reward": {
+              "Gems": 30,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": [
+                "DailyLoginRewardPack_2"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "setNumber": 9,
+        "streakRewardConfigs": [
+          {
+            "streakDay": 8,
+            "reward": {
+              "Gems": 30,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "streakDay": 15,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 50,
+              "packId": [
+                "DailyLoginRewardPack_1"
+              ]
+            }
+          },
+          {
+            "streakDay": 28,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 30,
+              "Tickets": 0,
+              "packId": [
+                "DailyLoginRewardPack_2"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "setNumber": 10,
+        "streakRewardConfigs": [
+          {
+            "streakDay": 8,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 30,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "streakDay": 15,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 50,
+              "packId": [
+                "DailyLoginRewardPack_1"
+              ]
+            }
+          },
+          {
+            "streakDay": 28,
+            "reward": {
+              "Gems": 30,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": [
+                "DailyLoginRewardPack_2"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "setNumber": 11,
+        "streakRewardConfigs": [
+          {
+            "streakDay": 8,
+            "reward": {
+              "Gems": 30,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "streakDay": 15,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 50,
+              "packId": [
+                "DailyLoginRewardPack_1"
+              ]
+            }
+          },
+          {
+            "streakDay": 28,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 30,
+              "Tickets": 0,
+              "packId": [
+                "DailyLoginRewardPack_2"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "setNumber": 12,
+        "streakRewardConfigs": [
+          {
+            "streakDay": 8,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 30,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "streakDay": 15,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 50,
+              "packId": [
+                "DailyLoginRewardPack_1"
+              ]
+            }
+          },
+          {
+            "streakDay": 28,
+            "reward": {
+              "Gems": 30,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": [
+                "DailyLoginRewardPack_2"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "setNumber": 13,
+        "streakRewardConfigs": [
+          {
+            "streakDay": 8,
+            "reward": {
+              "Gems": 30,
+              "Sparks": 0,
+              "Tickets": 0,
+              "packId": []
+            }
+          },
+          {
+            "streakDay": 15,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 0,
+              "Tickets": 50,
+              "packId": [
+                "DailyLoginRewardPack_1"
+              ]
+            }
+          },
+          {
+            "streakDay": 28,
+            "reward": {
+              "Gems": 0,
+              "Sparks": 30,
+              "Tickets": 0,
+              "packId": [
+                "DailyLoginRewardPack_2"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "streakRestoreConfig": [
+      {
+        "fromDays": 1,
+        "toDays": 8,
+        "costInGems": 5,
+        "costInAds": 1,
+        "skuId": "streakRestore.5"
+      },
+      {
+        "fromDays": 9,
+        "toDays": 15,
+        "costInGems": 10,
+        "costInAds": 1,
+        "skuId": "streakRestore.10"
+      },
+      {
+        "fromDays": 16,
+        "toDays": 28,
+        "costInGems": 10,
+        "costInAds": 1,
+        "skuId": "streakRestore.10"
+      },
+      {
+        "fromDays": 29,
+        "toDays": 36,
+        "costInGems": 5,
+        "costInAds": 1,
+        "skuId": "streakRestore.5"
+      },
+      {
+        "fromDays": 37,
+        "toDays": 43,
+        "costInGems": 10,
+        "costInAds": 1,
+        "skuId": "streakRestore.10"
+      },
+      {
+        "fromDays": 44,
+        "toDays": 56,
+        "costInGems": 10,
+        "costInAds": 1,
+        "skuId": "streakRestore.10"
+      },
+      {
+        "fromDays": 57,
+        "toDays": 64,
+        "costInGems": 5,
+        "costInAds": 1,
+        "skuId": "streakRestore.5"
+      },
+      {
+        "fromDays": 65,
+        "toDays": 71,
+        "costInGems": 10,
+        "costInAds": 1,
+        "skuId": "streakRestore.10"
+      },
+      {
+        "fromDays": 72,
+        "toDays": 84,
+        "costInGems": 10,
+        "costInAds": 1,
+        "skuId": "streakRestore.10"
+      },
+      {
+        "fromDays": 85,
+        "toDays": 92,
+        "costInGems": 5,
+        "costInAds": 1,
+        "skuId": "streakRestore.5"
+      },
+      {
+        "fromDays": 93,
+        "toDays": 99,
+        "costInGems": 10,
+        "costInAds": 1,
+        "skuId": "streakRestore.10"
+      },
+      {
+        "fromDays": 100,
+        "toDays": 112,
+        "costInGems": 10,
+        "costInAds": 1,
+        "skuId": "streakRestore.10"
+      },
+      {
+        "fromDays": 113,
+        "toDays": 120,
+        "costInGems": 5,
+        "costInAds": 1,
+        "skuId": "streakRestore.5"
+      },
+      {
+        "fromDays": 121,
+        "toDays": 127,
+        "costInGems": 10,
+        "costInAds": 1,
+        "skuId": "streakRestore.10"
+      },
+      {
+        "fromDays": 128,
+        "toDays": 140,
+        "costInGems": 10,
+        "costInAds": 1,
+        "skuId": "streakRestore.10"
+      },
+      {
+        "fromDays": 141,
+        "toDays": 148,
+        "costInGems": 5,
+        "costInAds": 1,
+        "skuId": "streakRestore.5"
+      },
+      {
+        "fromDays": 149,
+        "toDays": 155,
+        "costInGems": 10,
+        "costInAds": 1,
+        "skuId": "streakRestore.10"
+      },
+      {
+        "fromDays": 156,
+        "toDays": 168,
+        "costInGems": 10,
+        "costInAds": 1,
+        "skuId": "streakRestore.10"
+      },
+      {
+        "fromDays": 169,
+        "toDays": -1,
+        "costInGems": 10,
+        "costInAds": 1,
+        "skuId": "streakRestore.10"
+      }
+    ],
+    "restartSetIndex": 1
+  }
+]

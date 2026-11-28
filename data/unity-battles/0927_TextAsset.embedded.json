@@ -1,0 +1,40 @@
+[
+  {
+    "QuestId": "H_Scortchwood_9",
+    "GoalAmt": 3,
+    "RewardTiers": [
+      10
+    ],
+    "RelevantFactions": 0,
+    "Title": "HERO_QUEST_CAPTAINCOMBUSTIBLE_9_TITLE",
+    "Description": "HERO_QUEST_CAPTAINCOMBUSTIBLE_9_DESC",
+    "Trigger": 2,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 1,
+        "Value": [
+          {
+            "Exclude": false,
+            "CardEntry": {
+              "Faction": 2,
+              "CardGuid": 120,
+              "Guid": "9fd8f05f-d64c-4d7d-ab74-f483a650ce7a",
+              "NumCopies": 1
+            },
+            "$type": "PvZCards.Quests.QuestConstraints.CardIdConstraintData"
+          }
+        ]
+      },
+      {
+        "Key": 0,
+        "Value": [
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

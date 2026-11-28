@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_Grass_Knuckles_9",
+  "m_Script": "{\"QuestId\":\"H_Grass_Knuckles_9\",\"GoalAmt\":5,\"RewardTiers\":[10],\"RelevantFactions\":0,\"Title\":\"HERO_QUEST_GRASSKNUCKLES_9_TITLE\",\"Description\":\"HERO_QUEST_GRASSKNUCKLES_9_DESC\",\"Trigger\":3,\"Incrementer\":0,\"Constraints\":[{\"Key\":1,\"Value\":[{\"Faction\":0,\"$type\":\"PvZCards.Quests.QuestConstraints.FactionConstraintData\"},{\"ComponentType\":\"PvZCards.Engine.Components.Truestrike\",\"Name\":\"Truestrike\",\"$type\":\"PvZCards.Quests.QuestConstraints.HasComponentConstraintData\"}]},{\"Key\":2,\"Value\":[{\"Comparer\":{\"DataKey\":3,\"Operator\":2,\"ComparisonValue\":1},\"$type\":\"PvZCards.Quests.QuestConstraints.EffectDataConstraintData\"}]},{\"Key\":0,\"Value\":[{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"}]}]}"
+}

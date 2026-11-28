@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_Spudow_7",
+  "m_Script": "{\"QuestId\":\"H_Spudow_7\",\"GoalAmt\":4,\"RewardTiers\":[10],\"RelevantFactions\":0,\"Title\":\"HERO_QUEST_SPUDOW_7_TITLE\",\"Description\":\"HERO_QUEST_SPUDOW_7_DESC\",\"Trigger\":4,\"Incrementer\":0,\"Constraints\":[{\"Key\":0,\"Value\":[{\"Faction\":0,\"$type\":\"PvZCards.Quests.QuestConstraints.FactionConstraintData\"},{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"}]},{\"Key\":1,\"Value\":[{\"Faction\":0,\"$type\":\"PvZCards.Quests.QuestConstraints.FactionConstraintData\"}]}]}"
+}

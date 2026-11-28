@@ -1,0 +1,51 @@
+[
+  {
+    "QuestId": "H_BetaCarrotina_5",
+    "GoalAmt": 6,
+    "RewardTiers": [
+      0
+    ],
+    "RelevantFactions": 0,
+    "Title": "HERO_QUEST_BETACARROTINA_5_TITLE",
+    "Description": "HERO_QUEST_BETACARROTINA_5_DESC",
+    "Trigger": 3,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 1,
+        "Value": [
+          {
+            "Faction": 0,
+            "$type": "PvZCards.Quests.QuestConstraints.FactionConstraintData"
+          }
+        ]
+      },
+      {
+        "Key": 0,
+        "Value": [
+          {
+            "Faction": 0,
+            "$type": "PvZCards.Quests.QuestConstraints.FactionConstraintData"
+          },
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          }
+        ]
+      },
+      {
+        "Key": 2,
+        "Value": [
+          {
+            "Comparer": {
+              "DataKey": 4,
+              "Operator": 2,
+              "ComparisonValue": 1
+            },
+            "$type": "PvZCards.Quests.QuestConstraints.EffectDataConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

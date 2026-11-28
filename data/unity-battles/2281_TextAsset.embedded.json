@@ -1,0 +1,31 @@
+[
+  {
+    "QuestId": "R_WinAsGargantuar",
+    "GoalAmt": 2,
+    "RewardTiers": [
+      1
+    ],
+    "RelevantFactions": 1,
+    "Title": "QUEST_WIN_AS_GARGANTUAR_TITLE",
+    "Description": "QUEST_WIN_AS_GARGANTUAR_DESCRIPTION",
+    "Trigger": 22,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 4,
+        "Value": [
+          {
+            "Hero": {
+              "HeroId": "Gargantuar"
+            },
+            "$type": "PvZCards.Quests.QuestConstraints.SelectedHeroConstraintData"
+          },
+          {
+            "IsLocalPlayer": false,
+            "$type": "PvZCards.Quests.QuestConstraints.TargetIsLocalPlayerConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

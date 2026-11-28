@@ -1,0 +1,45 @@
+[
+  {
+    "QuestId": "H_HugeGiganticus_7",
+    "GoalAmt": 1,
+    "RewardTiers": [
+      10
+    ],
+    "RelevantFactions": 1,
+    "Title": "HERO_QUEST_HUGEGIGANTICUS_7_TITLE",
+    "Description": "HERO_QUEST_HUGEGIGANTICUS_7_DESC",
+    "Trigger": 3,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 1,
+        "Value": [
+          {
+            "Exclude": false,
+            "CardEntry": {
+              "Faction": 1,
+              "CardGuid": 497,
+              "Guid": "Space Explorer",
+              "NumCopies": 1
+            },
+            "$type": "PvZCards.Quests.QuestConstraints.CardIdConstraintData"
+          },
+          {
+            "Attack": 4,
+            "Operator": 2,
+            "$type": "PvZCards.Quests.QuestConstraints.AttackConstraintData"
+          }
+        ]
+      },
+      {
+        "Key": 0,
+        "Value": [
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

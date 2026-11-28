@@ -1,0 +1,34 @@
+[
+  {
+    "QuestId": "H_HugeGiganticus_9",
+    "GoalAmt": 5,
+    "RewardTiers": [
+      10
+    ],
+    "RelevantFactions": 1,
+    "Title": "HERO_QUEST_HUGEGIGANTICUS_9_TITLE",
+    "Description": "HERO_QUEST_HUGEGIGANTICUS_9_DESC",
+    "Trigger": 0,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 1,
+        "Value": [
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          },
+          {
+            "SubType": 9,
+            "$type": "PvZCards.Quests.QuestConstraints.SubtypeConstraintData"
+          },
+          {
+            "ComponentType": "PvZCards.Engine.Components.Deadly",
+            "Name": "Deadly",
+            "$type": "PvZCards.Quests.QuestConstraints.HasComponentConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

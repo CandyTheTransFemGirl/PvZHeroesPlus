@@ -1,0 +1,31 @@
+[
+  {
+    "QuestId": "H_NightCap_8",
+    "GoalAmt": 1,
+    "RewardTiers": [
+      0
+    ],
+    "RelevantFactions": 0,
+    "Title": "HERO_QUEST_NIGHTCAP_8_TITLE",
+    "Description": "HERO_QUEST_NIGHTCAP_8_DESC",
+    "Trigger": 20,
+    "Incrementer": 5,
+    "Constraints": [
+      {
+        "Key": 0,
+        "Value": [
+          {
+            "Exclude": false,
+            "CardEntry": {
+              "Faction": 2,
+              "CardGuid": 97,
+              "Guid": "582a8395-5f6e-425c-b94c-04a7bfec877d",
+              "NumCopies": 1
+            },
+            "$type": "PvZCards.Quests.QuestConstraints.CardIdConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

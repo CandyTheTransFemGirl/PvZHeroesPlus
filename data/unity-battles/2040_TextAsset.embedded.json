@@ -1,0 +1,41 @@
+[
+  {
+    "QuestId": "R_Play3Zombies4",
+    "GoalAmt": 3,
+    "RewardTiers": [
+      0
+    ],
+    "RelevantFactions": 1,
+    "Title": "QUEST_PLAY_3_ZOMBIES_COST_4_OR_MORE_TITLE",
+    "Description": "QUEST_PLAY_3_ZOMBIES_COST_4_OR_MORE_DESCRIPTION",
+    "Trigger": 0,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 1,
+        "Value": [
+          {
+            "Faction": 1,
+            "$type": "PvZCards.Quests.QuestConstraints.FactionConstraintData"
+          },
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          },
+          {
+            "SunCost": 4,
+            "Operator": 2,
+            "$type": "PvZCards.Quests.QuestConstraints.SunCountConstraintData"
+          },
+          {
+            "Query": {
+              "$type": "PvZCards.Engine.Queries.FighterQuery"
+            },
+            "Name": "Fighter",
+            "$type": "PvZCards.Quests.QuestConstraints.GenericQueryConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

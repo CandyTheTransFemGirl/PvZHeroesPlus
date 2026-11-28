@@ -1,0 +1,25 @@
+{
+  "m_Name": "EventsConfigurationScritableObject",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 206,
+    "bytes[1]": 16,
+    "bytes[2]": 89,
+    "bytes[3]": 146,
+    "bytes[4]": 45,
+    "bytes[5]": 205,
+    "bytes[6]": 190,
+    "bytes[7]": 149,
+    "bytes[8]": 239,
+    "bytes[9]": 164,
+    "bytes[10]": 26,
+    "bytes[11]": 81,
+    "bytes[12]": 92,
+    "bytes[13]": 165,
+    "bytes[14]": 196,
+    "bytes[15]": 245
+  },
+  "m_ClassName": "EventsConfigurationScritableObject",
+  "m_Namespace": "PvZCards.ScheduledEvents",
+  "m_AssemblyName": "Assembly-CSharp"
+}

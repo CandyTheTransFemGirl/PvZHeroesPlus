@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_Witch_8",
+  "m_Script": "{\"QuestId\":\"H_Witch_8\",\"GoalAmt\":1,\"RewardTiers\":[0],\"RelevantFactions\":1,\"Title\":\"HERO_QUEST_IMMORTICIA_8_TITLE\",\"Description\":\"HERO_QUEST_IMMORTICIA_8_DESC\",\"Trigger\":20,\"Incrementer\":5,\"Constraints\":[{\"Key\":0,\"Value\":[{\"Exclude\":false,\"CardEntry\":{\"Faction\":2,\"CardGuid\":317,\"Guid\":\"db615956-78b2-427e-be41-e6d39338b822\",\"NumCopies\":1},\"$type\":\"PvZCards.Quests.QuestConstraints.CardIdConstraintData\"}]}]}"
+}

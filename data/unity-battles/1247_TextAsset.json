@@ -1,0 +1,4 @@
+{
+  "m_Name": "R_Play10Tricksevent",
+  "m_Script": "{\"QuestId\":\"R_Play10Tricksevent\",\"GoalAmt\":10,\"RewardTiers\":[0],\"RelevantFactions\":2,\"Title\":\"QUEST_PLAY_10_TRICKS_EVENT_TITLE\",\"Description\":\"QUEST_PLAY_10_TRICKS_EVENT_DESCRIPTION\",\"Trigger\":0,\"Incrementer\":0,\"Constraints\":[{\"Key\":1,\"Value\":[{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"},{\"Query\":{\"$type\":\"PvZCards.Engine.Queries.TrickQuery\"},\"Name\":\"Trick\",\"$type\":\"PvZCards.Quests.QuestConstraints.GenericQueryConstraintData\"}]}]}"
+}

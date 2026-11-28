@@ -1,0 +1,16 @@
+[
+  {
+    "Guid": "Grass_Knuckles",
+    "AssetId": "Prefabs/Heroes/GrassKnuck",
+    "Faction": 0,
+    "Colors": 6,
+    "SuperpowerCardIds": [
+      188,
+      44,
+      283,
+      305
+    ],
+    "DescriptionLocTag": "Description_Grass_Knuckles",
+    "levels": []
+  }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "QuestId": "R_Do_1_Bonus_Attack",
+    "GoalAmt": 1,
+    "RewardTiers": [
+      0
+    ],
+    "RelevantFactions": 2,
+    "Title": "QUEST_DO_1_BONUS_ATTACK_TITLE",
+    "Description": "QUEST_DO_1_BONUS_ATTACK_DESCRIPTION",
+    "Trigger": 2,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 0,
+        "Value": [
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

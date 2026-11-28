@@ -1,0 +1,32 @@
+[
+  {
+    "QuestId": "R_Play_3_Tricks",
+    "GoalAmt": 3,
+    "RewardTiers": [
+      0
+    ],
+    "RelevantFactions": 2,
+    "Title": "QUEST_PLAY_3_TRICKS_TITLE",
+    "Description": "QUEST_PLAY_3_TRICKS_DESCRIPTION",
+    "Trigger": 0,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 1,
+        "Value": [
+          {
+            "Query": {
+              "$type": "PvZCards.Engine.Queries.TrickQuery"
+            },
+            "Name": "Trick",
+            "$type": "PvZCards.Quests.QuestConstraints.GenericQueryConstraintData"
+          },
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

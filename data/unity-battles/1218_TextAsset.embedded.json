@@ -1,0 +1,151 @@
+[
+  {
+    "Id": "botd_week3_day2",
+    "Name": null,
+    "Status": 0,
+    "MustPlayAllPlayableCards": false,
+    "DisableSurprisePhase": false,
+    "DelayHeroIntros": false,
+    "HideSurpriseVisual": false,
+    "DisableDynamicDifficulty": false,
+    "EloGainMultiplier": 1.0,
+    "OpponentElo": 1500,
+    "EnableReadySetPlant": false,
+    "SkipHeroSelect": false,
+    "OpponentConfig": {
+      "Parameters": {
+        "Faction": 0,
+        "MinimumDeckSize": 0,
+        "InitialCardsToDrawFromDeck": 0,
+        "InitialCardsToDrawFromSuperpowerPool": 0,
+        "NumCardsToDrawPerTurn": 1,
+        "InitialSunCount": 0,
+        "ShuffleDeckAtStartOfGame": false,
+        "ShuffleSuperpowerPoolAtStartOfGame": false,
+        "MulliganAtStartOfGame": false,
+        "MaxHandSize": 10,
+        "InitialHealth": 20,
+        "SuperBlockChance": 15,
+        "DiesWhenDrawingOnEmpty": true,
+        "HasTimedTurns": false,
+        "CreateAllCardsInDeck": false,
+        "SuperBlockTable": {
+          "TableEntries": []
+        },
+        "BlockMeterMax": 80,
+        "SuperBlockHealthThreshold": 2147483647
+      },
+      "HeroSelection": 0,
+      "HeroId": "WallKnight",
+      "DeckId": "Deck_WallKnight_R1",
+      "SuperblockMultiplier": 0.0
+    },
+    "PlayerConfig": {
+      "Parameters": {
+        "Faction": 1,
+        "MinimumDeckSize": 0,
+        "InitialCardsToDrawFromDeck": 7,
+        "InitialCardsToDrawFromSuperpowerPool": 0,
+        "NumCardsToDrawPerTurn": 1,
+        "InitialSunCount": 13,
+        "ShuffleDeckAtStartOfGame": false,
+        "ShuffleSuperpowerPoolAtStartOfGame": false,
+        "MulliganAtStartOfGame": false,
+        "MaxHandSize": 10,
+        "InitialHealth": 4,
+        "SuperBlockChance": 15,
+        "DiesWhenDrawingOnEmpty": true,
+        "HasTimedTurns": false,
+        "CreateAllCardsInDeck": false,
+        "SuperBlockTable": {
+          "TableEntries": []
+        },
+        "BlockMeterMax": 80,
+        "SuperBlockHealthThreshold": 2147483647
+      },
+      "HeroSelection": 0,
+      "HeroId": "Professor",
+      "DeckId": "botd_w3d2_zombie",
+      "SuperblockMultiplier": 0.0
+    },
+    "BoardConfig": {
+      "LaneEntries": [
+        {
+          "LaneType": 0,
+          "Cards": [
+            124,
+            281
+          ]
+        },
+        {
+          "LaneType": 1,
+          "Cards": [
+            82,
+            281
+          ]
+        },
+        {
+          "LaneType": 1,
+          "Cards": [
+            84,
+            281
+          ]
+        },
+        {
+          "LaneType": 1,
+          "Cards": [
+            163,
+            84
+          ]
+        },
+        {
+          "LaneType": 2,
+          "Cards": [
+            1
+          ]
+        }
+      ],
+      "BoardAbilities": [],
+      "PlantsBoardName": "Lawn_Plants",
+      "ZombiesBoardName": "Professor"
+    },
+    "PreGameConfig": {
+      "Name": "Node_botd_week3_day2:Name",
+      "Description": "Node_botd_week3_day2:Description",
+      "Narrative": "PvZH_Adv_Rose_Page01_red"
+    },
+    "PostGameConfig": {
+      "RewardPackId": "",
+      "Narrative": "",
+      "RewardPackIds": []
+    },
+    "RepresentationConfig": {
+      "Type": 3,
+      "Id": "",
+      "Guid": 103
+    },
+    "GameEvents": [
+      {
+        "TriggerConfig": {
+          "Type": 1,
+          "CardId": 280,
+          "TurnNumber": 0,
+          "RecordType": 11
+        },
+        "DismissConfig": {
+          "Type": 0,
+          "TimeToWait": 0.0
+        },
+        "ViewType": 2,
+        "X": 0.0,
+        "Y": 1.5,
+        "TextKey": "Node_botd_week3_day2:6_MessageText",
+        "Delay": 0.0,
+        "MustTapThrough": true,
+        "TelemetryEvent": 0,
+        "Narrator": 2,
+        "$type": "PvZCards.Core.Data.MessageEventConfig"
+      }
+    ]
+  }
+]

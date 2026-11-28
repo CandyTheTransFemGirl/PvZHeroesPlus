@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_CptBrainz_10",
+  "m_Script": "{\"QuestId\":\"H_CptBrainz_10\",\"GoalAmt\":3,\"RewardTiers\":[13],\"RelevantFactions\":1,\"Title\":\"HERO_QUEST_SUPERBRAINZ_10_TITLE\",\"Description\":\"HERO_QUEST_SUPERBRAINZ_10_DESC\",\"Trigger\":22,\"Incrementer\":0,\"Constraints\":[{\"Key\":4,\"Value\":[{\"GameType\":2,\"$type\":\"PvZCards.Quests.QuestConstraints.GameIsConstraintData\"},{\"Hero\":{\"HeroId\":\"CptBrainz\"},\"$type\":\"PvZCards.Quests.QuestConstraints.SelectedHeroConstraintData\"},{\"IsLocalPlayer\":false,\"$type\":\"PvZCards.Quests.QuestConstraints.TargetIsLocalPlayerConstraintData\"}]}]}"
+}

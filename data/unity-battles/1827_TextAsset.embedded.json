@@ -1,0 +1,48 @@
+[
+  {
+    "QuestId": "H_Gargantuar_3",
+    "GoalAmt": 3,
+    "RewardTiers": [
+      10
+    ],
+    "RelevantFactions": 1,
+    "Title": "HERO_QUEST_THESMASH_3_TITLE",
+    "Description": "HERO_QUEST_THESMASH_3_DESC",
+    "Trigger": 7,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 1,
+        "Value": [
+          {
+            "Faction": 0,
+            "$type": "PvZCards.Quests.QuestConstraints.FactionConstraintData"
+          },
+          {
+            "Query": {
+              "$type": "PvZCards.Engine.Queries.FighterQuery"
+            },
+            "Name": "Fighter",
+            "$type": "PvZCards.Quests.QuestConstraints.GenericQueryConstraintData"
+          }
+        ]
+      },
+      {
+        "Key": 0,
+        "Value": [
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          },
+          {
+            "Query": {
+              "$type": "PvZCards.Engine.Queries.TrickQuery"
+            },
+            "Name": "Trick",
+            "$type": "PvZCards.Quests.QuestConstraints.GenericQueryConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

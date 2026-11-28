@@ -1,0 +1,52 @@
+[
+  {
+    "QuestId": "H_NightCap_6",
+    "GoalAmt": 1,
+    "RewardTiers": [
+      0
+    ],
+    "RelevantFactions": 0,
+    "Title": "HERO_QUEST_NIGHTCAP_6_TITLE",
+    "Description": "HERO_QUEST_NIGHTCAP_6_DESC",
+    "Trigger": 0,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 1,
+        "Value": [
+          {
+            "Faction": 0,
+            "$type": "PvZCards.Quests.QuestConstraints.FactionConstraintData"
+          },
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          }
+        ]
+      },
+      {
+        "Key": 4,
+        "Value": [
+          {
+            "Count": 4,
+            "ComparisonOperator": 2,
+            "Constraints": [
+              {
+                "Faction": 0,
+                "$type": "PvZCards.Quests.QuestConstraints.FactionConstraintData"
+              },
+              {
+                "Query": {
+                  "$type": "PvZCards.Engine.Queries.InLaneQuery"
+                },
+                "Name": "In Lane",
+                "$type": "PvZCards.Quests.QuestConstraints.GenericQueryConstraintData"
+              }
+            ],
+            "$type": "PvZCards.Quests.QuestConstraints.EntityCountContraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

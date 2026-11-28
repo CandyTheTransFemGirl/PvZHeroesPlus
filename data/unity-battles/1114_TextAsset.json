@@ -1,0 +1,4 @@
+{
+  "m_Name": "R_PVPWinZombies",
+  "m_Script": "{\"QuestId\":\"R_PVPWinZombies\",\"GoalAmt\":1,\"RewardTiers\":[0],\"RelevantFactions\":1,\"Title\":\"R_PVPWINZOMBIES_TITLE\",\"Description\":\"R_PVPWINZOMBIES_DESCRIPTION\",\"Trigger\":22,\"Incrementer\":0,\"Constraints\":[{\"Key\":4,\"Value\":[{\"IsLocalPlayer\":false,\"$type\":\"PvZCards.Quests.QuestConstraints.TargetIsLocalPlayerConstraintData\"},{\"Faction\":1,\"$type\":\"PvZCards.Quests.QuestConstraints.PlayerFactionContraintData\"},{\"GameType\":2,\"$type\":\"PvZCards.Quests.QuestConstraints.GameIsConstraintData\"}]}]}"
+}

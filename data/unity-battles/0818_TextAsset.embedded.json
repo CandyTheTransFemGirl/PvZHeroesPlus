@@ -1,0 +1,34 @@
+[
+  {
+    "QuestId": "R_Gain_10_Health_event",
+    "GoalAmt": 10,
+    "RewardTiers": [
+      0
+    ],
+    "RelevantFactions": 2,
+    "Title": "QUEST_GAIN_10_HEALTH_EVENT_TITLE",
+    "Description": "QUEST_GAIN_10_HEALTH_EVENT_DESCRIPTION",
+    "Trigger": 11,
+    "Incrementer": 3,
+    "Constraints": [
+      {
+        "Key": 1,
+        "Value": [
+          {
+            "Faction": 2,
+            "$type": "PvZCards.Quests.QuestConstraints.FactionConstraintData"
+          }
+        ]
+      },
+      {
+        "Key": 0,
+        "Value": [
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

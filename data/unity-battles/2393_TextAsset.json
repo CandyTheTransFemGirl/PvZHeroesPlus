@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_Grass_Knuckles_8",
+  "m_Script": "{\"QuestId\":\"H_Grass_Knuckles_8\",\"GoalAmt\":1,\"RewardTiers\":[0],\"RelevantFactions\":0,\"Title\":\"HERO_QUEST_GRASSKNUCKLES_8_TITLE\",\"Description\":\"HERO_QUEST_GRASSKNUCKLES_8_DESC\",\"Trigger\":20,\"Incrementer\":5,\"Constraints\":[{\"Key\":0,\"Value\":[{\"Exclude\":false,\"CardEntry\":{\"Faction\":2,\"CardGuid\":118,\"Guid\":\"002f2d4b-7b58-4c32-86f1-0bd414848d4b\",\"NumCopies\":1},\"$type\":\"PvZCards.Quests.QuestConstraints.CardIdConstraintData\"}]}]}"
+}

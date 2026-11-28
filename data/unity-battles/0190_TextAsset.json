@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_CptBrainz_8",
+  "m_Script": "{\"QuestId\":\"H_CptBrainz_8\",\"GoalAmt\":1,\"RewardTiers\":[0],\"RelevantFactions\":1,\"Title\":\"HERO_QUEST_SUPERBRAINZ_8_TITLE\",\"Description\":\"HERO_QUEST_SUPERBRAINZ_8_DESC\",\"Trigger\":20,\"Incrementer\":5,\"Constraints\":[{\"Key\":0,\"Value\":[{\"Exclude\":false,\"CardEntry\":{\"Faction\":2,\"CardGuid\":243,\"Guid\":\"213136f7-fc61-48a5-9e81-38c6b5a91e80\",\"NumCopies\":1},\"$type\":\"PvZCards.Quests.QuestConstraints.CardIdConstraintData\"}]}]}"
+}

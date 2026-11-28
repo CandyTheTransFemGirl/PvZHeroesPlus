@@ -1,0 +1,36 @@
+[
+  {
+    "QuestId": "H_CptBrainz_7",
+    "GoalAmt": 1,
+    "RewardTiers": [
+      10
+    ],
+    "RelevantFactions": 1,
+    "Title": "HERO_QUEST_SUPERBRAINZ_7_TITLE",
+    "Description": "HERO_QUEST_SUPERBRAINZ_7_DESC",
+    "Trigger": 22,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 4,
+        "Value": [
+          {
+            "Turn": 6,
+            "ComparisonOperator": 1,
+            "$type": "PvZCards.Quests.QuestConstraints.TurnCountContraintData"
+          },
+          {
+            "Hero": {
+              "HeroId": "CptBrainz"
+            },
+            "$type": "PvZCards.Quests.QuestConstraints.SelectedHeroConstraintData"
+          },
+          {
+            "IsLocalPlayer": false,
+            "$type": "PvZCards.Quests.QuestConstraints.TargetIsLocalPlayerConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

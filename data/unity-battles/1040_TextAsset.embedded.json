@@ -1,0 +1,31 @@
+[
+  {
+    "QuestId": "H_Gargantuar_8",
+    "GoalAmt": 1,
+    "RewardTiers": [
+      0
+    ],
+    "RelevantFactions": 1,
+    "Title": "HERO_QUEST_THESMASH_8_TITLE",
+    "Description": "HERO_QUEST_THESMASH_8_DESC",
+    "Trigger": 20,
+    "Incrementer": 5,
+    "Constraints": [
+      {
+        "Key": 0,
+        "Value": [
+          {
+            "Exclude": false,
+            "CardEntry": {
+              "Faction": 2,
+              "CardGuid": 207,
+              "Guid": "2a6a346b-bb24-4d25-98b2-a242c5ffd1be",
+              "NumCopies": 1
+            },
+            "$type": "PvZCards.Quests.QuestConstraints.CardIdConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

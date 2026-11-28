@@ -1,0 +1,226 @@
+[
+  {
+    "Id": "FPS Stress Test",
+    "Name": null,
+    "Status": 0,
+    "MustPlayAllPlayableCards": true,
+    "DisableSurprisePhase": false,
+    "DelayHeroIntros": false,
+    "HideSurpriseVisual": false,
+    "DisableDynamicDifficulty": true,
+    "EloGainMultiplier": 1.0,
+    "OpponentElo": 1700,
+    "EnableReadySetPlant": false,
+    "SkipHeroSelect": false,
+    "OpponentConfig": {
+      "Parameters": {
+        "Faction": 1,
+        "MinimumDeckSize": 0,
+        "InitialCardsToDrawFromDeck": 10,
+        "InitialCardsToDrawFromSuperpowerPool": 0,
+        "NumCardsToDrawPerTurn": 1,
+        "InitialSunCount": 100,
+        "ShuffleDeckAtStartOfGame": false,
+        "ShuffleSuperpowerPoolAtStartOfGame": true,
+        "MulliganAtStartOfGame": false,
+        "MaxHandSize": 10,
+        "InitialHealth": 20,
+        "SuperBlockChance": 15,
+        "DiesWhenDrawingOnEmpty": true,
+        "HasTimedTurns": false,
+        "CreateAllCardsInDeck": false,
+        "SuperBlockTable": {
+          "TableEntries": [
+            {
+              "RngWeight": 100,
+              "ChargeAmount": 0
+            }
+          ]
+        },
+        "BlockMeterMax": 80,
+        "SuperBlockHealthThreshold": 2147483647
+      },
+      "HeroSelection": 0,
+      "HeroId": "Impfinity",
+      "DeckId": "Steve Test FPS Zombie",
+      "SuperblockMultiplier": 0.0
+    },
+    "PlayerConfig": {
+      "Parameters": {
+        "Faction": 0,
+        "MinimumDeckSize": 0,
+        "InitialCardsToDrawFromDeck": 10,
+        "InitialCardsToDrawFromSuperpowerPool": 0,
+        "NumCardsToDrawPerTurn": 1,
+        "InitialSunCount": 100,
+        "ShuffleDeckAtStartOfGame": false,
+        "ShuffleSuperpowerPoolAtStartOfGame": true,
+        "MulliganAtStartOfGame": false,
+        "MaxHandSize": 10,
+        "InitialHealth": 20,
+        "SuperBlockChance": 15,
+        "DiesWhenDrawingOnEmpty": true,
+        "HasTimedTurns": false,
+        "CreateAllCardsInDeck": false,
+        "SuperBlockTable": {
+          "TableEntries": [
+            {
+              "RngWeight": 100,
+              "ChargeAmount": 0
+            }
+          ]
+        },
+        "BlockMeterMax": 80,
+        "SuperBlockHealthThreshold": 2147483647
+      },
+      "HeroSelection": 0,
+      "HeroId": "Sunflower",
+      "DeckId": "Steve Test FPS Plants",
+      "SuperblockMultiplier": 0.0
+    },
+    "BoardConfig": {
+      "LaneEntries": [
+        {
+          "LaneType": 0,
+          "Cards": []
+        },
+        {
+          "LaneType": 1,
+          "Cards": []
+        },
+        {
+          "LaneType": 1,
+          "Cards": []
+        },
+        {
+          "LaneType": 1,
+          "Cards": []
+        },
+        {
+          "LaneType": 2,
+          "Cards": []
+        }
+      ],
+      "BoardAbilities": [],
+      "PlantsBoardName": "Lawn_Plants",
+      "ZombiesBoardName": "Lawn_Zombies"
+    },
+    "PreGameConfig": {
+      "Name": "Node_FPS Stress Test:Name",
+      "Description": "Node_FPS Stress Test:Description",
+      "Narrative": ""
+    },
+    "PostGameConfig": {
+      "RewardPackId": "PlaceholderPack",
+      "Narrative": "",
+      "RewardPackIds": []
+    },
+    "RepresentationConfig": {
+      "Type": 0,
+      "Id": "",
+      "Guid": 0
+    },
+    "GameEvents": [
+      {
+        "TurnNumber": 0,
+        "Plays": [
+          {
+            "CardGuid": 226,
+            "LaneIndex": 0
+          },
+          {
+            "CardGuid": 226,
+            "LaneIndex": 1
+          },
+          {
+            "CardGuid": 227,
+            "LaneIndex": 2
+          },
+          {
+            "CardGuid": 327,
+            "LaneIndex": 3
+          },
+          {
+            "CardGuid": 71,
+            "LaneIndex": 4
+          }
+        ],
+        "PlayDuringSurprise": false,
+        "ContinuePlaying": false,
+        "$type": "PvZCards.Core.Data.ScriptedTurnEventConfig"
+      },
+      {
+        "TurnNumber": 0,
+        "Plays": [
+          {
+            "CardGuid": 12,
+            "LaneIndex": 2
+          }
+        ],
+        "PlayDuringSurprise": true,
+        "ContinuePlaying": false,
+        "$type": "PvZCards.Core.Data.ScriptedTurnEventConfig"
+      },
+      {
+        "TurnNumber": 1,
+        "Plays": [
+          {
+            "CardGuid": 231,
+            "LaneIndex": 0
+          }
+        ],
+        "PlayDuringSurprise": false,
+        "ContinuePlaying": false,
+        "$type": "PvZCards.Core.Data.ScriptedTurnEventConfig"
+      },
+      {
+        "TurnNumber": 2,
+        "Plays": [
+          {
+            "CardGuid": 28,
+            "LaneIndex": 0
+          }
+        ],
+        "PlayDuringSurprise": false,
+        "ContinuePlaying": false,
+        "$type": "PvZCards.Core.Data.ScriptedTurnEventConfig"
+      },
+      {
+        "TurnNumber": 3,
+        "Plays": [
+          {
+            "CardGuid": 28,
+            "LaneIndex": 0
+          }
+        ],
+        "PlayDuringSurprise": false,
+        "ContinuePlaying": false,
+        "$type": "PvZCards.Core.Data.ScriptedTurnEventConfig"
+      },
+      {
+        "TurnNumber": 4,
+        "Plays": [
+          {
+            "CardGuid": 28,
+            "LaneIndex": 0
+          }
+        ],
+        "PlayDuringSurprise": false,
+        "ContinuePlaying": false,
+        "$type": "PvZCards.Core.Data.ScriptedTurnEventConfig"
+      },
+      {
+        "TurnNumber": 5,
+        "Plays": [
+          {
+            "CardGuid": 28,
+            "LaneIndex": 0
+          }
+        ],
+        "PlayDuringSurprise": false,
+        "ContinuePlaying": false,
+        "$type": "PvZCards.Core.Data.ScriptedTurnEventConfig"
+      }
+    ]
+  }
+]

@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_Chomper_5",
+  "m_Script": "{\"QuestId\":\"H_Chomper_5\",\"GoalAmt\":1,\"RewardTiers\":[0],\"RelevantFactions\":0,\"Title\":\"HERO_QUEST_CHOMPZILLA_5_TITLE\",\"Description\":\"HERO_QUEST_CHOMPZILLA_5_DESC\",\"Trigger\":3,\"Incrementer\":0,\"Constraints\":[{\"Key\":1,\"Value\":[{\"Exclude\":false,\"CardEntry\":{\"Faction\":2,\"CardGuid\":153,\"Guid\":\"c8ea45d6-f8a3-4c3b-bd8f-b9f0ae6c8b4a\",\"NumCopies\":1},\"$type\":\"PvZCards.Quests.QuestConstraints.CardIdConstraintData\"},{\"Attack\":6,\"Operator\":2,\"$type\":\"PvZCards.Quests.QuestConstraints.AttackConstraintData\"}]},{\"Key\":0,\"Value\":[{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"}]}]}"
+}

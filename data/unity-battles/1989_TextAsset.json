@@ -1,0 +1,4 @@
+{
+  "m_Name": "R_10Imps",
+  "m_Script": "{\"QuestId\":\"R_10Imps\",\"GoalAmt\":10,\"RewardTiers\":[0],\"RelevantFactions\":1,\"Title\":\"QUEST_PLAY_10_IMP_TITLE\",\"Description\":\"QUEST_PLAY_10_IMP_DESCRIPTION\",\"Trigger\":0,\"Incrementer\":0,\"Constraints\":[{\"Key\":1,\"Value\":[{\"SubType\":9,\"$type\":\"PvZCards.Quests.QuestConstraints.SubtypeConstraintData\"},{\"Faction\":1,\"$type\":\"PvZCards.Quests.QuestConstraints.FactionConstraintData\"},{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"}]}]}"
+}

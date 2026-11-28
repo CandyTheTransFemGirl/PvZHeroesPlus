@@ -1,0 +1,377 @@
+[
+  {
+    "Id": "FTUE_Node_2_old",
+    "Name": null,
+    "Status": 0,
+    "MustPlayAllPlayableCards": true,
+    "DisableSurprisePhase": true,
+    "DelayHeroIntros": false,
+    "HideSurpriseVisual": true,
+    "DisableDynamicDifficulty": false,
+    "EloGainMultiplier": 0.0,
+    "EnableReadySetPlant": false,
+    "SkipHeroSelect": false,
+    "OpponentConfig": {
+      "Parameters": {
+        "Faction": 1,
+        "MinimumDeckSize": 0,
+        "InitialCardsToDrawFromDeck": 4,
+        "InitialCardsToDrawFromSuperpowerPool": 0,
+        "NumCardsToDrawPerTurn": 1,
+        "InitialSunCount": 1,
+        "ShuffleDeckAtStartOfGame": false,
+        "ShuffleSuperpowerPoolAtStartOfGame": false,
+        "MulliganAtStartOfGame": false,
+        "MaxHandSize": 10,
+        "InitialHealth": 20,
+        "SuperBlockChance": 15,
+        "DiesWhenDrawingOnEmpty": true,
+        "SuperBlockTable": {
+          "TableEntries": [
+            {
+              "RngWeight": 0,
+              "ChargeAmount": 0
+            }
+          ]
+        },
+        "BlockMeterMax": 100,
+        "SuperBlockHealthThreshold": 2147483647
+      },
+      "HeroSelection": 0,
+      "HeroId": "CptBrainz",
+      "DeckId": "FTUE_2_Zombies",
+      "SuperblockMultiplier": 0.0
+    },
+    "PlayerConfig": {
+      "Parameters": {
+        "Faction": 0,
+        "MinimumDeckSize": 0,
+        "InitialCardsToDrawFromDeck": 4,
+        "InitialCardsToDrawFromSuperpowerPool": 1,
+        "NumCardsToDrawPerTurn": 1,
+        "InitialSunCount": 1,
+        "ShuffleDeckAtStartOfGame": false,
+        "ShuffleSuperpowerPoolAtStartOfGame": false,
+        "MulliganAtStartOfGame": false,
+        "MaxHandSize": 10,
+        "InitialHealth": 20,
+        "SuperBlockChance": 15,
+        "DiesWhenDrawingOnEmpty": true,
+        "SuperBlockTable": {
+          "TableEntries": [
+            {
+              "RngWeight": 0,
+              "ChargeAmount": 0
+            }
+          ]
+        },
+        "BlockMeterMax": 100,
+        "SuperBlockHealthThreshold": 2147483647
+      },
+      "HeroSelection": 0,
+      "HeroId": "Penelopea",
+      "DeckId": "FTUE_2_Plants",
+      "SuperblockMultiplier": 0.0
+    },
+    "BoardConfig": {
+      "LaneEntries": [
+        {
+          "LaneType": 3,
+          "Cards": []
+        },
+        {
+          "LaneType": 3,
+          "Cards": []
+        },
+        {
+          "LaneType": 3,
+          "Cards": []
+        },
+        {
+          "LaneType": 3,
+          "Cards": []
+        },
+        {
+          "LaneType": 2,
+          "Cards": []
+        }
+      ],
+      "PlantsBoardName": "Lawn_Plants_tutorial",
+      "ZombiesBoardName": "Lawn_Zombies"
+    },
+    "PreGameConfig": {
+      "Name": "Node_FTUE_Node_2_old:Name",
+      "Description": "Node_FTUE_Node_2_old:Description",
+      "Narrative": null
+    },
+    "PostGameConfig": {
+      "RewardPackId": "FTUE_Plants_2_Pack",
+      "Narrative": null
+    },
+    "RepresentationConfig": {
+      "Type": 0,
+      "Id": "",
+      "Guid": 0
+    },
+    "GameEvents": [
+      {
+        "TurnNumber": 0,
+        "LaneIndex": 1,
+        "LaneType": 1,
+        "AssetId": "Prefabs/Boards/Lawn/DirtRoll1",
+        "$type": "PvZCards.Core.Data.CreateLaneConfig"
+      },
+      {
+        "TurnNumber": 0,
+        "LaneIndex": 2,
+        "LaneType": 1,
+        "AssetId": "Prefabs/Boards/Lawn/DirtRoll2",
+        "$type": "PvZCards.Core.Data.CreateLaneConfig"
+      },
+      {
+        "TurnNumber": 0,
+        "LaneIndex": 3,
+        "LaneType": 1,
+        "AssetId": "Prefabs/Boards/Lawn/DirtRoll3",
+        "$type": "PvZCards.Core.Data.CreateLaneConfig"
+      },
+      {
+        "TurnNumber": 0,
+        "Plays": [
+          {
+            "CardGuid": 58,
+            "LaneIndex": 4
+          }
+        ],
+        "PlayDuringSurprise": false,
+        "ContinuePlaying": false,
+        "$type": "PvZCards.Core.Data.ScriptedTurnEventConfig"
+      },
+      {
+        "TriggerConfig": {
+          "Type": 1,
+          "CardId": -1,
+          "TurnNumber": 0,
+          "RecordType": 8
+        },
+        "DismissConfig": {
+          "Type": 0,
+          "TimeToWait": 3.0
+        },
+        "ViewType": 2,
+        "X": 0.0,
+        "Y": 1.0,
+        "TextKey": "Node_FTUE_Node_2_old:12_MessageText",
+        "Delay": 0.0,
+        "MustTapThrough": true,
+        "TelemetryEvent": 0,
+        "$type": "PvZCards.Core.Data.MessageEventConfig"
+      },
+      {
+        "TurnNumber": 5,
+        "Plays": [
+          {
+            "CardGuid": 6,
+            "LaneIndex": 3
+          }
+        ],
+        "PlayDuringSurprise": false,
+        "ContinuePlaying": true,
+        "$type": "PvZCards.Core.Data.ScriptedTurnEventConfig"
+      },
+      {
+        "TurnNumber": 3,
+        "Plays": [
+          {
+            "CardGuid": 50,
+            "LaneIndex": 1
+          }
+        ],
+        "PlayDuringSurprise": false,
+        "ContinuePlaying": true,
+        "$type": "PvZCards.Core.Data.ScriptedTurnEventConfig"
+      },
+      {
+        "TriggerConfig": {
+          "Type": 4,
+          "CardId": -1,
+          "TurnNumber": 0,
+          "RecordType": 0
+        },
+        "DismissConfig": {
+          "Type": 3,
+          "TimeToWait": 0.0
+        },
+        "ViewType": 2,
+        "X": 0.0,
+        "Y": 1.0,
+        "TextKey": "Node_FTUE_Node_2_old:23_MessageText",
+        "Delay": 10.0,
+        "MustTapThrough": false,
+        "TelemetryEvent": 0,
+        "$type": "PvZCards.Core.Data.MessageEventConfig"
+      },
+      {
+        "TriggerConfig": {
+          "Type": 1,
+          "CardId": 0,
+          "TurnNumber": 2,
+          "RecordType": 8
+        },
+        "EventId": 800,
+        "CardGuid": 45,
+        "LaneType": 2,
+        "LaneOrder": -1,
+        "$type": "PvZCards.Core.Data.SuggestedActionTelemetryConfig"
+      },
+      {
+        "TriggerConfig": {
+          "Type": 1,
+          "CardId": 0,
+          "TurnNumber": 3,
+          "RecordType": 8
+        },
+        "EventId": 900,
+        "CardGuid": 20,
+        "LaneType": 3,
+        "LaneOrder": -1,
+        "$type": "PvZCards.Core.Data.SuggestedActionTelemetryConfig"
+      },
+      {
+        "TriggerConfig": {
+          "Type": 1,
+          "CardId": 0,
+          "TurnNumber": 5,
+          "RecordType": 8
+        },
+        "EventId": 1000,
+        "CardGuid": 41,
+        "LaneType": 3,
+        "LaneOrder": -1,
+        "$type": "PvZCards.Core.Data.SuggestedActionTelemetryConfig"
+      },
+      {
+        "TriggerConfig": {
+          "Type": 1,
+          "CardId": 280,
+          "TurnNumber": 0,
+          "RecordType": 11
+        },
+        "EventId": 600,
+        "$type": "PvZCards.Core.Data.TelemetryConfig"
+      },
+      {
+        "TriggerConfig": {
+          "Type": 6,
+          "CardId": 41,
+          "TurnNumber": 3,
+          "RecordType": 0
+        },
+        "DismissConfig": {
+          "Type": 0,
+          "TimeToWait": 0.0
+        },
+        "TextKey": "Node_FTUE_Node_2_old:33_MessageText",
+        "$type": "PvZCards.Core.Data.DrawCardCalloutConfig"
+      },
+      {
+        "TriggerConfig": {
+          "Type": 6,
+          "CardId": 20,
+          "TurnNumber": 3,
+          "RecordType": 0
+        },
+        "DismissConfig": {
+          "Type": 0,
+          "TimeToWait": 0.0
+        },
+        "TextKey": "Node_FTUE_Node_2_old:34_MessageText",
+        "$type": "PvZCards.Core.Data.DrawCardCalloutConfig"
+      },
+      {
+        "TriggerConfig": {
+          "Type": 6,
+          "CardId": 45,
+          "TurnNumber": 102,
+          "RecordType": 0
+        },
+        "DismissConfig": {
+          "Type": 0,
+          "TimeToWait": 0.0
+        },
+        "TextKey": "Node_FTUE_Node_2_old:36_MessageText",
+        "$type": "PvZCards.Core.Data.DrawCardCalloutConfig"
+      },
+      {
+        "TriggerConfig": {
+          "Type": 1,
+          "CardId": 280,
+          "TurnNumber": 0,
+          "RecordType": 1
+        },
+        "DismissConfig": {
+          "Type": 0,
+          "TimeToWait": 0.0
+        },
+        "ViewType": 2,
+        "X": 0.0,
+        "Y": 1.0,
+        "TextKey": "Node_FTUE_Node_2_old:37_MessageText",
+        "Delay": 0.0,
+        "MustTapThrough": true,
+        "TelemetryEvent": 0,
+        "$type": "PvZCards.Core.Data.MessageEventConfig"
+      },
+      {
+        "TriggerConfig": {
+          "Type": 1,
+          "CardId": 0,
+          "TurnNumber": 2,
+          "RecordType": 8
+        },
+        "DismissConfig": {
+          "Type": 1,
+          "TimeToWait": 0.0
+        },
+        "TurnNumber": 2,
+        "Delay": 0.0,
+        "AssetPath": "UI/Lane_4_arrow",
+        "$type": "PvZCards.Core.Data.DragCardToLaneTutorialEventConfig"
+      },
+      {
+        "TriggerConfig": {
+          "Type": 1,
+          "CardId": 280,
+          "TurnNumber": 2,
+          "RecordType": 8
+        },
+        "DismissConfig": {
+          "Type": 1,
+          "TimeToWait": 0.0
+        },
+        "ViewType": 2,
+        "X": 0.0,
+        "Y": 1.0,
+        "TextKey": "Node_FTUE_Node_2_old:42_MessageText",
+        "Delay": 0.0,
+        "MustTapThrough": false,
+        "TelemetryEvent": 0,
+        "$type": "PvZCards.Core.Data.MessageEventConfig"
+      },
+      {
+        "TriggerConfig": {
+          "Type": 6,
+          "CardId": 113,
+          "TurnNumber": 4,
+          "RecordType": 0
+        },
+        "DismissConfig": {
+          "Type": 0,
+          "TimeToWait": 0.0
+        },
+        "TextKey": "Node_FTUE_Node_2_old:43_MessageText",
+        "$type": "PvZCards.Core.Data.DrawCardCalloutConfig"
+      }
+    ]
+  }
+]

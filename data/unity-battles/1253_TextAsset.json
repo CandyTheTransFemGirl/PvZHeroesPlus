@@ -1,0 +1,4 @@
+{
+  "m_Name": "R_Heal_Hero_4",
+  "m_Script": "{\"QuestId\":\"R_Heal_Hero_4\",\"GoalAmt\":4,\"RewardTiers\":[0],\"RelevantFactions\":2,\"Title\":\"QUEST_HEAL_HERO_4_TITLE\",\"Description\":\"QUEST_HEAL_HERO_4_DESCRIPTION\",\"Trigger\":11,\"Incrementer\":3,\"Constraints\":[{\"Key\":1,\"Value\":[{\"ComponentType\":\"PvZCards.Engine.Components.Player\",\"Name\":\"Player\",\"$type\":\"PvZCards.Quests.QuestConstraints.HasComponentConstraintData\"}]},{\"Key\":0,\"Value\":[{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"}]}]}"
+}

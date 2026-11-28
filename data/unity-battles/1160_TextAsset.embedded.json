@@ -1,0 +1,29 @@
+[
+  {
+    "QuestId": "R_PVPWin",
+    "GoalAmt": 1,
+    "RewardTiers": [
+      0
+    ],
+    "RelevantFactions": 2,
+    "Title": "QUEST_WIN_PVP_TITLE",
+    "Description": "QUEST_WIN_PVP_DESCRIPTION",
+    "Trigger": 22,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 4,
+        "Value": [
+          {
+            "GameType": 2,
+            "$type": "PvZCards.Quests.QuestConstraints.GameIsConstraintData"
+          },
+          {
+            "IsLocalPlayer": false,
+            "$type": "PvZCards.Quests.QuestConstraints.TargetIsLocalPlayerConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_Citron_9",
+  "m_Script": "{\"QuestId\":\"H_Citron_9\",\"GoalAmt\":10,\"RewardTiers\":[10],\"RelevantFactions\":0,\"Title\":\"HERO_QUEST_CITRON_9_TITLE\",\"Description\":\"HERO_QUEST_CITRON_9_DESC\",\"Trigger\":1,\"Incrementer\":1,\"Constraints\":[{\"Key\":3,\"Value\":[{\"Exclude\":false,\"CardEntry\":{\"Faction\":2,\"CardGuid\":76,\"Guid\":\"b8299cd4-ab57-4484-8dd7-9b5c0a61a0bd\",\"NumCopies\":1},\"$type\":\"PvZCards.Quests.QuestConstraints.CardIdConstraintData\"}]},{\"Key\":0,\"Value\":[{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"}]}]}"
+}

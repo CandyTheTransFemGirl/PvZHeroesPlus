@@ -1,0 +1,25 @@
+[
+  {
+    "QuestId": "L_NavigateToStoreQuest",
+    "Title": "QUEST_NAVIGATE_STORE_TITLE",
+    "Description": "QUEST_NAVIGATE_STORE_DESCRIPTION",
+    "RewardTiers": [
+      1
+    ],
+    "RelevantFactions": 2,
+    "QuestEvents": [
+      {
+        "ScreenName": "PersistentStore",
+        "TriggerConfig": {
+          "Type": 0,
+          "CardId": 0,
+          "TurnNumber": 0,
+          "RecordType": 0
+        },
+        "QuestId": "L_NavigateToStoreQuest",
+        "EventId": "NavigateToScreen",
+        "$type": "PvZCards.Core.Data.NavigateToScreenQuestEventConfig"
+      }
+    ]
+  }
+]

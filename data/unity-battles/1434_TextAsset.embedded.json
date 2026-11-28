@@ -1,0 +1,34 @@
+[
+  {
+    "QuestId": "R_Play10Sports3Levent",
+    "GoalAmt": 10,
+    "RewardTiers": [
+      0
+    ],
+    "RelevantFactions": 1,
+    "Title": "QUEST_EVT_OLYMPICS_TITLE",
+    "Description": "QUEST_EVT_PLAY_10_SPORTS_3_OR_LESS_DESCRIPTION",
+    "Trigger": 0,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 1,
+        "Value": [
+          {
+            "SunCost": 3,
+            "Operator": 1,
+            "$type": "PvZCards.Quests.QuestConstraints.SunCountConstraintData"
+          },
+          {
+            "Faction": 1,
+            "$type": "PvZCards.Quests.QuestConstraints.FactionConstraintData"
+          },
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

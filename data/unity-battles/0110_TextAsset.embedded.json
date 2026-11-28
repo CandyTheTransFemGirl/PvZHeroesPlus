@@ -1,0 +1,19 @@
+[
+  {
+    "QuestId": "F_UnlockTeamEditor",
+    "Title": "QUEST_UNLOCK_TEAM_EDITOR_TITLE",
+    "Description": "QUEST_UNLOCK_TEAM_EDITOR_DESCRIPTION",
+    "RewardTiers": [
+      6
+    ],
+    "RelevantFactions": 0,
+    "QuestEvents": [
+      {
+        "GamesPlayedToFulfill": 2,
+        "QuestId": "F_UnlockTeamEditor",
+        "EventId": "FeatureUnlock",
+        "$type": "PvZCards.Quests.FeatureUnlockQuestEventConfig"
+      }
+    ]
+  }
+]

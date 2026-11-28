@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_Spudow_6",
+  "m_Script": "{\"QuestId\":\"H_Spudow_6\",\"GoalAmt\":1,\"RewardTiers\":[0],\"RelevantFactions\":0,\"Title\":\"HERO_QUEST_SPUDOW_6_TITLE\",\"Description\":\"HERO_QUEST_SPUDOW_6_DESC\",\"Trigger\":18,\"Incrementer\":0,\"Constraints\":[{\"Key\":1,\"Value\":[{\"Query\":{\"$type\":\"PvZCards.Engine.Queries.LaneWithTeamupQuery\"},\"Name\":\"Lane With Teamup\",\"$type\":\"PvZCards.Quests.QuestConstraints.GenericQueryConstraintData\"}]}]}"
+}

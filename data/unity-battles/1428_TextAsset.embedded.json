@@ -1,0 +1,57 @@
+[
+  {
+    "QuestId": "H_Spudow_9",
+    "GoalAmt": 18,
+    "RewardTiers": [
+      10
+    ],
+    "RelevantFactions": 0,
+    "Title": "HERO_QUEST_SPUDOW_9_TITLE",
+    "Description": "HERO_QUEST_SPUDOW_9_DESC",
+    "Trigger": 1,
+    "Incrementer": 1,
+    "Constraints": [
+      {
+        "Key": 1,
+        "Value": [
+          {
+            "Faction": 1,
+            "$type": "PvZCards.Quests.QuestConstraints.FactionConstraintData"
+          },
+          {
+            "ComponentType": "PvZCards.Engine.Components.Player",
+            "Name": "Player",
+            "$type": "PvZCards.Quests.QuestConstraints.HasComponentConstraintData"
+          }
+        ]
+      },
+      {
+        "Key": 0,
+        "Value": [
+          {
+            "Faction": 0,
+            "$type": "PvZCards.Quests.QuestConstraints.FactionConstraintData"
+          },
+          {
+            "Ability": 9,
+            "$type": "PvZCards.Quests.QuestConstraints.NamedAbilityConstraintData"
+          },
+          {
+            "Exclude": false,
+            "CardEntry": {
+              "Faction": 0,
+              "CardGuid": 293,
+              "Guid": "2be6972d-45fa-4589-95f8-ec6c2fdabb2e",
+              "NumCopies": 1
+            },
+            "$type": "PvZCards.Quests.QuestConstraints.CardIdConstraintData"
+          },
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

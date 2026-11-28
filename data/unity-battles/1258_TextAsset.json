@@ -1,0 +1,4 @@
+{
+  "m_Name": "R_Do30DamageAsZombie",
+  "m_Script": "{\"QuestId\":\"R_Do30DamageAsZombie\",\"GoalAmt\":30,\"RewardTiers\":[0],\"RelevantFactions\":1,\"Title\":\"QUEST_DO_30_DAMAGE_AS_ZOMBIE_TITLE\",\"Description\":\"QUEST_DO_30_DAMAGE_AS_ZOMBIE_DESCRIPTION\",\"Trigger\":1,\"Incrementer\":1,\"Constraints\":[{\"Key\":1,\"Value\":[{\"Faction\":0,\"$type\":\"PvZCards.Quests.QuestConstraints.FactionConstraintData\"},{\"ComponentType\":\"PvZCards.Engine.Components.Player\",\"Name\":\"Player\",\"$type\":\"PvZCards.Quests.QuestConstraints.HasComponentConstraintData\"}]},{\"Key\":0,\"Value\":[{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"}]}]}"
+}

@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_WallKnight_3",
+  "m_Script": "{\"QuestId\":\"H_WallKnight_3\",\"GoalAmt\":1,\"RewardTiers\":[10],\"RelevantFactions\":0,\"Title\":\"HERO_QUEST_WALLKNIGHT_3_TITLE\",\"Description\":\"HERO_QUEST_WALLKNIGHT_3_DESC\",\"Trigger\":3,\"Incrementer\":0,\"Constraints\":[{\"Key\":1,\"Value\":[{\"Exclude\":false,\"CardEntry\":{\"Faction\":2,\"CardGuid\":149,\"Guid\":\"f38aed44-d60b-448d-a82b-6482e850e53a\",\"NumCopies\":1},\"$type\":\"PvZCards.Quests.QuestConstraints.CardIdConstraintData\"},{\"Attack\":4,\"Operator\":2,\"$type\":\"PvZCards.Quests.QuestConstraints.AttackConstraintData\"}]},{\"Key\":0,\"Value\":[{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"}]}]}"
+}

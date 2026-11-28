@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_Sunflower_4",
+  "m_Script": "{\"QuestId\":\"H_Sunflower_4\",\"GoalAmt\":1,\"RewardTiers\":[],\"RelevantFactions\":0,\"Title\":\"HERO_QUEST_SOLARFLARE_4_TITLE\",\"Description\":\"HERO_QUEST_SOLARFLARE_4_DESC\",\"Trigger\":20,\"Incrementer\":5,\"Constraints\":[{\"Key\":0,\"Value\":[{\"Exclude\":false,\"CardEntry\":{\"Faction\":2,\"CardGuid\":150,\"Guid\":\"2fffc28d-0278-446b-ae3b-ddd52d838a45\",\"NumCopies\":1},\"$type\":\"PvZCards.Quests.QuestConstraints.CardIdConstraintData\"}]}]}"
+}

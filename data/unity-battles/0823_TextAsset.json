@@ -1,0 +1,4 @@
+{
+  "m_Name": "R_WinAsChomper",
+  "m_Script": "{\"QuestId\":\"R_WinAsChomper\",\"GoalAmt\":2,\"RewardTiers\":[1],\"RelevantFactions\":0,\"Title\":\"QUEST_WIN_AS_CHOMPER_TITLE\",\"Description\":\"QUEST_WIN_AS_CHOMPER_DESCRIPTION\",\"Trigger\":22,\"Incrementer\":0,\"Constraints\":[{\"Key\":4,\"Value\":[{\"Hero\":{\"HeroId\":\"Chomper\"},\"$type\":\"PvZCards.Quests.QuestConstraints.SelectedHeroConstraintData\"},{\"IsLocalPlayer\":false,\"$type\":\"PvZCards.Quests.QuestConstraints.TargetIsLocalPlayerConstraintData\"}]}]}"
+}

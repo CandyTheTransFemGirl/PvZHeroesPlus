@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_Professor_9",
+  "m_Script": "{\"QuestId\":\"H_Professor_9\",\"GoalAmt\":8,\"RewardTiers\":[10],\"RelevantFactions\":1,\"Title\":\"HERO_QUEST_PROFESSORBRAINSTORM_9_TITLE\",\"Description\":\"HERO_QUEST_PROFESSORBRAINSTORM_9_DESC\",\"Trigger\":2,\"Incrementer\":0,\"Constraints\":[{\"Key\":1,\"Value\":[{\"Faction\":1,\"$type\":\"PvZCards.Quests.QuestConstraints.FactionConstraintData\"},{\"SubType\":7,\"$type\":\"PvZCards.Quests.QuestConstraints.SubtypeConstraintData\"}]},{\"Key\":0,\"Value\":[{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"}]}]}"
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "QuestId": "H_Neptuna_4",
+    "GoalAmt": 1,
+    "RewardTiers": [],
+    "RelevantFactions": 1,
+    "Title": "HERO_QUEST_NEPTUNA_4_TITLE",
+    "Description": "HERO_QUEST_NEPTUNA_4_DESC",
+    "Trigger": 20,
+    "Incrementer": 5,
+    "Constraints": [
+      {
+        "Key": 0,
+        "Value": [
+          {
+            "Exclude": false,
+            "CardEntry": {
+              "Faction": 2,
+              "CardGuid": 323,
+              "Guid": "6fd1b860-33b0-4863-bf90-d5c9beb815e1",
+              "NumCopies": 1
+            },
+            "$type": "PvZCards.Quests.QuestConstraints.CardIdConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "default_reward_table": [
+      {
+        "weight": 1,
+        "reward": {
+          "gems": 5,
+          "sparks": 0,
+          "pack": []
+        }
+      }
+    ]
+  }
+]

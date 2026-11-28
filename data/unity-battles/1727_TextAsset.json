@@ -1,0 +1,4 @@
+{
+  "m_Name": "R_Do200DamageAsPlant",
+  "m_Script": "{\"QuestId\":\"R_Do200DamageAsPlant\",\"GoalAmt\":200,\"RewardTiers\":[4],\"RelevantFactions\":0,\"Title\":\"QUEST_HEROES_ELITE_TITLE\",\"Description\":\"QUEST_DO_200_DAMAGE_AS_PLANT_DESCRIPTION\",\"Trigger\":1,\"Incrementer\":1,\"Constraints\":[{\"Key\":1,\"Value\":[{\"Faction\":1,\"$type\":\"PvZCards.Quests.QuestConstraints.FactionConstraintData\"},{\"ComponentType\":\"PvZCards.Engine.Components.Player\",\"Name\":\"Player\",\"$type\":\"PvZCards.Quests.QuestConstraints.HasComponentConstraintData\"}]},{\"Key\":0,\"Value\":[{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"}]}]}"
+}

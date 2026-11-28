@@ -1,0 +1,4 @@
+{
+  "m_Name": "R_Win1AsBrainFreeze",
+  "m_Script": "{\"QuestId\":\"R_Win1AsBrainFreeze\",\"GoalAmt\":1,\"RewardTiers\":[0],\"RelevantFactions\":1,\"Title\":\"QUEST_WIN_1_AS_BRAINFREEZE_TITLE\",\"Description\":\"QUEST_WIN_1_AS_BRAINFREEZE_DESCRIPTION\",\"Trigger\":22,\"Incrementer\":0,\"Constraints\":[{\"Key\":4,\"Value\":[{\"Hero\":{\"HeroId\":\"BrainFreeze\"},\"$type\":\"PvZCards.Quests.QuestConstraints.SelectedHeroConstraintData\"},{\"IsLocalPlayer\":false,\"$type\":\"PvZCards.Quests.QuestConstraints.TargetIsLocalPlayerConstraintData\"}]}]}"
+}

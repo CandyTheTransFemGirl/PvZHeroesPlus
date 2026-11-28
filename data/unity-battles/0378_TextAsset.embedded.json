@@ -1,0 +1,57 @@
+[
+  {
+    "QuestsEnabled": true,
+    "MaxActiveQuests": 1,
+    "TestOverrideReminderDelay": -1,
+    "Quests": [
+      {
+        "GamesPlayedToShow": 3,
+        "IsDependsOnPrevious": false,
+        "QuestId": "F_UnlockPlantHero2",
+        "ToastMessage": "F_UnlockPlantHero2_Screen_Description",
+        "ToastImageName": "featureunlock_planthero",
+        "FunnelNumber": 3200
+      },
+      {
+        "GamesPlayedToShow": 4,
+        "IsDependsOnPrevious": false,
+        "QuestId": "F_UnlockZombieHQ",
+        "ToastMessage": "F_UnlockZombieHQ_Screen_Description",
+        "ToastImageName": "featureunlock_zombiehq",
+        "FunnelNumber": 3400
+      },
+      {
+        "GamesPlayedToShow": 8,
+        "IsDependsOnPrevious": false,
+        "QuestId": "F_UnlockMulligan",
+        "ToastMessage": "F_UnlockMulligan_Screen_Description",
+        "ToastImageName": "featureunlock_mulligans",
+        "FunnelNumber": 3500
+      },
+      {
+        "GamesPlayedToShow": 11,
+        "IsDependsOnPrevious": false,
+        "QuestId": "F_UnlockZombieHero2",
+        "ToastMessage": "F_UnlockZombieHero2_Screen_Description",
+        "ToastImageName": "featureunlock_zombiehero",
+        "FunnelNumber": 3600
+      },
+      {
+        "GamesPlayedToShow": 14,
+        "IsDependsOnPrevious": false,
+        "QuestId": "F_UnlockPlantHero3",
+        "ToastMessage": "F_UnlockPlantHero3_Screen_Description",
+        "ToastImageName": "featureunlock_planthero",
+        "FunnelNumber": 3700
+      },
+      {
+        "GamesPlayedToShow": 18,
+        "IsDependsOnPrevious": false,
+        "QuestId": "F_UnlockZombieHero3",
+        "ToastMessage": "F_UnlockZombieHero3_Screen_Description",
+        "ToastImageName": "featureunlock_zombiehero",
+        "FunnelNumber": 3800
+      }
+    ]
+  }
+]

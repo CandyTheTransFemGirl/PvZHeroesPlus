@@ -1,0 +1,4 @@
+{
+  "m_Name": "R_Do20AsWallKnight",
+  "m_Script": "{\"QuestId\":\"R_Do20AsWallKnight\",\"GoalAmt\":20,\"RewardTiers\":[0],\"RelevantFactions\":0,\"Title\":\"QUEST_DO20ASWALLKNIGHT_TITLE\",\"Description\":\"QUEST_DO20ASWALLKNIGHT_DESCRIPTION\",\"Trigger\":1,\"Incrementer\":1,\"Constraints\":[{\"Key\":1,\"Value\":[{\"Faction\":1,\"$type\":\"PvZCards.Quests.QuestConstraints.FactionConstraintData\"},{\"ComponentType\":\"PvZCards.Engine.Components.Player\",\"Name\":\"Player\",\"$type\":\"PvZCards.Quests.QuestConstraints.HasComponentConstraintData\"}]},{\"Key\":0,\"Value\":[{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"}]},{\"Key\":4,\"Value\":[{\"Hero\":{\"HeroId\":\"WallKnight\"},\"$type\":\"PvZCards.Quests.QuestConstraints.SelectedHeroConstraintData\"}]}]}"
+}

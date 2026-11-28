@@ -1,0 +1,48 @@
+[
+  {
+    "QuestId": "H_CptBrainz_3",
+    "GoalAmt": 1,
+    "RewardTiers": [
+      10
+    ],
+    "RelevantFactions": 1,
+    "Title": "HERO_QUEST_SUPERBRAINZ_3_TITLE",
+    "Description": "HERO_QUEST_SUPERBRAINZ_3_DESC",
+    "Trigger": 4,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 1,
+        "Value": [
+          {
+            "Ability": 9,
+            "$type": "PvZCards.Quests.QuestConstraints.NamedAbilityConstraintData"
+          },
+          {
+            "Faction": 1,
+            "$type": "PvZCards.Quests.QuestConstraints.FactionConstraintData"
+          }
+        ]
+      },
+      {
+        "Key": 0,
+        "Value": [
+          {
+            "Exclude": false,
+            "CardEntry": {
+              "Faction": 2,
+              "CardGuid": 321,
+              "Guid": "c0f45f78-f2ca-42ba-9380-41a71a61e518",
+              "NumCopies": 1
+            },
+            "$type": "PvZCards.Quests.QuestConstraints.CardIdConstraintData"
+          },
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

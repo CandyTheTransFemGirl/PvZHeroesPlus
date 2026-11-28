@@ -1,0 +1,31 @@
+[
+  {
+    "QuestId": "H_Disco_8",
+    "GoalAmt": 1,
+    "RewardTiers": [
+      0
+    ],
+    "RelevantFactions": 1,
+    "Title": "HERO_QUEST_ELECTRICBOOGALOO_8_TITLE",
+    "Description": "HERO_QUEST_ELECTRICBOOGALOO_8_DESC",
+    "Trigger": 20,
+    "Incrementer": 5,
+    "Constraints": [
+      {
+        "Key": 0,
+        "Value": [
+          {
+            "Exclude": false,
+            "CardEntry": {
+              "Faction": 2,
+              "CardGuid": 227,
+              "Guid": "ebf03e87-a8ec-4e07-b8c4-11e4b807cbc5",
+              "NumCopies": 1
+            },
+            "$type": "PvZCards.Quests.QuestConstraints.CardIdConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_Witch_4",
+  "m_Script": "{\"QuestId\":\"H_Witch_4\",\"GoalAmt\":1,\"RewardTiers\":[],\"RelevantFactions\":1,\"Title\":\"HERO_QUEST_IMMORTICIA_4_TITLE\",\"Description\":\"HERO_QUEST_IMMORTICIA_4_DESC\",\"Trigger\":20,\"Incrementer\":5,\"Constraints\":[{\"Key\":0,\"Value\":[{\"Exclude\":false,\"CardEntry\":{\"Faction\":2,\"CardGuid\":285,\"Guid\":\"bf85df83-ad0e-4fbb-9c9f-389363c71ac6\",\"NumCopies\":1},\"$type\":\"PvZCards.Quests.QuestConstraints.CardIdConstraintData\"}]}]}"
+}

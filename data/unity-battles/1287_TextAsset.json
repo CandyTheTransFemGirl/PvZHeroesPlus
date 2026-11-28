@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_Penelopea_1",
+  "m_Script": "{\"QuestId\":\"H_Penelopea_1\",\"GoalAmt\":2,\"RewardTiers\":[0],\"RelevantFactions\":0,\"Title\":\"HERO_QUEST_GREENSHADOW_1_TITLE\",\"Description\":\"HERO_QUEST_GREENSHADOW_1_DESC\",\"Trigger\":0,\"Incrementer\":0,\"Constraints\":[{\"Key\":1,\"Value\":[{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"},{\"ComponentType\":\"PvZCards.Engine.Components.Superpower\",\"Name\":\"Superpower (includes Signature)\",\"$type\":\"PvZCards.Quests.QuestConstraints.HasComponentConstraintData\"}]}]}"
+}

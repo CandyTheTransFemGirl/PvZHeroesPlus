@@ -1,0 +1,19 @@
+[
+  {
+    "QuestId": "F_UnlockDailyQuests",
+    "Title": "QUEST_F_UNLOCK_DAILY_QUESTS_TITLE",
+    "Description": "QUEST_F_UNLOCK_DAILY_QUESTS_DESCRIPTION",
+    "RewardTiers": [
+      0
+    ],
+    "RelevantFactions": 0,
+    "QuestEvents": [
+      {
+        "GamesPlayedToFulfill": 3,
+        "QuestId": "F_UnlockDailyQuests",
+        "EventId": "FeatureUnlock",
+        "$type": "PvZCards.Quests.FeatureUnlockQuestEventConfig"
+      }
+    ]
+  }
+]

@@ -1,0 +1,31 @@
+[
+  {
+    "QuestId": "H_Sunflower_8",
+    "GoalAmt": 1,
+    "RewardTiers": [
+      0
+    ],
+    "RelevantFactions": 0,
+    "Title": "HERO_QUEST_SOLARFLARE_8_TITLE",
+    "Description": "HERO_QUEST_SOLARFLARE_8_DESC",
+    "Trigger": 20,
+    "Incrementer": 5,
+    "Constraints": [
+      {
+        "Key": 0,
+        "Value": [
+          {
+            "Exclude": false,
+            "CardEntry": {
+              "Faction": 2,
+              "CardGuid": 161,
+              "Guid": "20d61ef9-56f4-4c34-b37b-116d023956bf",
+              "NumCopies": 1
+            },
+            "$type": "PvZCards.Quests.QuestConstraints.CardIdConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

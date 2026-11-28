@@ -1,0 +1,4 @@
+{
+  "m_Name": "R_5Gadget",
+  "m_Script": "{\"QuestId\":\"R_5Gadget\",\"GoalAmt\":5,\"RewardTiers\":[0],\"RelevantFactions\":1,\"Title\":\"QUEST_PLAY_5_GADGET_TITLE\",\"Description\":\"QUEST_PLAY_5_GADGET_DESCRIPTION\",\"Trigger\":0,\"Incrementer\":0,\"Constraints\":[{\"Key\":1,\"Value\":[{\"SubType\":7,\"$type\":\"PvZCards.Quests.QuestConstraints.SubtypeConstraintData\"},{\"Faction\":1,\"$type\":\"PvZCards.Quests.QuestConstraints.FactionConstraintData\"},{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"}]}]}"
+}

@@ -1,0 +1,59 @@
+[
+  {
+    "QuestId": "H_Impfinity_3",
+    "GoalAmt": 1,
+    "RewardTiers": [
+      10
+    ],
+    "RelevantFactions": 1,
+    "Title": "HERO_QUEST_IMPFINITY_3_TITLE",
+    "Description": "HERO_QUEST_IMPFINITY_3_DESC",
+    "Trigger": 0,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 1,
+        "Value": [
+          {
+            "Faction": 1,
+            "$type": "PvZCards.Quests.QuestConstraints.FactionConstraintData"
+          },
+          {
+            "Query": {
+              "$type": "PvZCards.Engine.Queries.FighterQuery"
+            },
+            "Name": "Fighter",
+            "$type": "PvZCards.Quests.QuestConstraints.GenericQueryConstraintData"
+          },
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          }
+        ]
+      },
+      {
+        "Key": 4,
+        "Value": [
+          {
+            "Count": 5,
+            "ComparisonOperator": 0,
+            "Constraints": [
+              {
+                "Faction": 1,
+                "$type": "PvZCards.Quests.QuestConstraints.FactionConstraintData"
+              },
+              {
+                "Query": {
+                  "$type": "PvZCards.Engine.Queries.InLaneQuery"
+                },
+                "Name": "In Lane",
+                "$type": "PvZCards.Quests.QuestConstraints.GenericQueryConstraintData"
+              }
+            ],
+            "$type": "PvZCards.Quests.QuestConstraints.EntityCountContraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

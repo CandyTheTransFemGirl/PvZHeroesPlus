@@ -1,0 +1,4 @@
+{
+  "m_Name": "Witch",
+  "m_Script": "{\"Guid\":\"Witch\",\"AssetId\":\"Prefabs/Heroes/Witch\",\"Faction\":1,\"Colors\":288,\"SuperpowerCardIds\":[329,301,185,210],\"DescriptionLocTag\":\"Description_Immorticia\",\"levels\":[]}"
+}

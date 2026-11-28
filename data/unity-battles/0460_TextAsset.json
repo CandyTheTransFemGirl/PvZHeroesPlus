@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_Impfinity_4",
+  "m_Script": "{\"QuestId\":\"H_Impfinity_4\",\"GoalAmt\":1,\"RewardTiers\":[],\"RelevantFactions\":1,\"Title\":\"HERO_QUEST_IMPFINITY_4_TITLE\",\"Description\":\"HERO_QUEST_IMPFINITY_4_DESC\",\"Trigger\":20,\"Incrementer\":5,\"Constraints\":[{\"Key\":0,\"Value\":[{\"Exclude\":false,\"CardEntry\":{\"Faction\":2,\"CardGuid\":353,\"Guid\":\"Hot Dog Imp\",\"NumCopies\":1},\"$type\":\"PvZCards.Quests.QuestConstraints.CardIdConstraintData\"}]}]}"
+}

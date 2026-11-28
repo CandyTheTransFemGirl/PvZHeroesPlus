@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_Disco_4",
+  "m_Script": "{\"QuestId\":\"H_Disco_4\",\"GoalAmt\":1,\"RewardTiers\":[],\"RelevantFactions\":1,\"Title\":\"HERO_QUEST_ELECTRICBOOGALOO_4_TITLE\",\"Description\":\"HERO_QUEST_ELECTRICBOOGALOO_4_DESC\",\"Trigger\":20,\"Incrementer\":5,\"Constraints\":[{\"Key\":0,\"Value\":[{\"Exclude\":false,\"CardEntry\":{\"Faction\":2,\"CardGuid\":226,\"Guid\":\"e45b5d39-342c-409d-8f63-9f2d5696acd4\",\"NumCopies\":1},\"$type\":\"PvZCards.Quests.QuestConstraints.CardIdConstraintData\"}]}]}"
+}

@@ -1,0 +1,4 @@
+{
+  "m_Name": "R_Play_Medic_event",
+  "m_Script": "{\"QuestId\":\"R_Play_Medic_event\",\"GoalAmt\":1,\"RewardTiers\":[0],\"RelevantFactions\":0,\"Title\":\"QUEST_PLAY_MEDIC_EVENT_TITLE\",\"Description\":\"QUEST_PLAY_MEDIC_EVENT_DESCRIPTION\",\"Trigger\":0,\"Incrementer\":0,\"Constraints\":[{\"Key\":1,\"Value\":[{\"Query\":{\"$type\":\"PvZCards.Engine.Queries.FighterQuery\"},\"Name\":\"Fighter\",\"$type\":\"PvZCards.Quests.QuestConstraints.GenericQueryConstraintData\"},{\"Faction\":1,\"$type\":\"PvZCards.Quests.QuestConstraints.FactionConstraintData\"},{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"},{\"Exclude\":false,\"CardEntry\":{\"Faction\":1,\"CardGuid\":22,\"Guid\":\"2a897076-e81b-4d55-ae18-aa83d0485865\",\"NumCopies\":1},\"$type\":\"PvZCards.Quests.QuestConstraints.CardIdConstraintData\"}]}]}"
+}

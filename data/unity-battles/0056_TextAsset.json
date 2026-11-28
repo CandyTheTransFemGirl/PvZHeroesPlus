@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_Witch_5",
+  "m_Script": "{\"QuestId\":\"H_Witch_5\",\"GoalAmt\":3,\"RewardTiers\":[0],\"RelevantFactions\":1,\"Title\":\"HERO_QUEST_IMMORTICIA_5_TITLE\",\"Description\":\"HERO_QUEST_IMMORTICIA_5_DESC\",\"Trigger\":6,\"Incrementer\":0,\"Constraints\":[{\"Key\":0,\"Value\":[{\"Query\":{\"$type\":\"PvZCards.Engine.Queries.TrickQuery\"},\"Name\":\"Trick\",\"$type\":\"PvZCards.Quests.QuestConstraints.GenericQueryConstraintData\"},{\"Faction\":1,\"$type\":\"PvZCards.Quests.QuestConstraints.FactionConstraintData\"},{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"}]},{\"Key\":1,\"Value\":[{\"Faction\":1,\"$type\":\"PvZCards.Quests.QuestConstraints.FactionConstraintData\"},{\"Query\":{\"$type\":\"PvZCards.Engine.Queries.FighterQuery\"},\"Name\":\"Fighter\",\"$type\":\"PvZCards.Quests.QuestConstraints.GenericQueryConstraintData\"}]}]}"
+}

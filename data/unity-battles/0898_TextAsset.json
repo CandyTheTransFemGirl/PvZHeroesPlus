@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_Professor_4",
+  "m_Script": "{\"QuestId\":\"H_Professor_4\",\"GoalAmt\":1,\"RewardTiers\":[],\"RelevantFactions\":1,\"Title\":\"HERO_QUEST_PROFESSORBRAINSTORM_4_TITLE\",\"Description\":\"HERO_QUEST_PROFESSORBRAINSTORM_4_DESC\",\"Trigger\":20,\"Incrementer\":5,\"Constraints\":[{\"Key\":0,\"Value\":[{\"Exclude\":false,\"CardEntry\":{\"Faction\":2,\"CardGuid\":174,\"Guid\":\"684e153f-f50c-42cd-8a84-046c581629b8\",\"NumCopies\":1},\"$type\":\"PvZCards.Quests.QuestConstraints.CardIdConstraintData\"}]}]}"
+}

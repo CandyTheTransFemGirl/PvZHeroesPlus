@@ -1,0 +1,25 @@
+{
+  "m_Name": "PvpSeasonsConfigScriptableObject",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 192,
+    "bytes[1]": 206,
+    "bytes[2]": 244,
+    "bytes[3]": 86,
+    "bytes[4]": 34,
+    "bytes[5]": 37,
+    "bytes[6]": 221,
+    "bytes[7]": 74,
+    "bytes[8]": 195,
+    "bytes[9]": 191,
+    "bytes[10]": 211,
+    "bytes[11]": 101,
+    "bytes[12]": 232,
+    "bytes[13]": 155,
+    "bytes[14]": 240,
+    "bytes[15]": 209
+  },
+  "m_ClassName": "PvpSeasonsConfigScriptableObject",
+  "m_Namespace": "PvZCards.PVP",
+  "m_AssemblyName": "Assembly-CSharp"
+}

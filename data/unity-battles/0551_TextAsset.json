@@ -1,0 +1,4 @@
+{
+  "m_Name": "R_Play_5_Gourmet_event",
+  "m_Script": "{\"QuestId\":\"R_Play_5_Gourmet_event\",\"GoalAmt\":5,\"RewardTiers\":[0],\"RelevantFactions\":1,\"Title\":\"QUEST_PLAY_5_GOURMET_EVENT_TITLE\",\"Description\":\"QUEST_PLAY_5_GOURMET_EVENT_DESCRIPTION\",\"Trigger\":0,\"Incrementer\":0,\"Constraints\":[{\"Key\":1,\"Value\":[{\"SubType\":18,\"$type\":\"PvZCards.Quests.QuestConstraints.SubtypeConstraintData\"},{\"Faction\":1,\"$type\":\"PvZCards.Quests.QuestConstraints.FactionConstraintData\"},{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"}]}]}"
+}

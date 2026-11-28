@@ -1,0 +1,4 @@
+{
+  "m_Name": "R_Play_Cornucopia_event",
+  "m_Script": "{\"QuestId\":\"R_Play_Cornucopia_event\",\"GoalAmt\":1,\"RewardTiers\":[0],\"RelevantFactions\":0,\"Title\":\"QUEST_PLAY_CORNUCOPIA_EVENT_TITLE\",\"Description\":\"QUEST_PLAY_CORNUCOPIA_EVENT_DESCRIPTION\",\"Trigger\":0,\"Incrementer\":0,\"Constraints\":[{\"Key\":1,\"Value\":[{\"Query\":{\"$type\":\"PvZCards.Engine.Queries.FighterQuery\"},\"Name\":\"Fighter\",\"$type\":\"PvZCards.Quests.QuestConstraints.GenericQueryConstraintData\"},{\"Faction\":0,\"$type\":\"PvZCards.Quests.QuestConstraints.FactionConstraintData\"},{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"},{\"Exclude\":false,\"CardEntry\":{\"Faction\":0,\"CardGuid\":111,\"Guid\":\"3543764d-7f3b-4d90-aefb-1f32f22fd477\",\"NumCopies\":1},\"$type\":\"PvZCards.Quests.QuestConstraints.CardIdConstraintData\"}]}]}"
+}

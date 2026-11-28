@@ -1,0 +1,4 @@
+{
+  "m_Name": "L_ModSuperPowers",
+  "m_Script": "{\"QuestId\":\"L_ModSuperPowers\",\"Title\":\"QUEST_MOD_POWER_TITLE\",\"Description\":\"QUEST_MOD_POWER_DESCRIPTION\",\"RewardTiers\":[5],\"RelevantFactions\":2,\"QuestEvents\":[{\"Count\":1,\"TriggerConfig\":{\"Type\":0,\"CardId\":0,\"TurnNumber\":0,\"RecordType\":0},\"QuestId\":\"L_ModSuperPowers\",\"EventId\":\"EditPowers\",\"$type\":\"PvZCards.Core.Data.EditPowersQuestEventConfig\"}]}"
+}

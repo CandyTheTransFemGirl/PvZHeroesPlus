@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_Neptuna_3",
+  "m_Script": "{\"QuestId\":\"H_Neptuna_3\",\"GoalAmt\":2,\"RewardTiers\":[10],\"RelevantFactions\":1,\"Title\":\"HERO_QUEST_NEPTUNA_3_TITLE\",\"Description\":\"HERO_QUEST_NEPTUNA_3_DESC\",\"Trigger\":0,\"Incrementer\":0,\"Constraints\":[{\"Key\":1,\"Value\":[{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"},{\"Query\":{\"TerrainType\":\"PvZCards.Engine.Components.WaterTerrain\",\"$type\":\"PvZCards.Engine.Queries.OnTerrainQuery\"},\"Name\":\"On Water\",\"$type\":\"PvZCards.Quests.QuestConstraints.GenericQueryConstraintData\"},{\"Faction\":1,\"$type\":\"PvZCards.Quests.QuestConstraints.FactionConstraintData\"}]}]}"
+}

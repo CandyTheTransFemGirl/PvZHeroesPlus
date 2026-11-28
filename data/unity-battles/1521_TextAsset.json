@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_Citron_6",
+  "m_Script": "{\"QuestId\":\"H_Citron_6\",\"GoalAmt\":8,\"RewardTiers\":[0],\"RelevantFactions\":0,\"Title\":\"HERO_QUEST_CITRON_6_TITLE\",\"Description\":\"HERO_QUEST_CITRON_6_DESC\",\"Trigger\":1,\"Incrementer\":1,\"Constraints\":[{\"Key\":0,\"Value\":[{\"Faction\":0,\"$type\":\"PvZCards.Quests.QuestConstraints.FactionConstraintData\"},{\"ComponentType\":\"PvZCards.Engine.Components.Aquatic\",\"Name\":\"Aquatic\",\"$type\":\"PvZCards.Quests.QuestConstraints.HasComponentConstraintData\"},{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"}]},{\"Key\":1,\"Value\":[{\"Faction\":1,\"$type\":\"PvZCards.Quests.QuestConstraints.FactionConstraintData\"},{\"ComponentType\":\"PvZCards.Engine.Components.Player\",\"Name\":\"Player\",\"$type\":\"PvZCards.Quests.QuestConstraints.HasComponentConstraintData\"}]}]}"
+}

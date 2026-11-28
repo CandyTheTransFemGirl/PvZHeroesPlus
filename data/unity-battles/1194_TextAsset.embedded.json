@@ -1,0 +1,50 @@
+[
+  {
+    "QuestId": "R_Do20AsImmorticia",
+    "GoalAmt": 20,
+    "RewardTiers": [
+      0
+    ],
+    "RelevantFactions": 1,
+    "Title": "QUEST_DO20ASIMMORTICIA_TITLE",
+    "Description": "QUEST_DO20ASIMMORTICIA_DESCRIPTION",
+    "Trigger": 1,
+    "Incrementer": 1,
+    "Constraints": [
+      {
+        "Key": 1,
+        "Value": [
+          {
+            "Faction": 0,
+            "$type": "PvZCards.Quests.QuestConstraints.FactionConstraintData"
+          },
+          {
+            "ComponentType": "PvZCards.Engine.Components.Player",
+            "Name": "Player",
+            "$type": "PvZCards.Quests.QuestConstraints.HasComponentConstraintData"
+          }
+        ]
+      },
+      {
+        "Key": 0,
+        "Value": [
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          }
+        ]
+      },
+      {
+        "Key": 4,
+        "Value": [
+          {
+            "Hero": {
+              "HeroId": "Witch"
+            },
+            "$type": "PvZCards.Quests.QuestConstraints.SelectedHeroConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

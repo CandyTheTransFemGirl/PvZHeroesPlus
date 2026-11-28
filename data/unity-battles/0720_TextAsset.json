@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_NightCap_2",
+  "m_Script": "{\"QuestId\":\"H_NightCap_2\",\"GoalAmt\":3,\"RewardTiers\":[0],\"RelevantFactions\":0,\"Title\":\"HERO_QUEST_NIGHTCAP_2_TITLE\",\"Description\":\"HERO_QUEST_NIGHTCAP_2_DESC\",\"Trigger\":0,\"Incrementer\":0,\"Constraints\":[{\"Key\":1,\"Value\":[{\"Faction\":0,\"$type\":\"PvZCards.Quests.QuestConstraints.FactionConstraintData\"},{\"SubType\":4,\"$type\":\"PvZCards.Quests.QuestConstraints.SubtypeConstraintData\"},{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"}]}]}"
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "TimeToWaitForOpponent": 15000,
+    "WaitForOpponentSpinnerDelay": 5000,
+    "EffectExtensionTime": 3000,
+    "ServerAuthExtensionTime": 2000,
+    "PlantMainPhaseTime": {
+      "LocalTime": 50000,
+      "OpponentTime": 52000
+    },
+    "ZombieMainPhaseTime": {
+      "LocalTime": 35000,
+      "OpponentTime": 37000
+    },
+    "ZombieSurprisePhaseTime": {
+      "LocalTime": 35000,
+      "OpponentTime": 37000
+    },
+    "SelectTargetTime": {
+      "LocalTime": 12000,
+      "OpponentTime": 14000
+    },
+    "SuperblockTime": {
+      "LocalTime": 12000,
+      "OpponentTime": 14000
+    },
+    "MulliganPhaseTime": {
+      "LocalTime": 30000,
+      "OpponentTime": 32000
+    }
+  }
+]

@@ -1,0 +1,4 @@
+{
+  "m_Name": "L_WinBlimp",
+  "m_Script": "{\"QuestId\":\"L_WinBlimp\",\"Title\":\"QUEST_WIN_BLIMP_TITLE\",\"Description\":\"QUEST_WIN_BLIMP_DESCRIPTION\",\"RewardTiers\":[0],\"RelevantFactions\":2,\"QuestEvents\":[{\"Wins\":1,\"GameType\":0,\"Faction\":2,\"Color\":0,\"HeroId\":\"\",\"TriggerConfig\":{\"Type\":5,\"CardId\":0,\"TurnNumber\":0,\"RecordType\":40},\"QuestId\":\"L_WinBlimp\",\"EventId\":\"WinCriteria\",\"$type\":\"PvZCards.Core.Data.WinCriteriaQuestEventConfig\"}]}"
+}

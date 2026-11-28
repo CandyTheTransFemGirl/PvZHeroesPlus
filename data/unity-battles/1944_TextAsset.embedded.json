@@ -1,0 +1,47 @@
+[
+  {
+    "QuestId": "H_NightCap_7",
+    "GoalAmt": 4,
+    "RewardTiers": [
+      10
+    ],
+    "RelevantFactions": 0,
+    "Title": "HERO_QUEST_NIGHTCAP_7_TITLE",
+    "Description": "HERO_QUEST_NIGHTCAP_7_DESC",
+    "Trigger": 3,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 1,
+        "Value": [
+          {
+            "Faction": 0,
+            "$type": "PvZCards.Quests.QuestConstraints.FactionConstraintData"
+          }
+        ]
+      },
+      {
+        "Key": 2,
+        "Value": [
+          {
+            "Comparer": {
+              "DataKey": 3,
+              "Operator": 2,
+              "ComparisonValue": 1
+            },
+            "$type": "PvZCards.Quests.QuestConstraints.EffectDataConstraintData"
+          }
+        ]
+      },
+      {
+        "Key": 0,
+        "Value": [
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_Rose_3",
+  "m_Script": "{\"QuestId\":\"H_Rose_3\",\"GoalAmt\":2,\"RewardTiers\":[10],\"RelevantFactions\":0,\"Title\":\"HERO_QUEST_ROSE_3_TITLE\",\"Description\":\"HERO_QUEST_ROSE_3_DESC\",\"Trigger\":10,\"Incrementer\":0,\"Constraints\":[{\"Key\":1,\"Value\":[{\"Faction\":1,\"$type\":\"PvZCards.Quests.QuestConstraints.FactionConstraintData\"}]},{\"Key\":0,\"Value\":[{\"Faction\":0,\"$type\":\"PvZCards.Quests.QuestConstraints.FactionConstraintData\"},{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"}]}]}"
+}

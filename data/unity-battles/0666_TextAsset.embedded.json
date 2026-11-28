@@ -1,0 +1,48 @@
+[
+  {
+    "QuestId": "H_Cyborg_9",
+    "GoalAmt": 3,
+    "RewardTiers": [
+      10
+    ],
+    "RelevantFactions": 1,
+    "Title": "HERO_QUEST_RUSTBOLT_9_TITLE",
+    "Description": "HERO_QUEST_RUSTBOLT_9_DESC",
+    "Trigger": 4,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 1,
+        "Value": [
+          {
+            "Faction": 0,
+            "$type": "PvZCards.Quests.QuestConstraints.FactionConstraintData"
+          },
+          {
+            "Query": {
+              "Query": {
+                "$type": "PvZCards.Engine.Queries.InUnopposedLaneQuery"
+              },
+              "$type": "PvZCards.Engine.Queries.NotQuery"
+            },
+            "Name": "Opposed In Lane",
+            "$type": "PvZCards.Quests.QuestConstraints.GenericQueryConstraintData"
+          }
+        ]
+      },
+      {
+        "Key": 0,
+        "Value": [
+          {
+            "Faction": 1,
+            "$type": "PvZCards.Quests.QuestConstraints.FactionConstraintData"
+          },
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

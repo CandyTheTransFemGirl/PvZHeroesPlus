@@ -1,0 +1,25 @@
+[
+  {
+    "QuestId": "H_Neptuna_2",
+    "GoalAmt": 3,
+    "RewardTiers": [
+      0
+    ],
+    "RelevantFactions": 1,
+    "Title": "HERO_QUEST_NEPTUNA_2_TITLE",
+    "Description": "HERO_QUEST_NEPTUNA_2_DESC",
+    "Trigger": 12,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 1,
+        "Value": [
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

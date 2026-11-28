@@ -1,0 +1,45 @@
+[
+  {
+    "QuestId": "H_Disco_3",
+    "GoalAmt": 1,
+    "RewardTiers": [
+      10
+    ],
+    "RelevantFactions": 1,
+    "Title": "HERO_QUEST_ELECTRICBOOGALOO_3_TITLE",
+    "Description": "HERO_QUEST_ELECTRICBOOGALOO_3_DESC",
+    "Trigger": 3,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 0,
+        "Value": [
+          {
+            "Exclude": false,
+            "CardEntry": {
+              "Faction": 2,
+              "CardGuid": 205,
+              "Guid": "e68a7ed1-81fa-4bb1-8e53-04f173cb7d1a",
+              "NumCopies": 1
+            },
+            "$type": "PvZCards.Quests.QuestConstraints.CardIdConstraintData"
+          },
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          }
+        ]
+      },
+      {
+        "Key": 1,
+        "Value": [
+          {
+            "Health": 0,
+            "Operator": 1,
+            "$type": "PvZCards.Quests.QuestConstraints.HealthConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

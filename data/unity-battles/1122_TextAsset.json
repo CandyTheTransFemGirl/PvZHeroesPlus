@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_Gargantuar_6",
+  "m_Script": "{\"QuestId\":\"H_Gargantuar_6\",\"GoalAmt\":4,\"RewardTiers\":[0],\"RelevantFactions\":1,\"Title\":\"HERO_QUEST_THESMASH_6_TITLE\",\"Description\":\"HERO_QUEST_THESMASH_6_DESC\",\"Trigger\":11,\"Incrementer\":0,\"Constraints\":[{\"Key\":1,\"Value\":[{\"ComponentType\":\"PvZCards.Engine.Components.Player\",\"Name\":\"Player\",\"$type\":\"PvZCards.Quests.QuestConstraints.HasComponentConstraintData\"}]},{\"Key\":0,\"Value\":[{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"}]}]}"
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "QuestId": "H_WallKnight_4",
+    "GoalAmt": 1,
+    "RewardTiers": [],
+    "RelevantFactions": 0,
+    "Title": "HERO_QUEST_WALLKNIGHT_4_TITLE",
+    "Description": "HERO_QUEST_WALLKNIGHT_4_DESC",
+    "Trigger": 20,
+    "Incrementer": 5,
+    "Constraints": [
+      {
+        "Key": 0,
+        "Value": [
+          {
+            "Exclude": false,
+            "CardEntry": {
+              "Faction": 2,
+              "CardGuid": 88,
+              "Guid": "cae163ff-5524-47c4-b836-7062fb14b3a0",
+              "NumCopies": 1
+            },
+            "$type": "PvZCards.Quests.QuestConstraints.CardIdConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,4 @@
+{
+  "m_Name": "L_WinAsSpudow",
+  "m_Script": "{\"QuestId\":\"L_WinAsSpudow\",\"GoalAmt\":1,\"RewardTiers\":[0],\"RelevantFactions\":0,\"Title\":\"QUEST_WIN_AS_SPUDOW_TITLE\",\"Description\":\"QUEST_WIN_AS_SPUDOW_DESCRIPTION\",\"Trigger\":22,\"Incrementer\":0,\"Constraints\":[{\"Key\":4,\"Value\":[{\"Hero\":{\"HeroId\":\"Spudow\"},\"$type\":\"PvZCards.Quests.QuestConstraints.SelectedHeroConstraintData\"},{\"IsLocalPlayer\":false,\"$type\":\"PvZCards.Quests.QuestConstraints.TargetIsLocalPlayerConstraintData\"}]}]}"
+}

@@ -1,0 +1,4 @@
+{
+  "m_Name": "R_Destroy_5_Zombies",
+  "m_Script": "{\"QuestId\":\"R_Destroy_5_Zombies\",\"GoalAmt\":5,\"RewardTiers\":[0],\"RelevantFactions\":0,\"Title\":\"QUEST_DESTROY_5_ZOMBIES_TITLE\",\"Description\":\"QUEST_DESTROY_5_ZOMBIES_DESCRIPTION\",\"Trigger\":21,\"Incrementer\":0,\"Constraints\":[{\"Key\":1,\"Value\":[{\"Faction\":1,\"$type\":\"PvZCards.Quests.QuestConstraints.FactionConstraintData\"},{\"IsLocallyOwned\":false,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"},{\"Query\":{\"$type\":\"PvZCards.Engine.Queries.FighterQuery\"},\"Name\":\"Fighter\",\"$type\":\"PvZCards.Quests.QuestConstraints.GenericQueryConstraintData\"}]}]}"
+}

@@ -1,0 +1,41 @@
+[
+  {
+    "QuestId": "R_Play50Plants5",
+    "GoalAmt": 50,
+    "RewardTiers": [
+      4
+    ],
+    "RelevantFactions": 0,
+    "Title": "QUEST_HEROES_ELITE_TITLE",
+    "Description": "QUEST_PLAY_50_PLANTS_COST_5_OR_MORE_DESCRIPTION",
+    "Trigger": 0,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 1,
+        "Value": [
+          {
+            "SunCost": 5,
+            "Operator": 2,
+            "$type": "PvZCards.Quests.QuestConstraints.SunCountConstraintData"
+          },
+          {
+            "Faction": 0,
+            "$type": "PvZCards.Quests.QuestConstraints.FactionConstraintData"
+          },
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          },
+          {
+            "Query": {
+              "$type": "PvZCards.Engine.Queries.FighterQuery"
+            },
+            "Name": "Fighter",
+            "$type": "PvZCards.Quests.QuestConstraints.GenericQueryConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

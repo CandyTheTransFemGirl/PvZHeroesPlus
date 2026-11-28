@@ -1,0 +1,4 @@
+{
+  "m_Name": "R_Play3Sports5event",
+  "m_Script": "{\"QuestId\":\"R_Play3Sports5event\",\"GoalAmt\":3,\"RewardTiers\":[0],\"RelevantFactions\":1,\"Title\":\"QUEST_EVT_OLYMPICS_TITLE\",\"Description\":\"QUEST_EVT_PLAY_3_SPORTS_5_OR_MORE_DESCRIPTION\",\"Trigger\":0,\"Incrementer\":0,\"Constraints\":[{\"Key\":1,\"Value\":[{\"SunCost\":5,\"Operator\":2,\"$type\":\"PvZCards.Quests.QuestConstraints.SunCountConstraintData\"},{\"Faction\":1,\"$type\":\"PvZCards.Quests.QuestConstraints.FactionConstraintData\"},{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"}]}]}"
+}

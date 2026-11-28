@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_Scortchwood_4",
+  "m_Script": "{\"QuestId\":\"H_Scortchwood_4\",\"GoalAmt\":1,\"RewardTiers\":[],\"RelevantFactions\":0,\"Title\":\"HERO_QUEST_CAPTAINCOMBUSTIBLE_4_TITLE\",\"Description\":\"HERO_QUEST_CAPTAINCOMBUSTIBLE_4_DESC\",\"Trigger\":20,\"Incrementer\":5,\"Constraints\":[{\"Key\":0,\"Value\":[{\"Exclude\":false,\"CardEntry\":{\"Faction\":2,\"CardGuid\":21,\"Guid\":\"8d093f6d-f44a-4b97-9245-19c2f68a1d17\",\"NumCopies\":1},\"$type\":\"PvZCards.Quests.QuestConstraints.CardIdConstraintData\"}]}]}"
+}

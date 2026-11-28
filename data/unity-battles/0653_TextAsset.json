@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_Scortchwood_5",
+  "m_Script": "{\"QuestId\":\"H_Scortchwood_5\",\"GoalAmt\":4,\"RewardTiers\":[0],\"RelevantFactions\":0,\"Title\":\"HERO_QUEST_CAPTAINCOMBUSTIBLE_5_TITLE\",\"Description\":\"HERO_QUEST_CAPTAINCOMBUSTIBLE_5_DESC\",\"Trigger\":3,\"Incrementer\":0,\"Constraints\":[{\"Key\":0,\"Value\":[{\"Exclude\":false,\"CardEntry\":{\"Faction\":2,\"CardGuid\":21,\"Guid\":\"8d093f6d-f44a-4b97-9245-19c2f68a1d17\",\"NumCopies\":1},\"$type\":\"PvZCards.Quests.QuestConstraints.CardIdConstraintData\"},{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"}]},{\"Key\":2,\"Value\":[{\"Comparer\":{\"DataKey\":3,\"Operator\":2,\"ComparisonValue\":1},\"$type\":\"PvZCards.Quests.QuestConstraints.EffectDataConstraintData\"}]}]}"
+}

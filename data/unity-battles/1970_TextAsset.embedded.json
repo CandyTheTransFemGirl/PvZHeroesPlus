@@ -1,0 +1,41 @@
+[
+  {
+    "QuestId": "H_Witch_7",
+    "GoalAmt": 5,
+    "RewardTiers": [
+      10
+    ],
+    "RelevantFactions": 1,
+    "Title": "HERO_QUEST_IMMORTICIA_7_TITLE",
+    "Description": "HERO_QUEST_IMMORTICIA_7_DESC",
+    "Trigger": 21,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 1,
+        "Value": [
+          {
+            "Faction": 0,
+            "$type": "PvZCards.Quests.QuestConstraints.FactionConstraintData"
+          },
+          {
+            "Constraints": [
+              {
+                "Faction": 1,
+                "$type": "PvZCards.Quests.QuestConstraints.FactionConstraintData"
+              },
+              {
+                "Query": {
+                  "$type": "PvZCards.Engine.Queries.TrickQuery"
+                },
+                "Name": "Trick",
+                "$type": "PvZCards.Quests.QuestConstraints.GenericQueryConstraintData"
+              }
+            ],
+            "$type": "PvZCards.Quests.QuestConstraints.KilledByConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

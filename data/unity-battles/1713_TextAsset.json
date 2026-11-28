@@ -1,0 +1,4 @@
+{
+  "m_Name": "F_UnlockPlantHero3",
+  "m_Script": "{\"QuestId\":\"F_UnlockPlantHero3\",\"Title\":\"QUEST_F_UNLOCK_PLANT_HERO_3_TITLE\",\"Description\":\"QFU_PLANT_HERO_3_DESCRIPTION\",\"RewardTiers\":[8],\"RelevantFactions\":0,\"QuestEvents\":[{\"GamesPlayedToFulfill\":20,\"QuestId\":\"F_UnlockPlantHero3\",\"EventId\":\"FeatureUnlock\",\"$type\":\"PvZCards.Quests.FeatureUnlockQuestEventConfig\"}]}"
+}

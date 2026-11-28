@@ -1,0 +1,4 @@
+{
+  "m_Name": "R_Play_Pepper_MD_event",
+  "m_Script": "{\"QuestId\":\"R_Play_Pepper_MD_event\",\"GoalAmt\":1,\"RewardTiers\":[0],\"RelevantFactions\":0,\"Title\":\"QUEST_PLAY_PEPPER_MD_EVENT_TITLE\",\"Description\":\"QUEST_PLAY_PEPPER_MD_EVENT_DESCRIPTION\",\"Trigger\":0,\"Incrementer\":0,\"Constraints\":[{\"Key\":1,\"Value\":[{\"Query\":{\"$type\":\"PvZCards.Engine.Queries.FighterQuery\"},\"Name\":\"Fighter\",\"$type\":\"PvZCards.Quests.QuestConstraints.GenericQueryConstraintData\"},{\"Faction\":0,\"$type\":\"PvZCards.Quests.QuestConstraints.FactionConstraintData\"},{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"},{\"Exclude\":false,\"CardEntry\":{\"Faction\":0,\"CardGuid\":153,\"Guid\":\"c8ea45d6-f8a3-4c3b-bd8f-b9f0ae6c8b4a\",\"NumCopies\":1},\"$type\":\"PvZCards.Quests.QuestConstraints.CardIdConstraintData\"}]}]}"
+}

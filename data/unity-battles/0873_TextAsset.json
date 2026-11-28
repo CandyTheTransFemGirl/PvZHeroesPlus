@@ -1,0 +1,4 @@
+{
+  "m_Name": "R_Play_2_Teamup",
+  "m_Script": "{\"QuestId\":\"R_Play_2_Teamup\",\"GoalAmt\":2,\"RewardTiers\":[0],\"RelevantFactions\":0,\"Title\":\"QUEST_PLAY_2_TEAMUP_TITLE\",\"Description\":\"QUEST_PLAY_2_TEAMUP_DESCRIPTION\",\"Trigger\":0,\"Incrementer\":0,\"Constraints\":[{\"Key\":1,\"Value\":[{\"Query\":{\"$type\":\"PvZCards.Engine.Queries.FighterQuery\"},\"Name\":\"Fighter\",\"$type\":\"PvZCards.Quests.QuestConstraints.GenericQueryConstraintData\"},{\"ComponentType\":\"PvZCards.Engine.Components.Teamup\",\"Name\":\"Teamup\",\"$type\":\"PvZCards.Quests.QuestConstraints.HasComponentConstraintData\"},{\"Faction\":0,\"$type\":\"PvZCards.Quests.QuestConstraints.FactionConstraintData\"},{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"}]}]}"
+}

@@ -1,0 +1,4 @@
+{
+  "m_Name": "H_ZMech_3",
+  "m_Script": "{\"QuestId\":\"H_ZMech_3\",\"GoalAmt\":3,\"RewardTiers\":[10],\"RelevantFactions\":1,\"Title\":\"HERO_QUEST_ZMECH_3_TITLE\",\"Description\":\"HERO_QUEST_ZMECH_3_DESC\",\"Trigger\":1,\"Incrementer\":0,\"Constraints\":[{\"Key\":0,\"Value\":[{\"IsLocallyOwned\":true,\"$type\":\"PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData\"},{\"Exclude\":false,\"CardEntry\":{\"Faction\":2,\"CardGuid\":12,\"Guid\":\"025093e5-62a5-4085-a854-569fab0e4839\",\"NumCopies\":1},\"$type\":\"PvZCards.Quests.QuestConstraints.CardIdConstraintData\"}]},{\"Key\":1,\"Value\":[{\"Faction\":0,\"$type\":\"PvZCards.Quests.QuestConstraints.FactionConstraintData\"},{\"Query\":{\"$type\":\"PvZCards.Engine.Queries.FighterQuery\"},\"Name\":\"Fighter\",\"$type\":\"PvZCards.Quests.QuestConstraints.GenericQueryConstraintData\"}]}]}"
+}

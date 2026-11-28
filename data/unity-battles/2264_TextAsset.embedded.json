@@ -1,0 +1,38 @@
+[
+  {
+    "QuestId": "R_Freeze_5_Zombie",
+    "GoalAmt": 5,
+    "RewardTiers": [
+      0
+    ],
+    "RelevantFactions": 0,
+    "Title": "QUEST_FREEZE_5_ZOMBIES_EVENT_TITLE",
+    "Description": "QUEST_FREEZE_5_ZOMBIES_EVENT_DESCRIPTION",
+    "Trigger": 10,
+    "Incrementer": 0,
+    "Constraints": [
+      {
+        "Key": 0,
+        "Value": [
+          {
+            "Faction": 0,
+            "$type": "PvZCards.Quests.QuestConstraints.FactionConstraintData"
+          },
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          }
+        ]
+      },
+      {
+        "Key": 1,
+        "Value": [
+          {
+            "Faction": 1,
+            "$type": "PvZCards.Quests.QuestConstraints.FactionConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

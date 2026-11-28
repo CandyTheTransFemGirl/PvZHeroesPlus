@@ -1,0 +1,39 @@
+[
+  {
+    "QuestId": "R_Do_5_Antihero_Damage",
+    "GoalAmt": 5,
+    "RewardTiers": [
+      0
+    ],
+    "RelevantFactions": 2,
+    "Title": "QUEST_DO_5_ANTIHERO_DAMAGE_TITLE",
+    "Description": "QUEST_DO_5_ANTIHERO_DAMAGE_DESCRIPTION",
+    "Trigger": 1,
+    "Incrementer": 1,
+    "Constraints": [
+      {
+        "Key": 0,
+        "Value": [
+          {
+            "Ability": 9,
+            "$type": "PvZCards.Quests.QuestConstraints.NamedAbilityConstraintData"
+          },
+          {
+            "IsLocallyOwned": true,
+            "$type": "PvZCards.Quests.QuestConstraints.LocallyOwnedConstraintData"
+          }
+        ]
+      },
+      {
+        "Key": 1,
+        "Value": [
+          {
+            "ComponentType": "PvZCards.Engine.Components.Player",
+            "Name": "Player",
+            "$type": "PvZCards.Quests.QuestConstraints.HasComponentConstraintData"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,4 @@
+{
+  "m_Name": "F_UnlockPlantHQ",
+  "m_Script": "{\"QuestId\":\"F_UnlockPlantHQ\",\"Title\":\"QUEST_F_UNLOCK_PLANT_HQ_TITLE\",\"Description\":\"QUEST_F_UNLOCK_PLANT_HQ_DESCRIPTION\",\"RewardTiers\":[9],\"RelevantFactions\":0,\"QuestEvents\":[{\"GamesPlayedToFulfill\":0,\"QuestId\":\"F_UnlockPlantHQ\",\"EventId\":\"FeatureUnlock\",\"$type\":\"PvZCards.Quests.FeatureUnlockQuestEventConfig\"}]}"
+}
