@@ -50,7 +50,7 @@
       ]
     }
   ],
-  "mode": "Original-game odds are reference information only. Heroes+ uses visible fixed contents and earned fictional gems.",
+  "mode": "Gameplay-earned fictional gems only; pack drop rates are applied on opening. Guaranteed hero unlock offers remain separate.",
   "source": "https://plantsvszombies.wiki.gg/wiki/Gem_(PvZH)",
   "referenceOdds": {
     "premium": {
@@ -72,8 +72,8 @@
   "customOffers": [
     {
       "id": "halloween_free_reward_2026",
-      "name": "Halloween Reward Pack",
-      "price": 0,
+      "name": "Halloween Pack",
+      "price": 700,
       "enabled": true,
       "rolls": [
         {
@@ -108,5 +108,18 @@
         }
       ]
     }
-  ]
+  ],
+  "dropRates": {
+    "premium": {
+      "rare": "Guaranteed",
+      "superRare": 30,
+      "legendary": 10,
+      "hero": 3
+    },
+    "heroClass": {
+      "rare": "Guaranteed",
+      "superRare": 30,
+      "legendary": 10
+    }
+  }
 }
