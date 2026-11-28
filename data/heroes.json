@@ -458,6 +458,56 @@
         }
       ],
       "superpowerSelection": "pending"
+    },
+    {
+      "id": "bitter_dill",
+      "name": "Bitter Dill",
+      "origin": "Battle for Neighborville",
+      "faction": "Plant",
+      "classes": [
+        "Kabloom",
+        "Solar",
+        "Mega-Grow"
+      ],
+      "introduced": "Event",
+      "rarity": "Event Hero",
+      "available": false,
+      "availableInSet1": false,
+      "custom": true,
+      "art": null,
+      "superpowers": [
+        {
+          "id": "bitterness",
+          "name": "Bitterness",
+          "cost": 1,
+          "type": "Signature Power",
+          "description": "Create a toxic goop environment. Zombies occupying it take 1 damage each turn and have -4 Strength while there."
+        },
+        {
+          "id": "mint_drop",
+          "name": "Mint Drop",
+          "cost": 1,
+          "type": "Superpower",
+          "class": "Mega-Grow",
+          "description": "Give a Plant a mint and move it to a chosen lane. Mega-Grow: +4/+4 and Double Strike. Solar: +3 Strength and Strikethrough. Kabloom: +2 Strength and Multi-Shot. Smarty: Amphibious and +3/+3 while in water. Guardian: Armored 3 and +5 Health."
+        },
+        {
+          "id": "call_for_backup",
+          "name": "Call for Backup",
+          "cost": 1,
+          "type": "Superpower",
+          "class": "Kabloom",
+          "description": "Conjure any Legendary Plant card regardless of class. It costs 2 less."
+        },
+        {
+          "id": "snack_break",
+          "name": "Snack Break",
+          "cost": 1,
+          "type": "Superpower",
+          "class": "Solar",
+          "description": "Heal your Hero for 10. Shield the damaged Plant with the lowest remaining Health from damage until Bitter Dill takes damage. If no damaged Plant exists, only heal the Hero."
+        }
+      ]
     }
   ]
 }
