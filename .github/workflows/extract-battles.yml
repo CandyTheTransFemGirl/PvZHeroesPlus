@@ -1,0 +1,55 @@
+name: Extract campaign battles
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - data_assets_39
+      - .github/workflows/extract-battles.yml
+permissions:
+  contents: write
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Inspect and extract
+        run: |
+          mkdir -p data/battle-extraction
+          python - <<'PY'
+          import pathlib, re, json, hashlib, zlib, gzip, zipfile, io
+          p=pathlib.Path('data_assets_39')
+          b=p.read_bytes()
+          out=pathlib.Path('data/battle-extraction')
+          report={'size':len(b),'sha256':hashlib.sha256(b).hexdigest(),'header_hex':b[:256].hex(),'payloads':[]}
+          def inspect(name, data):
+              strings=[m.group().decode('ascii') for m in re.finditer(rb'[ -~]{5,}',data)]
+              (out/(name+'.strings.txt')).write_text('\n'.join(strings))
+              report['payloads'].append({'name':name,'size':len(data),'strings':len(strings)})
+              try:
+                  obj=json.loads(data)
+                  (out/(name+'.json')).write_text(json.dumps(obj,indent=2))
+              except (ValueError,UnicodeError): pass
+          inspect('raw',b)
+          for i in range(min(256,len(b))):
+              for label,mode in [('zlib',15),('gzip',31),('deflate',-15)]:
+                  if label=='zlib' and b[i:i+1]!=b'\x78': continue
+                  if label=='gzip' and b[i:i+2]!=b'\x1f\x8b': continue
+                  try:
+                      d=zlib.decompressobj(mode)
+                      payload=d.decompress(b[i:],64*1024*1024)
+                      if d.eof and len(payload)>32: inspect(label+'-'+str(i),payload)
+                  except zlib.error: pass
+          if zipfile.is_zipfile(io.BytesIO(b)):
+              with zipfile.ZipFile(io.BytesIO(b)) as z:
+                  for i,info in enumerate(z.infolist()):
+                      if not info.is_dir() and info.file_size<64*1024*1024:
+                          inspect('zip-'+str(i),z.read(info))
+          (out/'report.json').write_text(json.dumps(report,indent=2))
+          PY
+      - name: Publish readable results
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/battle-extraction
+          git diff --cached --quiet || git commit -m "Extract campaign asset diagnostics"
+          git push
