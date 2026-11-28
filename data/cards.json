@@ -12,7 +12,11 @@
       "health": null,
       "type": "Trick",
       "rarity": "Super-Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [],
+      "traits": [],
+      "abilitySummary": "Heal 4. Draw a card.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "admiral_navy_bean",
@@ -24,7 +28,16 @@
       "health": 1,
       "type": "Bean Plant",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Bean"
+      ],
+      "traits": [
+        "Amphibious",
+        "Team-Up"
+      ],
+      "abilitySummary": "When you play a Bean, do 2 damage to the Zombie Hero.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "bananasaurus_rex",
@@ -36,7 +49,16 @@
       "health": 3,
       "type": "Banana Animal Plant",
       "rarity": "Legendary",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Banana",
+        "Animal"
+      ],
+      "traits": [
+        "Double Strike"
+      ],
+      "abilitySummary": "Dino-Roar: This gets +1/+1",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "bean_counter",
@@ -48,7 +70,13 @@
       "health": 1,
       "type": "Bean Plant",
       "rarity": "Super-Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Bean"
+      ],
+      "traits": [],
+      "abilitySummary": "Gains +1/+1 when you play a Bean. When played: Gain two 1/1 Weenie Beanies.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "bellflower",
@@ -60,7 +88,13 @@
       "health": 1,
       "type": "Flower Plant",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "tribes": [
+        "Flower"
+      ],
+      "traits": [],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "berry_angry",
@@ -72,7 +106,13 @@
       "health": null,
       "type": "Berry Trick",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Berry"
+      ],
+      "traits": [],
+      "abilitySummary": "All Plants get +2 Strength",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "berry_blast",
@@ -84,7 +124,13 @@
       "health": null,
       "type": "Berry Trick",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "tribes": [
+        "Berry"
+      ],
+      "traits": [],
+      "abilitySummary": "Do 3 damage.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "black_eyed_pea",
@@ -96,7 +142,14 @@
       "health": 2,
       "type": "Bean Pea Plant",
       "rarity": "Super-Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Bean",
+        "Pea"
+      ],
+      "traits": [],
+      "abilitySummary": "Gains +1/+1 when a Zombie Trick is played.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "bloomerang",
@@ -108,7 +161,15 @@
       "health": 5,
       "type": "Flower Plant",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Flower"
+      ],
+      "traits": [
+        "Strikethrough"
+      ],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "bonk_choy",
@@ -120,7 +181,13 @@
       "health": 1,
       "type": "Leafy Plant",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Leafy"
+      ],
+      "traits": [],
+      "abilitySummary": "On play: This gets +1 Strength this turn.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "brainana",
@@ -132,7 +199,15 @@
       "health": 3,
       "type": "Banana Plant",
       "rarity": "Legendary",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Banana"
+      ],
+      "traits": [
+        "Amphibious"
+      ],
+      "abilitySummary": "On play: The Zombie Hero loses their Brains",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "briar_rose",
@@ -144,7 +219,13 @@
       "health": 5,
       "type": "Flower Plant",
       "rarity": "Legendary",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Flower"
+      ],
+      "traits": [],
+      "abilitySummary": "When a Zombie hurts a Flower, destroy that Zombie",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "buff_shroom",
@@ -156,7 +237,13 @@
       "health": 1,
       "type": "Mushroom Plant",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "tribes": [
+        "Mushroom"
+      ],
+      "traits": [],
+      "abilitySummary": "On play: All Mushrooms get +1/+1",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "button_mushroom",
@@ -168,7 +255,13 @@
       "health": 1,
       "type": "Mushroom Plant",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "tribes": [
+        "Mushroom"
+      ],
+      "traits": [],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "cabbage_pult",
@@ -185,7 +278,13 @@
         "portrait": "Cabbage-PultH.webp",
         "cardImage": "CabbagePultCardImage.webp",
         "alternateArt": "HD_Cabbage-Pult(PvZH).webp"
-      }
+      },
+      "tribes": [
+        "Leafy"
+      ],
+      "traits": [],
+      "abilitySummary": "When played on Heights: This gets +1/+1",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "cactus",
@@ -197,7 +296,15 @@
       "health": 5,
       "type": "Cactus Plant",
       "rarity": "Common",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Cactus"
+      ],
+      "traits": [
+        "Bullseye"
+      ],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "carrotillery",
@@ -209,7 +316,15 @@
       "health": 2,
       "type": "Root Plant",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Root"
+      ],
+      "traits": [
+        "Team-Up"
+      ],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "cattail",
@@ -226,7 +341,15 @@
         "portrait": "CattailH.webp",
         "cardImage": null,
         "alternateArt": null
-      }
+      },
+      "tribes": [
+        "Animal"
+      ],
+      "traits": [
+        "Amphibious"
+      ],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "skyshooter",
@@ -238,7 +361,13 @@
       "health": 3,
       "type": "Pea Plant",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Pea"
+      ],
+      "traits": [],
+      "abilitySummary": "When played on Heights: This gets +2/+2.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "cherry_bomb",
@@ -250,7 +379,13 @@
       "health": null,
       "type": "Berry Trick",
       "rarity": "Super-Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Berry"
+      ],
+      "traits": [],
+      "abilitySummary": "Do 4 damage to each Zombie here and next door.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "chilly_pepper",
@@ -262,7 +397,13 @@
       "health": 1,
       "type": "Fruit Plant",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Fruit"
+      ],
+      "traits": [],
+      "abilitySummary": "On play: Freeze a Zombie",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "chomper",
@@ -274,7 +415,13 @@
       "health": 3,
       "type": "Flytrap Plant",
       "rarity": "Super-Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Flytrap"
+      ],
+      "traits": [],
+      "abilitySummary": "On play: Destroy a Zombie here with 3 Strength or less.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "cornucopia",
@@ -286,7 +433,14 @@
       "health": 6,
       "type": "Corn Fruit Plant",
       "rarity": "Legendary",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Corn",
+        "Fruit"
+      ],
+      "traits": [],
+      "abilitySummary": "On play: Make a random Plant in each other lane.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "dandy_lion_king",
@@ -298,7 +452,14 @@
       "health": 4,
       "type": "Flower Animal Plant",
       "rarity": "Legendary",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Flower",
+        "Animal"
+      ],
+      "traits": [],
+      "abilitySummary": "On play: Damage the Zombie Hero for half their Health.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "doom_shroom",
@@ -310,7 +471,13 @@
       "health": null,
       "type": "Mushroom Trick",
       "rarity": "Super-Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Mushroom"
+      ],
+      "traits": [],
+      "abilitySummary": "Destroy all Plants and Zombies with 4 Strength or more.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "doubled_mint",
@@ -322,7 +489,13 @@
       "health": 2,
       "type": "Leafy Plant",
       "rarity": "Legendary",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Leafy"
+      ],
+      "traits": [],
+      "abilitySummary": "Start of Turn: Double this Plant's Strength and Health",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "bluesberry",
@@ -334,7 +507,13 @@
       "health": 3,
       "type": "Berry Plant",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Berry"
+      ],
+      "traits": [],
+      "abilitySummary": "On play: Do 2 damage.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "espresso_fiesta",
@@ -346,7 +525,13 @@
       "health": null,
       "type": "Bean Trick",
       "rarity": "Super-Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Bean"
+      ],
+      "traits": [],
+      "abilitySummary": "A Plant does three Bonus Attacks.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "fertilizer",
@@ -363,7 +548,11 @@
         "portrait": "FertilizeH.webp",
         "cardImage": "FertilizerCardImage.webp",
         "alternateArt": "Fertilizer_new_card.png"
-      }
+      },
+      "tribes": [],
+      "traits": [],
+      "abilitySummary": "Give a plant +4/+4",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "fire_peashooter",
@@ -375,7 +564,13 @@
       "health": 2,
       "type": "Pea Plant",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Pea"
+      ],
+      "traits": [],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "flourish",
@@ -392,7 +587,13 @@
         "portrait": "FlourishH.webp",
         "cardImage": "FlourishCardImage.png",
         "alternateArt": "Flourish_new_card.png"
-      }
+      },
+      "tribes": [
+        "Flower"
+      ],
+      "traits": [],
+      "abilitySummary": "Draw 2 cards.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "fume-shroom",
@@ -404,7 +605,15 @@
       "health": 1,
       "type": "Mushroom Plant",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Mushroom"
+      ],
+      "traits": [
+        "Strikethrough"
+      ],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "gardening_gloves",
@@ -416,7 +625,11 @@
       "health": null,
       "type": "Trick",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [],
+      "traits": [],
+      "abilitySummary": "Move a Plant. Draw a card.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "grapes_of_wrath",
@@ -428,7 +641,13 @@
       "health": 6,
       "type": "Berry Plant",
       "rarity": "Super-Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Berry"
+      ],
+      "traits": [],
+      "abilitySummary": "On destruction: Do 6 damage to the Zombie Hero.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "grave_buster",
@@ -440,7 +659,13 @@
       "health": null,
       "type": "Vine Trick",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Vine"
+      ],
+      "traits": [],
+      "abilitySummary": "Destroy a Gravestone.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "grow-shroom",
@@ -457,7 +682,13 @@
         "portrait": "Grow-ShroomH.webp",
         "cardImage": null,
         "alternateArt": null
-      }
+      },
+      "tribes": [
+        "Mushroom"
+      ],
+      "traits": [],
+      "abilitySummary": "On play: Another Plant gets +2/+2",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "guacodile",
@@ -469,7 +700,16 @@
       "health": 3,
       "type": "Fruit Animal Plant",
       "rarity": "Super-Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Fruit",
+        "Animal"
+      ],
+      "traits": [
+        "Amphibious"
+      ],
+      "abilitySummary": "When destroyed. Do 4 damage to a Zombie here.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "hibernating_beary",
@@ -481,7 +721,14 @@
       "health": 8,
       "type": "Berry Animal Plant",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Berry",
+        "Animal"
+      ],
+      "traits": [],
+      "abilitySummary": "When hurt: This gets +4 Strength.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "iceberg_lettuce",
@@ -493,7 +740,13 @@
       "health": null,
       "type": "Leafy Trick",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Leafy"
+      ],
+      "traits": [],
+      "abilitySummary": "Freeze a Zombie.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "jugger-nut",
@@ -505,7 +758,16 @@
       "health": 3,
       "type": "Nut Plant",
       "rarity": "Super-Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Nut"
+      ],
+      "traits": [
+        "Armored 1",
+        "Bullseye"
+      ],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "jumping_bean",
@@ -517,7 +779,13 @@
       "health": 2,
       "type": "Bean Plant",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Bean"
+      ],
+      "traits": [],
+      "abilitySummary": "On play: Bounce a Zombie.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "kernel_corn",
@@ -529,7 +797,13 @@
       "health": 6,
       "type": "Corn Plant",
       "rarity": "Legendary",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Corn"
+      ],
+      "traits": [],
+      "abilitySummary": "On play: Do 4 damage to each Zombie.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "laser_bean",
@@ -541,7 +815,15 @@
       "health": 5,
       "type": "Bean Plant",
       "rarity": "Super-Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Bean"
+      ],
+      "traits": [
+        "Strikethrough"
+      ],
+      "abilitySummary": "On play: This gets +1 Strength for each Sun you made this turn.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "lawnmower",
@@ -553,7 +835,11 @@
       "health": null,
       "type": "Trick",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [],
+      "traits": [],
+      "abilitySummary": "Destroy a Zombie on the Ground",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "lightning_reed",
@@ -565,7 +851,16 @@
       "health": 2,
       "type": "Leafy Plant",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Leafy"
+      ],
+      "traits": [
+        "Amphibious",
+        "Splash Damage 1"
+      ],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "magnifying_grass",
@@ -577,7 +872,13 @@
       "health": 2,
       "type": "Leafy Plant",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Leafy"
+      ],
+      "traits": [],
+      "abilitySummary": "On play: This gets +1 Strength for each Sun you made this turn",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "metal_petal_sunflower",
@@ -589,7 +890,13 @@
       "health": 4,
       "type": "Flower Plant",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Flower"
+      ],
+      "traits": [],
+      "abilitySummary": "Start of Turn: You get +1 Sun this turn",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "mirror-nut",
@@ -601,7 +908,16 @@
       "health": 11,
       "type": "Nut Plant",
       "rarity": "Super-Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Nut"
+      ],
+      "traits": [
+        "Team-Up",
+        "Bullseye"
+      ],
+      "abilitySummary": "When your Nuts get hurt, do 1 damage to the Zombie Hero.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "mixed_nuts",
@@ -613,7 +929,13 @@
       "health": 2,
       "type": "Nut Plant",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "tribes": [
+        "Nut"
+      ],
+      "traits": [],
+      "abilitySummary": "On play: This gets +2/+2 if there's a Plant with Team-Up here.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "morning_glory",
@@ -625,7 +947,13 @@
       "health": 2,
       "type": "Flower Plant",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Flower"
+      ],
+      "traits": [],
+      "abilitySummary": "On play: This gets +1/+1 if you made at least 6 suns this turn",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "muscle_sprout",
@@ -637,7 +965,13 @@
       "health": 2,
       "type": "Leafy Plant",
       "rarity": "Legendary",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Leafy"
+      ],
+      "traits": [],
+      "abilitySummary": "Gains +1/+1 when you play a Plant.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "mushroom_ringleader",
@@ -649,7 +983,13 @@
       "health": 1,
       "type": "Mushroom Plant",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Mushroom"
+      ],
+      "traits": [],
+      "abilitySummary": "On play: This gets +2 Strength for each other Plant.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "navy_bean",
@@ -661,7 +1001,16 @@
       "health": 3,
       "type": "Bean Plant",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Bean"
+      ],
+      "traits": [
+        "Amphibious",
+        "Team-Up"
+      ],
+      "abilitySummary": "On play: All Amphibious Plants get +1/+1",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "pair_of_pears",
@@ -673,7 +1022,13 @@
       "health": 2,
       "type": "Fruit Plant",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Fruit"
+      ],
+      "traits": [],
+      "abilitySummary": "On play: Make a 2/2 Pear Pal with Team-Up here.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "party_thyme",
@@ -685,7 +1040,13 @@
       "health": 2,
       "type": "Leafy Plant",
       "rarity": "Super-Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Leafy"
+      ],
+      "traits": [],
+      "abilitySummary": "When a Plant does a Bonus Attack, Draw a card.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "pea_pod",
@@ -697,7 +1058,13 @@
       "health": 1,
       "type": "Pea Plant",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Pea"
+      ],
+      "traits": [],
+      "abilitySummary": "Start of each turn: This gets +1/+1",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "pea-nut",
@@ -709,7 +1076,16 @@
       "health": 4,
       "type": "Pea Nut Plant",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Pea",
+        "Nut"
+      ],
+      "traits": [
+        "Team-Up"
+      ],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "peashooter",
@@ -726,7 +1102,13 @@
         "portrait": "PeashooterH.webp",
         "cardImage": null,
         "alternateArt": "HD_Peashooter_(PvZH).webp"
-      }
+      },
+      "tribes": [
+        "Pea"
+      ],
+      "traits": [],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "smoosh-shroom",
@@ -743,7 +1125,13 @@
         "portrait": "Smoosh-ShroomH.webp",
         "cardImage": null,
         "alternateArt": "SmooshShroomHD.png"
-      }
+      },
+      "tribes": [
+        "Mushroom"
+      ],
+      "traits": [],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "pepper_m.d.",
@@ -755,7 +1143,13 @@
       "health": 2,
       "type": "Fruit Plant",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Fruit"
+      ],
+      "traits": [],
+      "abilitySummary": "Gains +2/+2 when a Plant or your Hero is healed.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "petal-morphosis",
@@ -767,7 +1161,13 @@
       "health": null,
       "type": "Flower Trick",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Flower"
+      ],
+      "traits": [],
+      "abilitySummary": "Transforms a Plant into a random Plant. Draw a card.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "pineclone",
@@ -779,7 +1179,13 @@
       "health": 3,
       "type": "Pinecone Plant",
       "rarity": "Legendary",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Pinecone"
+      ],
+      "traits": [],
+      "abilitySummary": "On play: Transform all Plants into 3/3 Pineclones.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "pismashio",
@@ -791,7 +1197,13 @@
       "health": 4,
       "type": "Nut Plant",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "tribes": [
+        "Nut"
+      ],
+      "traits": [],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "plant_food",
@@ -803,7 +1215,11 @@
       "health": null,
       "type": "Trick",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [],
+      "traits": [],
+      "abilitySummary": "Give a plant +1/+1 then does a Bonus Attack.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "poison_ivy",
@@ -815,7 +1231,15 @@
       "health": 3,
       "type": "Leafy Plant",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Leafy"
+      ],
+      "traits": [
+        "Anti-Hero 4"
+      ],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "poison_mushroom",
@@ -827,7 +1251,15 @@
       "health": 1,
       "type": "Mushroom Plant",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Mushroom"
+      ],
+      "traits": [
+        "Anti-Hero 2"
+      ],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "poison_oak",
@@ -839,7 +1271,16 @@
       "health": 6,
       "type": "Leafy Tree Plant",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Leafy",
+        "Tree"
+      ],
+      "traits": [
+        "Anti-Hero 5"
+      ],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "poppin'_poppies",
@@ -851,7 +1292,13 @@
       "health": 4,
       "type": "Flower Plant",
       "rarity": "Legendary",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Flower"
+      ],
+      "traits": [],
+      "abilitySummary": "On play: Make 1 Health Lil' Buddies with Team-Up here and next door.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "potato_mine",
@@ -863,7 +1310,15 @@
       "health": 1,
       "type": "Root Plant",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Root"
+      ],
+      "traits": [
+        "Team-Up"
+      ],
+      "abilitySummary": "On destruction: Do 2 damage to a Zombie here.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "potted_powerhouse",
@@ -875,7 +1330,13 @@
       "health": 4,
       "type": "Leafy Plant",
       "rarity": "Super-Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Leafy"
+      ],
+      "traits": [],
+      "abilitySummary": "While in your hand: This gets +1/+1 when a Plant gains Strength or Health",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "power_flower",
@@ -887,7 +1348,15 @@
       "health": 5,
       "type": "Flower Plant",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Flower"
+      ],
+      "traits": [
+        "Strikethrough"
+      ],
+      "abilitySummary": "Start of turn: Heal your Hero for 1 for each Flower.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "prickly_pear",
@@ -899,7 +1368,16 @@
       "health": 10,
       "type": "Cactus Fruit Plant",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Cactus",
+        "Fruit"
+      ],
+      "traits": [
+        "Team-Up"
+      ],
+      "abilitySummary": "When hurt: Do 2 damage to the Zombie Hero.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "punish-shroom",
@@ -911,7 +1389,13 @@
       "health": 2,
       "type": "Mushroom Plant",
       "rarity": "Super-Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Mushroom"
+      ],
+      "traits": [],
+      "abilitySummary": "When a Mushroom is destroyed, do 2 damage to a random Zombie or Zombie Hero.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "repeat_moss",
@@ -923,7 +1407,13 @@
       "health": 3,
       "type": "Moss Plant",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Moss"
+      ],
+      "traits": [],
+      "abilitySummary": "When you play a Trick, this does a Bonus Attack",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "repeater",
@@ -940,7 +1430,15 @@
         "portrait": "RepeaterH.png",
         "cardImage": null,
         "alternateArt": null
-      }
+      },
+      "tribes": [
+        "Pea"
+      ],
+      "traits": [
+        "Double Strike"
+      ],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "rescue_radish",
@@ -952,7 +1450,13 @@
       "health": 4,
       "type": "Root Plant",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Root"
+      ],
+      "traits": [],
+      "abilitySummary": "On play: Bounce another Plant",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "sage_sage",
@@ -964,7 +1468,13 @@
       "health": 3,
       "type": "Leafy Plant",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Leafy"
+      ],
+      "traits": [],
+      "abilitySummary": "On play: If you made at least 6 sun this turn, draw a card.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "sea-shroom",
@@ -976,7 +1486,15 @@
       "health": 2,
       "type": "Mushroom Plant",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Mushroom"
+      ],
+      "traits": [
+        "Amphibious"
+      ],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "seedling",
@@ -988,7 +1506,13 @@
       "health": 2,
       "type": "Seed Plant",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "tribes": [
+        "Seed"
+      ],
+      "traits": [],
+      "abilitySummary": "At the start of next turn: This transforms into a random Plant that costs 6 or less",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "sergeant_strongberry",
@@ -1000,7 +1524,13 @@
       "health": 3,
       "type": "Berry Plant",
       "rarity": "Super-Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Berry"
+      ],
+      "traits": [],
+      "abilitySummary": "When another Berry hurts a Zombie or Zombie hero, Sergeant Strongberry does 2 more damage to that enemy.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "shellery",
@@ -1012,7 +1542,15 @@
       "health": 1,
       "type": "Leafy Plant",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Leafy"
+      ],
+      "traits": [
+        "Team-Up"
+      ],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "shroom_for_two",
@@ -1024,7 +1562,13 @@
       "health": 1,
       "type": "Mushroom Plant",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Mushroom"
+      ],
+      "traits": [],
+      "abilitySummary": "On play: Make a 1/1 Puff-Shroom with Team-Up here.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "sizzle",
@@ -1036,7 +1580,11 @@
       "health": null,
       "type": "Trick",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [],
+      "traits": [],
+      "abilitySummary": "Do 5 damage to a Zombie.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "smackadamia",
@@ -1048,7 +1596,15 @@
       "health": 5,
       "type": "Nut Plant",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Nut"
+      ],
+      "traits": [
+        "Amphibious"
+      ],
+      "abilitySummary": "When played; Your Nuts get +2 Health.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "wall-nut",
@@ -1060,7 +1616,15 @@
       "health": 6,
       "type": "Nut Plant",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "tribes": [
+        "Nut"
+      ],
+      "traits": [
+        "Team-Up"
+      ],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "smashing_pumpkin",
@@ -1072,7 +1636,13 @@
       "health": 6,
       "type": "Squash Plant",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "tribes": [
+        "Squash"
+      ],
+      "traits": [],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "snapdragon",
@@ -1084,7 +1654,16 @@
       "health": 3,
       "type": "Dragon Flower Plant",
       "rarity": "Super-Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Dragon",
+        "Flower"
+      ],
+      "traits": [
+        "Splash Damage 3"
+      ],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "snow_pea",
@@ -1101,7 +1680,13 @@
         "portrait": "Snow_PeaH.webp",
         "cardImage": null,
         "alternateArt": null
-      }
+      },
+      "tribes": [
+        "Pea"
+      ],
+      "traits": [],
+      "abilitySummary": "When this hurts a Zombie, Freeze that Zombie",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "snowdrop",
@@ -1118,7 +1703,13 @@
         "portrait": "SnowdropH.webp",
         "cardImage": null,
         "alternateArt": "SnowdropHD.png"
-      }
+      },
+      "tribes": [
+        "Flower"
+      ],
+      "traits": [],
+      "abilitySummary": "Gains +2/+2 when a Zombie is frozen",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "soul_patch",
@@ -1130,7 +1721,16 @@
       "health": 10,
       "type": "Flower Root Plant",
       "rarity": "Legendary",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Flower",
+        "Root"
+      ],
+      "traits": [
+        "Armored 1"
+      ],
+      "abilitySummary": "If your Hero would get hurt, this gets hurt instead.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "sour_grapes",
@@ -1142,7 +1742,13 @@
       "health": 2,
       "type": "Berry Plant",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Berry"
+      ],
+      "traits": [],
+      "abilitySummary": "On play: Do 1 damage to each Zombie.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "sow_magic_beans",
@@ -1154,7 +1760,14 @@
       "health": null,
       "type": "Leafy Bean Trick",
       "rarity": "Super-Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Leafy",
+        "Bean"
+      ],
+      "traits": [],
+      "abilitySummary": "Shuffle four Magic Beanstalks into your deck.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "spineapple",
@@ -1166,7 +1779,13 @@
       "health": 3,
       "type": "Fruit Plant",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "tribes": [
+        "Fruit"
+      ],
+      "traits": [],
+      "abilitySummary": "On play: Plants with no Strength get +2 Strength.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "spring_bean",
@@ -1178,7 +1797,13 @@
       "health": null,
       "type": "Bean Trick",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Bean"
+      ],
+      "traits": [],
+      "abilitySummary": "Bounce a Zombie",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "squash",
@@ -1190,7 +1815,13 @@
       "health": null,
       "type": "Squash Trick",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "tribes": [
+        "Squash"
+      ],
+      "traits": [],
+      "abilitySummary": "Destroy a Zombie",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "steel_magnolia",
@@ -1202,7 +1833,13 @@
       "health": 2,
       "type": "Flower Plant",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Flower"
+      ],
+      "traits": [],
+      "abilitySummary": "On play: Plants here and next door get +2 Health.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "sting_bean",
@@ -1214,7 +1851,17 @@
       "health": 2,
       "type": "Bean Pea Plant",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "tribes": [
+        "Bean",
+        "Pea"
+      ],
+      "traits": [
+        "Amphibious",
+        "Bullseye"
+      ],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "sunflower",
@@ -1226,7 +1873,15 @@
       "health": 1,
       "type": "Flower Plant",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "tribes": [
+        "Flower"
+      ],
+      "traits": [
+        "Team-Up"
+      ],
+      "abilitySummary": "Start of Turn: You get +1 sun this turn",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "super-phat_beets",
@@ -1238,7 +1893,13 @@
       "health": 4,
       "type": "Root Plant",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Root"
+      ],
+      "traits": [],
+      "abilitySummary": "On play: This gets +1/+1 for each other Plant and Zombie.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "sweet_potato",
@@ -1250,7 +1911,15 @@
       "health": 3,
       "type": "Root Plant",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Root"
+      ],
+      "traits": [
+        "Team-Up"
+      ],
+      "abilitySummary": "On play: Move a Zombie to this lane.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "the_great_zucchini",
@@ -1262,7 +1931,15 @@
       "health": 7,
       "type": "Squash Plant",
       "rarity": "Legendary",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Squash"
+      ],
+      "traits": [
+        "Amphibious"
+      ],
+      "abilitySummary": "On play: Transform all Zombies into 1/1 Zombies with no abilities.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "podfather",
@@ -1274,7 +1951,13 @@
       "health": 3,
       "type": "Pea Plant",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Pea"
+      ],
+      "traits": [],
+      "abilitySummary": "When you play a Pea, that Pea gets +2/+2",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "three_headed_chomper",
@@ -1286,7 +1969,13 @@
       "health": 6,
       "type": "Flytrap Plant",
       "rarity": "Legendary",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Flytrap"
+      ],
+      "traits": [],
+      "abilitySummary": "End of Turn: Destroy all Zombies here and next door",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "threepeater",
@@ -1303,7 +1992,13 @@
         "portrait": "ThreepeaterH.webp",
         "cardImage": null,
         "alternateArt": null
-      }
+      },
+      "tribes": [
+        "Pea"
+      ],
+      "traits": [],
+      "abilitySummary": "This attacks here and next door.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "torchwood",
@@ -1320,7 +2015,15 @@
         "portrait": "TorchwoodH.webp",
         "cardImage": "TorchwoodCardImage.webp",
         "alternateArt": "Torchwood_card.png"
-      }
+      },
+      "tribes": [
+        "Tree"
+      ],
+      "traits": [
+        "Team-Up"
+      ],
+      "abilitySummary": "Peas behind this get +2 Strength",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "tough_beets",
@@ -1332,7 +2035,15 @@
       "health": 2,
       "type": "Root Plant",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Root"
+      ],
+      "traits": [
+        "Armored 1"
+      ],
+      "abilitySummary": "On play: This gets +1/+1 for each Plant and Zombie.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "twin_sunflower",
@@ -1344,7 +2055,15 @@
       "health": 2,
       "type": "Flower Plant",
       "rarity": "Super-Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Flower"
+      ],
+      "traits": [
+        "Team-Up"
+      ],
+      "abilitySummary": "Start of Turn: You get +2 Sun this turn",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "vanilla",
@@ -1356,7 +2075,14 @@
       "health": 3,
       "type": "Bean Flower Plant",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Bean",
+        "Flower"
+      ],
+      "traits": [],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "venus_flytrap",
@@ -1368,7 +2094,13 @@
       "health": 1,
       "type": "Flytrap Plant",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Flytrap"
+      ],
+      "traits": [],
+      "abilitySummary": "When this does damage, heal your Hero for that much.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "wall-nut_bowling",
@@ -1380,7 +2112,13 @@
       "health": null,
       "type": "Nut Trick",
       "rarity": "Legendary",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Nut"
+      ],
+      "traits": [],
+      "abilitySummary": "Make a Wall-Nut in each Ground lane. Attack for 6 damage in those lanes.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "water_balloons",
@@ -1392,7 +2130,11 @@
       "health": null,
       "type": "Trick",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [],
+      "traits": [],
+      "abilitySummary": "Give a zombie -1/-1. If you made at least 6 suns this turn, it gets -2/-2 instead.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "water_chestnut",
@@ -1404,7 +2146,17 @@
       "health": 8,
       "type": "Root Nut Plant",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Root",
+        "Nut"
+      ],
+      "traits": [
+        "Amphibious",
+        "Team-Up"
+      ],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "weenie_beanie",
@@ -1421,7 +2173,13 @@
         "portrait": "Weenie_BeanieH.webp",
         "cardImage": null,
         "alternateArt": "HD_Weenie_Beanie.png"
-      }
+      },
+      "tribes": [
+        "Bean"
+      ],
+      "traits": [],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "whack-a-zombie",
@@ -1433,7 +2191,11 @@
       "health": null,
       "type": "Trick",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [],
+      "traits": [],
+      "abilitySummary": "Destroy a Zombie with 3 Strength or less",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "whipvine",
@@ -1445,7 +2207,13 @@
       "health": 5,
       "type": "Root Plant",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Root"
+      ],
+      "traits": [],
+      "abilitySummary": "On play: Move a Zombie",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "wild_berry",
@@ -1457,7 +2225,15 @@
       "health": 1,
       "type": "Berry Plant",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Berry"
+      ],
+      "traits": [
+        "Anti-Hero 2"
+      ],
+      "abilitySummary": "On play: This moves to a random lane.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "winter_melon",
@@ -1469,7 +2245,15 @@
       "health": 5,
       "type": "Fruit Plant",
       "rarity": "Legendary",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Fruit"
+      ],
+      "traits": [
+        "Splash Damage 4"
+      ],
+      "abilitySummary": "On play: Freeze a Zombie. When this hurts a Zombie, Freeze that Zombie",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "winter_squash",
@@ -1481,7 +2265,13 @@
       "health": 6,
       "type": "Squash Plant",
       "rarity": "Super-Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Squash"
+      ],
+      "traits": [],
+      "abilitySummary": "When a Zombie or Gravestone is frozen, destroy it.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "zapricot",
@@ -1493,7 +2283,13 @@
       "health": 1,
       "type": "Fruit Plant",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "tribes": [
+        "Fruit"
+      ],
+      "traits": [],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "abracadaver",
@@ -1505,7 +2301,16 @@
       "health": 3,
       "type": "Pet Mustache Zombie",
       "rarity": "Super-Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Pet",
+        "Mustache"
+      ],
+      "traits": [
+        "Gravestone"
+      ],
+      "abilitySummary": "When this hurts the Plant Hero, do 3 damage to a Random Plant.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "aerobics_instructor",
@@ -1517,7 +2322,13 @@
       "health": 3,
       "type": "Dancing Zombie",
       "rarity": "Super-Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Dancing"
+      ],
+      "traits": [],
+      "abilitySummary": "Start of Turn: All Dancing Zombies get +2 Strength",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "all-star_zombie",
@@ -1529,7 +2340,16 @@
       "health": 6,
       "type": "Sports Zombie",
       "rarity": "Super-Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Sports"
+      ],
+      "traits": [
+        "Armored 1",
+        "Frenzy"
+      ],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "arm_wrestler",
@@ -1541,7 +2361,13 @@
       "health": 2,
       "type": "Sports Zombie",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Sports"
+      ],
+      "traits": [],
+      "abilitySummary": "Gains +1/+1 when a Plant enters this lane.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "backup_dancer",
@@ -1553,7 +2379,14 @@
       "health": 1,
       "type": "Dancing Mustache Zombie",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "tribes": [
+        "Dancing",
+        "Mustache"
+      ],
+      "traits": [],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "backyard_bounce",
@@ -1565,7 +2398,14 @@
       "health": null,
       "type": "Party Sports Trick",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Party",
+        "Sports"
+      ],
+      "traits": [],
+      "abilitySummary": "Bounce a Plant",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "barrel_of_deadbeards",
@@ -1577,7 +2417,14 @@
       "health": 1,
       "type": "Pirate Barrel Zombie",
       "rarity": "Legendary",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Pirate",
+        "Barrel"
+      ],
+      "traits": [],
+      "abilitySummary": "On destruction: Do 1 damage to all Plants and Zombies, then make a 4/3 Captain Deadbeard here.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "barrel_roller_zombie",
@@ -1589,7 +2436,16 @@
       "health": 3,
       "type": "Pirate Barrel Zombie",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Pirate",
+        "Barrel"
+      ],
+      "traits": [
+        "Deadly"
+      ],
+      "abilitySummary": "On destruction: Make a 1/1 Swabbie Imps with Amphibious next door",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "baseball_zombie",
@@ -1601,7 +2457,13 @@
       "health": 1,
       "type": "Sports Zombie",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "tribes": [
+        "Sports"
+      ],
+      "traits": [],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "beam_me_up",
@@ -1613,7 +2475,13 @@
       "health": null,
       "type": "Science Trick",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Science"
+      ],
+      "traits": [],
+      "abilitySummary": "Make a 2/3 Space Cadet Zombie",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "b-flat",
@@ -1625,7 +2493,13 @@
       "health": null,
       "type": "Dancing Trick",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Dancing"
+      ],
+      "traits": [],
+      "abilitySummary": "Destroy a random Plant.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "brain_vendor",
@@ -1637,7 +2511,14 @@
       "health": 1,
       "type": "Gourmet Sports Zombie",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Gourmet",
+        "Sports"
+      ],
+      "traits": [],
+      "abilitySummary": "On play: You get +3 Brain this turn",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "buckethead",
@@ -1649,7 +2530,15 @@
       "health": 4,
       "type": "Professional Zombie",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Professional"
+      ],
+      "traits": [
+        "Armored 1"
+      ],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "bungee_plumber",
@@ -1661,7 +2550,14 @@
       "health": null,
       "type": "Professional Mustache Trick",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "tribes": [
+        "Professional",
+        "Mustache"
+      ],
+      "traits": [],
+      "abilitySummary": "Do 2 damage.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "cakesplosion",
@@ -1673,7 +2569,14 @@
       "health": null,
       "type": "Imp Party Trick",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Imp",
+        "Party"
+      ],
+      "traits": [],
+      "abilitySummary": "Do 4 damage to a Plant",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "camel_crossing",
@@ -1685,7 +2588,14 @@
       "health": null,
       "type": "History Pet Trick",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "History",
+        "Pet"
+      ],
+      "traits": [],
+      "abilitySummary": "All Zombies get +2 Health",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "cardboard_robot_zombie",
@@ -1702,7 +2612,13 @@
         "portrait": "Cardboard_Robot_ZombieH.webp",
         "cardImage": null,
         "alternateArt": null
-      }
+      },
+      "tribes": [
+        "Science"
+      ],
+      "traits": [],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "cat_lady",
@@ -1714,7 +2630,13 @@
       "health": 3,
       "type": "Pet Zombie",
       "rarity": "Super-Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Pet"
+      ],
+      "traits": [],
+      "abilitySummary": "Gains +3 Strength this turn when you play a Pet.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "cell_phone_zombie",
@@ -1726,7 +2648,13 @@
       "health": 1,
       "type": "Professional Zombie",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Professional"
+      ],
+      "traits": [],
+      "abilitySummary": "On play: Draw a card",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "chimney_sweep",
@@ -1738,7 +2666,13 @@
       "health": 1,
       "type": "Professional Zombie",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Professional"
+      ],
+      "traits": [],
+      "abilitySummary": "When played on Heights: This gets +1/+1",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "coffee_zombie",
@@ -1750,7 +2684,14 @@
       "health": 4,
       "type": "Gourmet Mustache Zombie",
       "rarity": "Super-Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Gourmet",
+        "Mustache"
+      ],
+      "traits": [],
+      "abilitySummary": "On play: All Zombies get +1/+1 and Frenzy",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "conehead",
@@ -1762,7 +2703,15 @@
       "health": 2,
       "type": "Professional Zombie",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "tribes": [
+        "Professional"
+      ],
+      "traits": [
+        "Armored 1"
+      ],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "conga_zombie",
@@ -1774,7 +2723,16 @@
       "health": 2,
       "type": "Dancing Gourmet Zombie",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Dancing",
+        "Gourmet"
+      ],
+      "traits": [
+        "Gravestone"
+      ],
+      "abilitySummary": "When revealed: Do 1 damage.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "cuckoo_zombie",
@@ -1786,7 +2744,14 @@
       "health": 1,
       "type": "Clock Pet Zombie",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "tribes": [
+        "Clock",
+        "Pet"
+      ],
+      "traits": [],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "deep_sea_gargantuar",
@@ -1798,7 +2763,17 @@
       "health": 6,
       "type": "Gargantuar Monster Zombie",
       "rarity": "Super-Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Gargantuar",
+        "Monster"
+      ],
+      "traits": [
+        "Amphibious",
+        "Hunt"
+      ],
+      "abilitySummary": "When any Zombie enters any lane, that Zombie gets +1/+1",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "disco_zombie",
@@ -1810,7 +2785,13 @@
       "health": 1,
       "type": "Dancing Zombie",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "tribes": [
+        "Dancing"
+      ],
+      "traits": [],
+      "abilitySummary": "On play: Make a 1/1 Backup Dancer",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "disco-tron_3000",
@@ -1822,7 +2803,14 @@
       "health": 5,
       "type": "Dancing Science Zombie",
       "rarity": "Super-Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Dancing",
+        "Science"
+      ],
+      "traits": [],
+      "abilitySummary": "On play: Make a 3/1 Disco Zombie that makes a 1/1 Backup Dancer.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "dog_walker",
@@ -1834,7 +2822,15 @@
       "health": 2,
       "type": "Pet Zombie",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Pet"
+      ],
+      "traits": [
+        "Hunt"
+      ],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "dolphin_rider",
@@ -1846,7 +2842,15 @@
       "health": 2,
       "type": "Pet Zombie",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "tribes": [
+        "Pet"
+      ],
+      "traits": [
+        "Amphibious"
+      ],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "drum_major",
@@ -1863,7 +2867,14 @@
         "portrait": "Drum_MajorH.webp",
         "cardImage": null,
         "alternateArt": "HDrumm_Ajor.png"
-      }
+      },
+      "tribes": [
+        "Dancing",
+        "Sports"
+      ],
+      "traits": [],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "electrician",
@@ -1875,7 +2886,16 @@
       "health": 3,
       "type": "Mustache Science Zombie",
       "rarity": "Super-Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Mustache",
+        "Science"
+      ],
+      "traits": [
+        "Gravestone"
+      ],
+      "abilitySummary": "When revealed: A Zombie does a Bonus Attack.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "exploding_imp",
@@ -1887,7 +2907,15 @@
       "health": 1,
       "type": "Imp Zombie",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Imp"
+      ],
+      "traits": [
+        "Gravestone"
+      ],
+      "abilitySummary": "End of Turn: This does 1 damage to itself.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "firefighter",
@@ -1899,7 +2927,15 @@
       "health": 5,
       "type": "Professional Zombie",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Professional"
+      ],
+      "traits": [
+        "Gravestone"
+      ],
+      "abilitySummary": "When revealed: Bounce another Zombie.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "fireworks_zombie",
@@ -1911,7 +2947,14 @@
       "health": 4,
       "type": "Professional Party Zombie",
       "rarity": "Super-Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Professional",
+        "Party"
+      ],
+      "traits": [],
+      "abilitySummary": "On play: Do 1 damage to all Plants and Zombies",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "fishy_imp",
@@ -1928,7 +2971,16 @@
         "portrait": "Fishy_ImpH.webp",
         "cardImage": null,
         "alternateArt": "FishyImpHDRender.png"
-      }
+      },
+      "tribes": [
+        "Imp",
+        "Pet"
+      ],
+      "traits": [
+        "Amphibious"
+      ],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "flag_zombie",
@@ -1940,7 +2992,13 @@
       "health": 3,
       "type": "Professional Zombie",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Professional"
+      ],
+      "traits": [],
+      "abilitySummary": "Zombies cost 1 Brain less",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "flamenco_zombie",
@@ -1952,7 +3010,13 @@
       "health": 1,
       "type": "Dancing Zombie",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "tribes": [
+        "Dancing"
+      ],
+      "traits": [],
+      "abilitySummary": "On play: Do 2 damage to the Plant Hero for each Dancing Zombie",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "foot_soldier_zombie",
@@ -1964,7 +3028,13 @@
       "health": 4,
       "type": "Professional Zombie",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Professional"
+      ],
+      "traits": [],
+      "abilitySummary": "When played on Heights: Do 3 damage",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "fun-dead_raiser",
@@ -1981,7 +3051,13 @@
         "portrait": "Fun-Dead_RaiserH.webp",
         "cardImage": "FunDeadRaiserCardSprite.png",
         "alternateArt": null
-      }
+      },
+      "tribes": [
+        "Party"
+      ],
+      "traits": [],
+      "abilitySummary": "Draw 2 cards.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "gadget_scientist",
@@ -1993,7 +3069,13 @@
       "health": 3,
       "type": "Science Zombie",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Science"
+      ],
+      "traits": [],
+      "abilitySummary": "On play: Each Science Zombie does a Bonus Attack",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "gargantuars'_feast",
@@ -2005,7 +3087,14 @@
       "health": null,
       "type": "Gourmet Gargantuar Trick",
       "rarity": "Legendary",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Gourmet",
+        "Gargantuar"
+      ],
+      "traits": [],
+      "abilitySummary": "Make 3 random Gargantuars in random lanes",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "gentleman_zombie",
@@ -2017,7 +3106,16 @@
       "health": 4,
       "type": "Mustache Party Zombie",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Mustache",
+        "Party"
+      ],
+      "traits": [
+        "Gravestone"
+      ],
+      "abilitySummary": "Start of tricks: You get +2 this turn.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "hail-a-copter",
@@ -2029,7 +3127,14 @@
       "health": null,
       "type": "Science Imp Trick",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Science",
+        "Imp"
+      ],
+      "traits": [],
+      "abilitySummary": "Make a 6/5 Copter Commando Imp",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "haunting_zombie",
@@ -2041,7 +3146,13 @@
       "health": 1,
       "type": "Monster Zombie",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Monster"
+      ],
+      "traits": [],
+      "abilitySummary": "On destruction: Gain a Haunting Ghost.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "headstone_carver",
@@ -2053,7 +3164,14 @@
       "health": 3,
       "type": "Professional Mustache Zombie",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Professional",
+        "Mustache"
+      ],
+      "traits": [],
+      "abilitySummary": "When a Zombie is revealed from a Gravestone, that Zombie gets +1/+1.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "hot_dog_imp",
@@ -2065,7 +3183,16 @@
       "health": 2,
       "type": "Gourmet Imp Zombie",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Gourmet",
+        "Imp"
+      ],
+      "traits": [
+        "Strikethrough"
+      ],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "imp",
@@ -2082,7 +3209,13 @@
         "portrait": "ImpH.webp",
         "cardImage": null,
         "alternateArt": null
-      }
+      },
+      "tribes": [
+        "Imp"
+      ],
+      "traits": [],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "imp_commander",
@@ -2094,7 +3227,14 @@
       "health": 4,
       "type": "Pirate Imp Zombie",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Pirate",
+        "Imp"
+      ],
+      "traits": [],
+      "abilitySummary": "When an Imp hurts the Plant Hero, draw a card",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "imp-throwing_gargantuar",
@@ -2106,7 +3246,14 @@
       "health": 5,
       "type": "Pirate Gargantuar Zombie",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Pirate",
+        "Gargantuar"
+      ],
+      "traits": [],
+      "abilitySummary": "When hurt: Make a 1/1 Swabbie Imp with Amphibious in a random lane.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "jester",
@@ -2118,7 +3265,16 @@
       "health": 5,
       "type": "Dancing Party Zombie",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Dancing",
+        "Party"
+      ],
+      "traits": [
+        "Gravestone"
+      ],
+      "abilitySummary": "When hurt: Do 2 damage to the Plant Hero.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "kangaroo_rider",
@@ -2130,7 +3286,14 @@
       "health": 4,
       "type": "Imp Pet Zombie",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Imp",
+        "Pet"
+      ],
+      "traits": [],
+      "abilitySummary": "When hurt: Bounce this kangaroo",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "kite_flyer",
@@ -2142,7 +3305,16 @@
       "health": 3,
       "type": "History Science Zombie",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "History",
+        "Science"
+      ],
+      "traits": [
+        "Gravestone"
+      ],
+      "abilitySummary": "When this does damage, draw a card.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "knight_of_the_living_dead",
@@ -2154,7 +3326,16 @@
       "health": 5,
       "type": "History Sports Zombie",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "History",
+        "Sports"
+      ],
+      "traits": [
+        "Armored 2"
+      ],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "landscaper",
@@ -2166,7 +3347,16 @@
       "health": 3,
       "type": "Professional Mustache Zombie",
       "rarity": "Super-Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Professional",
+        "Mustache"
+      ],
+      "traits": [
+        "Gravestone"
+      ],
+      "abilitySummary": "When revealed: A Plant gets -2 Strength.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "line_dancing_zombie",
@@ -2178,7 +3368,16 @@
       "health": 1,
       "type": "Dancing Zombie",
       "rarity": "Super-Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Dancing"
+      ],
+      "traits": [
+        "Gravestone",
+        "Strikethrough"
+      ],
+      "abilitySummary": "When revealed: Move this Zombie.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "locust_swarm",
@@ -2190,7 +3389,13 @@
       "health": null,
       "type": "Pet Trick",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "tribes": [
+        "Pet"
+      ],
+      "traits": [],
+      "abilitySummary": "Destroy a Plant.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "loudmouth",
@@ -2202,7 +3407,16 @@
       "health": 1,
       "type": "Dancing Imp Zombie",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Dancing",
+        "Imp"
+      ],
+      "traits": [
+        "Gravestone"
+      ],
+      "abilitySummary": "When revealed: A Zombie gets +2/+2",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "lurch_for_lunch",
@@ -2219,7 +3433,13 @@
         "portrait": "Lurch_for_LunchH.webp",
         "cardImage": "LurchForLunchCardSprite.png",
         "alternateArt": null
-      }
+      },
+      "tribes": [
+        "Gourmet"
+      ],
+      "traits": [],
+      "abilitySummary": "A Zombie does a Bonus Attack",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "mad_chemist",
@@ -2231,7 +3451,15 @@
       "health": 5,
       "type": "Science Zombie",
       "rarity": "Super-Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Science"
+      ],
+      "traits": [
+        "Gravestone"
+      ],
+      "abilitySummary": "When you play your first Trick each turn, add a random Trick to your hand.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "maniacal_laugh",
@@ -2243,7 +3471,11 @@
       "health": null,
       "type": "Trick",
       "rarity": "Super-Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [],
+      "traits": [],
+      "abilitySummary": "Give a zombie +5/+5 and Frenzy",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "medic",
@@ -2255,7 +3487,13 @@
       "health": 3,
       "type": "Professional Zombie",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "tribes": [
+        "Professional"
+      ],
+      "traits": [],
+      "abilitySummary": "On play: Heal 4",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "mini_ninja",
@@ -2272,7 +3510,16 @@
         "portrait": "Mini-NinjaH.webp",
         "cardImage": null,
         "alternateArt": null
-      }
+      },
+      "tribes": [
+        "Professional",
+        "Imp"
+      ],
+      "traits": [
+        "Anti-Hero 2"
+      ],
+      "abilitySummary": null,
+      "infoSource": "https://plantsvszombies.wiki.gg/wiki/Mini-Ninja"
     },
     {
       "id": "mixed-up_gravedigger",
@@ -2284,7 +3531,14 @@
       "health": 5,
       "type": "Professional Mustache Zombie",
       "rarity": "Legendary",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Professional",
+        "Mustache"
+      ],
+      "traits": [],
+      "abilitySummary": "On play: Each Zombie hides in a Gravestone. Mix them up randomly.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "monster_mash",
@@ -2296,7 +3550,14 @@
       "health": null,
       "type": "Dancing Monster Trick",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Dancing",
+        "Monster"
+      ],
+      "traits": [],
+      "abilitySummary": "All Zombies get +2/+2",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "mountain_climber",
@@ -2308,7 +3569,15 @@
       "health": 2,
       "type": "Sports Zombie",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Sports"
+      ],
+      "traits": [
+        "Bullseye"
+      ],
+      "abilitySummary": "When played on Heights: This gets +2/+2",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "newspaper_zombie",
@@ -2320,7 +3589,15 @@
       "health": 4,
       "type": "Professional Zombie",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Professional"
+      ],
+      "traits": [
+        "Gravestone"
+      ],
+      "abilitySummary": "When hurt: This gets +4 Strength",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "nibble",
@@ -2332,7 +3609,13 @@
       "health": null,
       "type": "Gourmet Trick",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Gourmet"
+      ],
+      "traits": [],
+      "abilitySummary": "Give a plant -1/-1. Heal your Hero for 2.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "surprise_gargantuar",
@@ -2344,7 +3627,16 @@
       "health": 6,
       "type": "Party Gargantuar Zombie",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Party",
+        "Gargantuar"
+      ],
+      "traits": [
+        "Gravestone"
+      ],
+      "abilitySummary": "When revealed: Move this Zombie.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "octozombie",
@@ -2356,7 +3648,16 @@
       "health": 8,
       "type": "Pet Zombie",
       "rarity": "Legendary",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Pet"
+      ],
+      "traits": [
+        "Amphibious",
+        "Frenzy"
+      ],
+      "abilitySummary": "On play: Make a 3/2 Octo-Pet with Amphibious, Frenzy. When destroyed: Gain an Octo Zombie.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "orchestra_conductor",
@@ -2368,7 +3669,14 @@
       "health": 2,
       "type": "Dancing History Zombie",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Dancing",
+        "History"
+      ],
+      "traits": [],
+      "abilitySummary": "On play: All Zombies get +2 Strength",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "paparazzi_zombie",
@@ -2385,7 +3693,14 @@
         "portrait": "Paparazzi_ZombieH.webp",
         "cardImage": null,
         "alternateArt": null
-      }
+      },
+      "tribes": [
+        "Professional",
+        "Party"
+      ],
+      "traits": [],
+      "abilitySummary": "Gains +1/+1 when you play a Trick",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "pied_piper",
@@ -2397,7 +3712,16 @@
       "health": 1,
       "type": "Dancing Pet Zombie",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "tribes": [
+        "Dancing",
+        "Pet"
+      ],
+      "traits": [
+        "Gravestone"
+      ],
+      "abilitySummary": "When revealed: Plants here get -1/-1",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "pogo_zombie",
@@ -2409,7 +3733,15 @@
       "health": 1,
       "type": "Sports Zombie",
       "rarity": "Super-Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Sports"
+      ],
+      "traits": [
+        "Gravestone"
+      ],
+      "abilitySummary": "When revealed: Bounce a Plant.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "pool_shark",
@@ -2421,7 +3753,16 @@
       "health": 1,
       "type": "Mustache Sports Zombie",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Mustache",
+        "Sports"
+      ],
+      "traits": [
+        "Bullseye"
+      ],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "portal_technician",
@@ -2433,7 +3774,14 @@
       "health": 4,
       "type": "Mustache Science Zombie",
       "rarity": "Super-Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Mustache",
+        "Science"
+      ],
+      "traits": [],
+      "abilitySummary": "On destruction: Make a random Zombie here",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "ra_zombie",
@@ -2445,7 +3793,13 @@
       "health": 4,
       "type": "History Zombie",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "History"
+      ],
+      "traits": [],
+      "abilitySummary": "On play: The Plant Hero loses 2 Sun this turn",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "rocket_science",
@@ -2457,7 +3811,14 @@
       "health": null,
       "type": "Science Barrel Trick",
       "rarity": "Super-Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Science",
+        "Barrel"
+      ],
+      "traits": [],
+      "abilitySummary": "Destroy a Plant that has 4 Strength or more",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "rodeo_gargantuar",
@@ -2469,7 +3830,16 @@
       "health": 9,
       "type": "Sports Gargantuar Zombie",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Sports",
+        "Gargantuar"
+      ],
+      "traits": [
+        "Gravestone"
+      ],
+      "abilitySummary": "When revealed: Move a Plant.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "rolling_stone",
@@ -2481,7 +3851,11 @@
       "health": null,
       "type": "Trick",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "tribes": [],
+      "traits": [],
+      "abilitySummary": "Destroy a Plant with 2 Strength of less",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "viking",
@@ -2493,7 +3867,16 @@
       "health": 5,
       "type": "Mustache Pirate Zombie",
       "rarity": "Legendary",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Mustache",
+        "Pirate"
+      ],
+      "traits": [
+        "Bullseye"
+      ],
+      "abilitySummary": "When this hurts the Plant Hero, empty their Block Meter",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "skunk_punk",
@@ -2505,7 +3888,13 @@
       "health": 1,
       "type": "Pet Zombie",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "tribes": [
+        "Pet"
+      ],
+      "traits": [],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "smashing_gargantuar",
@@ -2517,7 +3906,13 @@
       "health": 5,
       "type": "Gargantuar Zombie",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Gargantuar"
+      ],
+      "traits": [],
+      "abilitySummary": "All Gargantuars have Frenzy",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "small_nut",
@@ -2529,7 +3924,13 @@
       "health": 1,
       "type": "Nut Plant",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "tribes": [
+        "Nut"
+      ],
+      "traits": [],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "smelly_zombie",
@@ -2546,7 +3947,16 @@
         "portrait": "Smelly_ZombieH.webp",
         "cardImage": null,
         "alternateArt": "SmellyZombieHD.png"
-      }
+      },
+      "tribes": [
+        "Pet"
+      ],
+      "traits": [
+        "Gravestone",
+        "Deadly"
+      ],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "smoke_bomb",
@@ -2563,7 +3973,11 @@
         "portrait": "Smoke_BombH.webp",
         "cardImage": null,
         "alternateArt": null
-      }
+      },
+      "tribes": [],
+      "traits": [],
+      "abilitySummary": "Move a Zombie. It gets +1 Strength",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "snorkel_zombie",
@@ -2575,7 +3989,15 @@
       "health": 1,
       "type": "Party Zombie",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Party"
+      ],
+      "traits": [
+        "Amphibious"
+      ],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "squirrel_herder",
@@ -2587,7 +4009,16 @@
       "health": 2,
       "type": "Pet Professional Zombie",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Pet",
+        "Professional"
+      ],
+      "traits": [
+        "Gravestone"
+      ],
+      "abilitySummary": "When revealed: Destroy one of their Nuts or Berries.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "stealthy_imp",
@@ -2599,7 +4030,17 @@
       "health": 2,
       "type": "Pirate Imp Zombie",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Pirate",
+        "Imp"
+      ],
+      "traits": [
+        "Gravestone",
+        "Anti-Hero 4"
+      ],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "sumo_wrestler",
@@ -2611,7 +4052,15 @@
       "health": 3,
       "type": "Sports Zombie",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Sports"
+      ],
+      "traits": [
+        "Gravestone"
+      ],
+      "abilitySummary": "When revealed: Move a Plant.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "swashbuckler_zombie",
@@ -2623,7 +4072,15 @@
       "health": 2,
       "type": "Pirate Zombie",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Pirate"
+      ],
+      "traits": [
+        "Gravestone"
+      ],
+      "abilitySummary": "When a Pirate hurts the Plant Hero, that Pirate gets +1/+1",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "team_mascot",
@@ -2635,7 +4092,14 @@
       "health": 4,
       "type": "Sports Imp Zombie",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "tribes": [
+        "Sports",
+        "Imp"
+      ],
+      "traits": [],
+      "abilitySummary": "Start of Turn: All Sports Zombies get +1/+1",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "teleport",
@@ -2647,7 +4111,13 @@
       "health": null,
       "type": "Science Trick",
       "rarity": "Legendary",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Science"
+      ],
+      "traits": [],
+      "abilitySummary": "You may play a Zombie when it's time for tricks this turn. Draw a card.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "tennis_champ",
@@ -2659,7 +4129,13 @@
       "health": 1,
       "type": "Sports Zombie",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Sports"
+      ],
+      "traits": [],
+      "abilitySummary": "On play: This gets +3 Strength this turn",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "terrify",
@@ -2671,7 +4147,11 @@
       "health": null,
       "type": "Trick",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [],
+      "traits": [],
+      "abilitySummary": "Move a Plant. Draw a card.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "the_chickening",
@@ -2683,7 +4163,13 @@
       "health": null,
       "type": "Pet Trick",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Pet"
+      ],
+      "traits": [],
+      "abilitySummary": "Do 2 damage to each Plant",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "tomb_raiser",
@@ -2695,7 +4181,15 @@
       "health": 3,
       "type": "History Zombie",
       "rarity": "Super-Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "History"
+      ],
+      "traits": [
+        "Gravestone"
+      ],
+      "abilitySummary": "When this hurts the Plant Hero, make a random Gravestone in a random lane.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "toxic_waste_imp",
@@ -2707,7 +4201,16 @@
       "health": 2,
       "type": "Barrel Imp Zombie",
       "rarity": "Super-Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Barrel",
+        "Imp"
+      ],
+      "traits": [
+        "Amphibious"
+      ],
+      "abilitySummary": "All Imps are Deadly",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "trash_can_zombie",
@@ -2719,7 +4222,16 @@
       "health": 3,
       "type": "Professional Barrel Zombie",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Professional",
+        "Barrel"
+      ],
+      "traits": [
+        "Gravestone"
+      ],
+      "abilitySummary": "When revealed: This can't be hurt this turn.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "trickster",
@@ -2731,7 +4243,13 @@
       "health": 6,
       "type": "Party Zombie",
       "rarity": "Legendary",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Party"
+      ],
+      "traits": [],
+      "abilitySummary": "While in your hand: This costs 1 Brain less when you play a Trick. When played: This does a Bonus Attack.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "undying_pharaoh",
@@ -2743,7 +4261,15 @@
       "health": 6,
       "type": "History Zombie",
       "rarity": "Legendary",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "History"
+      ],
+      "traits": [
+        "Armored 1"
+      ],
+      "abilitySummary": "Your Hero's Health can't go below 1",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "unlife_of_the_party",
@@ -2755,7 +4281,14 @@
       "health": 1,
       "type": "Dancing Party Zombie",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Dancing",
+        "Party"
+      ],
+      "traits": [],
+      "abilitySummary": "Gains +1/+1 when you play another Zombie",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "valkyrie",
@@ -2767,7 +4300,14 @@
       "health": 6,
       "type": "Dancing History Zombie",
       "rarity": "Legendary",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Dancing",
+        "History"
+      ],
+      "traits": [],
+      "abilitySummary": "While in your hand: This gets +2 when a Zombie is destroyed.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "vimpire",
@@ -2779,7 +4319,16 @@
       "health": 3,
       "type": "Imp Monster Zombie",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Imp",
+        "Monster"
+      ],
+      "traits": [
+        "Frenzy"
+      ],
+      "abilitySummary": "Gains +2/+2 when it destroys a Plant",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "vitamin_z",
@@ -2791,7 +4340,13 @@
       "health": null,
       "type": "Gourmet Trick",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Gourmet"
+      ],
+      "traits": [],
+      "abilitySummary": "Give a zombie +3/+3",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "walrus_rider",
@@ -2803,7 +4358,17 @@
       "health": 4,
       "type": "Imp Pet Zombie",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Imp",
+        "Pet"
+      ],
+      "traits": [
+        "Amphibious",
+        "Anti-Hero 3"
+      ],
+      "abilitySummary": null,
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "wannabe_hero",
@@ -2815,7 +4380,15 @@
       "health": 1,
       "type": "Gargantuar Zombie",
       "rarity": "Legendary",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Gargantuar"
+      ],
+      "traits": [
+        "Frenzy"
+      ],
+      "abilitySummary": "On play: Heal your Hero for 2. This gets +1 Health for each Health your Hero has.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "weed_spray",
@@ -2827,7 +4400,11 @@
       "health": null,
       "type": "Trick",
       "rarity": "Super-Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [],
+      "traits": [],
+      "abilitySummary": "Destroy each Plant with 2 Strength or less",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "wizard_gargantuar",
@@ -2839,7 +4416,14 @@
       "health": 6,
       "type": "Musctache Gargantuar Zombie",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Musctache",
+        "Gargantuar"
+      ],
+      "traits": [],
+      "abilitySummary": "All Gargantuars have Bullseye. When played: Transform another Zombie into a random Zombie that costs 1 Brain more.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "yeti_lunchbox",
@@ -2851,7 +4435,14 @@
       "health": null,
       "type": "Gourmet Pet Trick",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Gourmet",
+        "Pet"
+      ],
+      "traits": [],
+      "abilitySummary": "Give a zombie +1/+1. If it is a pet, it gets +2/+2 instead.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "zombie_chicken",
@@ -2863,7 +4454,13 @@
       "health": 2,
       "type": "Pet Zombie",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Pet"
+      ],
+      "traits": [],
+      "abilitySummary": "This moves to a random lane when a Plant is played here.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "zombie_coach",
@@ -2875,7 +4472,14 @@
       "health": 3,
       "type": "Mustache Sports Zombie",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Mustache",
+        "Sports"
+      ],
+      "traits": [],
+      "abilitySummary": "On play: All Sports Zombies can't be hurt this turn",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "zombie_king",
@@ -2887,7 +4491,14 @@
       "health": 6,
       "type": "Mustache History Zombie",
       "rarity": "Legendary",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Mustache",
+        "History"
+      ],
+      "traits": [],
+      "abilitySummary": "End of Turn: Transform another random Zombie into a 5/5 Knight of the Living Dead with Armored 2",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "zombie_yeti",
@@ -2899,7 +4510,14 @@
       "health": 3,
       "type": "Pet Monster Zombie",
       "rarity": "Super-Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Pet",
+        "Monster"
+      ],
+      "traits": [],
+      "abilitySummary": "On play: Gain a Yeti Lunchbox. End of turn: Bounce this Yeti.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "zombot_1000",
@@ -2911,7 +4529,14 @@
       "health": 9,
       "type": "Science Gargantuar Zombie",
       "rarity": "Legendary",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Science",
+        "Gargantuar"
+      ],
+      "traits": [],
+      "abilitySummary": "On play: Destroy all Plants",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "nurse_garg",
@@ -2923,7 +4548,14 @@
       "health": 6,
       "type": "Professional Gargantuar Zombie",
       "rarity": "Legendary",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Professional",
+        "Gargantuar"
+      ],
+      "traits": [],
+      "abilitySummary": "When a Gargantuar does damage, heal your Hero for that much.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "zombot_drone_engineer",
@@ -2935,7 +4567,16 @@
       "health": 4,
       "type": "Mustache Science Zombie",
       "rarity": "Uncommon",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Mustache",
+        "Science"
+      ],
+      "traits": [
+        "Gravestone"
+      ],
+      "abilitySummary": "When a Science Zombie does damage, that Zombie gets +1 Strength.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "zombot_plank_walker",
@@ -2947,7 +4588,17 @@
       "health": 6,
       "type": "Pirate Science Zombie",
       "rarity": "Legendary",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Pirate",
+        "Science"
+      ],
+      "traits": [
+        "Amphibious",
+        "Strikethrough"
+      ],
+      "abilitySummary": "On play: Make two other random Pirates in random lanes.",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "zombot_sharktronic_sub",
@@ -2959,7 +4610,16 @@
       "health": 5,
       "type": "Science Pet Zombie",
       "rarity": "Legendary",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Science",
+        "Pet"
+      ],
+      "traits": [
+        "Amphibious"
+      ],
+      "abilitySummary": "When a Plant gets hurt, destroy it. When any Plant is destroyed, this gets +1 Strength",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "zombot_stomp",
@@ -2971,7 +4631,14 @@
       "health": null,
       "type": "Science Gargantuar Trick",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Science",
+        "Gargantuar"
+      ],
+      "traits": [],
+      "abilitySummary": "Bounce all Plants on the Ground",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "zombot's_wrath",
@@ -2983,7 +4650,14 @@
       "health": null,
       "type": "Science Gargantuar Trick",
       "rarity": "Rare",
-      "set": "Premium"
+      "set": "Premium",
+      "tribes": [
+        "Science",
+        "Gargantuar"
+      ],
+      "traits": [],
+      "abilitySummary": "Do damage equal to the number of Zombies",
+      "infoSource": "community database; not individually wiki-verified"
     },
     {
       "id": "zookeeper",
@@ -2995,7 +4669,14 @@
       "health": 3,
       "type": "Pet Professional Zombie",
       "rarity": "Common",
-      "set": "Basic"
+      "set": "Basic",
+      "tribes": [
+        "Pet",
+        "Professional"
+      ],
+      "traits": [],
+      "abilitySummary": "When you play a Pet, all Pets get +1 Strength",
+      "infoSource": "community database; not individually wiki-verified"
     }
   ],
   "uiAssets": {
@@ -3003,5 +4684,6 @@
     "health": "40px-HeartPvZH.webp",
     "sun": "40px-SunPvZH.webp",
     "brain": "40px-BrainPvZH.webp"
-  }
+  },
+  "infoNotes": "Tribes and leading trait tags derived from community snapshot; abilities are provisional mechanical summaries. Mini-Ninja updated from Wiki and supplied InfoNinja. Empty extracted traits do not guarantee absence of traits. Balance values may be outdated."
 }
