@@ -63,7 +63,8 @@
       ],
       "introduced": "Premium",
       "availableInSet1": true,
-      "art": "Green_ShadowH.webp"
+      "art": "Green_ShadowH.webp",
+      "available": true
     },
     {
       "id": "solar_flare",
@@ -75,7 +76,8 @@
       ],
       "introduced": "Premium",
       "availableInSet1": true,
-      "art": "Solar_FlareH.png"
+      "art": "Solar_FlareH.png",
+      "available": true
     },
     {
       "id": "wall_knight",
@@ -87,7 +89,8 @@
       ],
       "introduced": "Premium",
       "availableInSet1": true,
-      "art": "Wall-KnightH.png"
+      "art": "Wall-KnightH.png",
+      "available": true
     },
     {
       "id": "chompzilla",
@@ -99,7 +102,8 @@
       ],
       "introduced": "Premium",
       "availableInSet1": true,
-      "art": "ChompzillaH.png"
+      "art": "ChompzillaH.png",
+      "available": true
     },
     {
       "id": "spudow",
@@ -111,7 +115,8 @@
       ],
       "introduced": "Premium",
       "availableInSet1": true,
-      "art": "SpudowH.png"
+      "art": "SpudowH.png",
+      "available": true
     },
     {
       "id": "citron",
@@ -123,7 +128,8 @@
       ],
       "introduced": "Premium",
       "availableInSet1": true,
-      "art": "CitronH.png"
+      "art": "CitronH.png",
+      "available": true
     },
     {
       "id": "grass_knuckles",
@@ -135,7 +141,8 @@
       ],
       "introduced": "Premium",
       "availableInSet1": true,
-      "art": "Grass_KnucklesH.png"
+      "art": "Grass_KnucklesH.png",
+      "available": true
     },
     {
       "id": "nightcap",
@@ -147,7 +154,8 @@
       ],
       "introduced": "Premium",
       "availableInSet1": true,
-      "art": "NightcapH.png"
+      "art": "NightcapH.png",
+      "available": true
     },
     {
       "id": "rose",
@@ -159,7 +167,8 @@
       ],
       "introduced": "Premium",
       "availableInSet1": true,
-      "art": "RoseH.png"
+      "art": "RoseH.png",
+      "available": true
     },
     {
       "id": "captain_combustible",
@@ -171,7 +180,8 @@
       ],
       "introduced": "Premium",
       "availableInSet1": true,
-      "art": "Captain_CombustibleH.png"
+      "art": "Captain_CombustibleH.png",
+      "available": true
     },
     {
       "id": "beta_carrotina",
@@ -183,7 +193,8 @@
       ],
       "introduced": "Galactic Gardens",
       "availableInSet1": false,
-      "art": "Beta-CarrotinaH.png"
+      "art": "Beta-CarrotinaH.png",
+      "available": true
     },
     {
       "id": "super_brainz",
@@ -195,7 +206,8 @@
       ],
       "introduced": "Premium",
       "availableInSet1": true,
-      "art": "Super_BrainzH.png"
+      "art": "Super_BrainzH.png",
+      "available": true
     },
     {
       "id": "the_smash",
@@ -207,7 +219,8 @@
       ],
       "introduced": "Premium",
       "availableInSet1": true,
-      "art": "The_SmashH.png"
+      "art": "The_SmashH.png",
+      "available": true
     },
     {
       "id": "impfinity",
@@ -219,7 +232,8 @@
       ],
       "introduced": "Premium",
       "availableInSet1": true,
-      "art": "ImpfinityH.png"
+      "art": "ImpfinityH.png",
+      "available": true
     },
     {
       "id": "rustbolt",
@@ -231,7 +245,8 @@
       ],
       "introduced": "Premium",
       "availableInSet1": true,
-      "art": "RustboltH.png"
+      "art": "RustboltH.png",
+      "available": true
     },
     {
       "id": "electric_boogaloo",
@@ -243,7 +258,8 @@
       ],
       "introduced": "Premium",
       "availableInSet1": true,
-      "art": "Electric_BoogalooH.png"
+      "art": "Electric_BoogalooH.png",
+      "available": true
     },
     {
       "id": "brain_freeze",
@@ -255,7 +271,8 @@
       ],
       "introduced": "Premium",
       "availableInSet1": true,
-      "art": "Brain_FreezeH.png"
+      "art": "Brain_FreezeH.png",
+      "available": true
     },
     {
       "id": "professor_brainstorm",
@@ -267,7 +284,8 @@
       ],
       "introduced": "Premium",
       "availableInSet1": true,
-      "art": "Professor_BrainstormH.png"
+      "art": "Professor_BrainstormH.png",
+      "available": true
     },
     {
       "id": "immorticia",
@@ -279,7 +297,8 @@
       ],
       "introduced": "Premium",
       "availableInSet1": true,
-      "art": "ImmorticiaH.png"
+      "art": "ImmorticiaH.png",
+      "available": true
     },
     {
       "id": "z_mech",
@@ -291,7 +310,8 @@
       ],
       "introduced": "Premium",
       "availableInSet1": true,
-      "art": "Z-MechH.png"
+      "art": "Z-MechH.png",
+      "available": true
     },
     {
       "id": "neptuna",
@@ -303,7 +323,8 @@
       ],
       "introduced": "Premium",
       "availableInSet1": true,
-      "art": "NeptunaH.png"
+      "art": "NeptunaH.png",
+      "available": true
     },
     {
       "id": "huge_gigantacus",
@@ -315,7 +336,8 @@
       ],
       "introduced": "Galactic Gardens",
       "availableInSet1": false,
-      "art": "Huge-GigantacusH.webp"
+      "art": "Huge-GigantacusH.webp",
+      "available": true
     }
   ]
 }
