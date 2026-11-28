@@ -69,5 +69,44 @@
     "price": 750,
     "guaranteed": true
   },
-  "customOffers": []
+  "customOffers": [
+    {
+      "id": "halloween_free_reward_2026",
+      "name": "Halloween Reward Pack",
+      "price": 0,
+      "enabled": true,
+      "rolls": [
+        {
+          "kind": "card",
+          "id": "jack_o'_lantern",
+          "max": 2,
+          "chance": 65
+        },
+        {
+          "kind": "card",
+          "id": "haunted_pumpking",
+          "max": 2,
+          "chance": 35
+        },
+        {
+          "kind": "card",
+          "id": "smashing_pumpkin",
+          "max": 3,
+          "chance": 25
+        },
+        {
+          "kind": "card",
+          "id": "octozombie",
+          "max": 1,
+          "chance": 15
+        },
+        {
+          "kind": "hero",
+          "id": "baron_von_bats",
+          "max": 1,
+          "chance": 10
+        }
+      ]
+    }
+  ]
 }
