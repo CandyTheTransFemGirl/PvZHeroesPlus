@@ -338,6 +338,61 @@
       "availableInSet1": false,
       "art": "Huge-GigantacusH.webp",
       "available": true
+    },
+    {
+      "id": "the_berserker",
+      "name": "The Berserker",
+      "faction": "Zombie",
+      "classes": [
+        "Hearty",
+        "Crazy",
+        "Sneaky"
+      ],
+      "introduced": "Event",
+      "rarity": "Event Hero",
+      "availableInSet1": false,
+      "available": true,
+      "custom": true,
+      "art": null,
+      "superpowers": [
+        {
+          "id": "ultra_tackle",
+          "name": "Ultra Tackle",
+          "cost": 1,
+          "type": "Signature Power",
+          "description": "Deal 4 damage to all Plants and Stun them for 3 turns.",
+          "effects": {
+            "damage": 4,
+            "target": "all_plants",
+            "status": "Stunned",
+            "durationTurns": 3
+          }
+        },
+        {
+          "id": "all_star_enrole",
+          "name": "All-star Enrole",
+          "cost": 1,
+          "type": "Superpower",
+          "class": "Hearty",
+          "description": "A Zombie gains the All-star trait, Frenzy and +3/+3. Whenever it destroys a Plant, heal your Hero for the damage it dealt."
+        },
+        {
+          "id": "brute_strength",
+          "name": "Brute Strength",
+          "cost": 1,
+          "type": "Superpower",
+          "class": "Crazy",
+          "description": "A Zombie gets +3 Strength."
+        },
+        {
+          "id": "super_stench",
+          "name": "Super Stench",
+          "cost": 1,
+          "type": "Superpower",
+          "class": "Sneaky",
+          "description": "All Zombies gain Deadly. Draw a card."
+        }
+      ]
     }
   ]
 }
