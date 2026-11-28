@@ -1,0 +1,68 @@
+name: Decode Unity campaign assets
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - data_assets_39
+      - .github/workflows/unity-battles.yml
+permissions:
+  contents: write
+jobs:
+  decode:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install UnityPy
+      - name: Extract serialized assets
+        run: |
+          python - <<'PY'
+          import UnityPy, pathlib, json, re, base64
+          out=pathlib.Path('data/unity-battles')
+          out.mkdir(parents=True,exist_ok=True)
+          env=UnityPy.load('data_assets_39')
+          report=[]
+          def encode(x):
+              if isinstance(x,bytes): return {'base64':base64.b64encode(x).decode()}
+              return str(x)
+          def scan(x, found):
+              if isinstance(x,dict):
+                  for v in x.values(): scan(v,found)
+              elif isinstance(x,list):
+                  for v in x: scan(v,found)
+              elif isinstance(x,str):
+                  try:
+                      v=json.loads(x)
+                      if isinstance(v,(dict,list)): found.append(v)
+                  except ValueError: pass
+          for i,obj in enumerate(env.objects):
+              entry={'index':i,'path_id':obj.path_id,'type':obj.type.name}
+              try:
+                  tree=obj.read_typetree()
+                  entry['name']=tree.get('m_Name','') if isinstance(tree,dict) else ''
+                  found=[]
+                  scan(tree,found)
+                  entry['embedded_json_count']=len(found)
+                  stem=f'{i:04d}_{obj.type.name}'
+                  (out/(stem+'.json')).write_text(json.dumps(tree,default=encode,ensure_ascii=True,indent=2))
+                  if found:
+                      (out/(stem+'.embedded.json')).write_text(json.dumps(found,ensure_ascii=True,indent=2))
+              except Exception as e:
+                  entry['error']=str(e)
+                  try:
+                      raw=obj.get_raw_data()
+                      (out/f'{i:04d}.strings.txt').write_text('\n'.join(m.group().decode('ascii') for m in re.finditer(rb'[ -~]{5,}',raw)))
+                  except Exception as e2: entry['fallback_error']=str(e2)
+              report.append(entry)
+          (out/'manifest.json').write_text(json.dumps(report,indent=2))
+          print('Objects:',len(report),'Decoded:',sum('error' not in r for r in report))
+          PY
+      - name: Publish extraction
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/unity-battles
+          git diff --cached --quiet || git commit -m "Publish UnityPy campaign extraction"
+          git push
