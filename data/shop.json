@@ -1,0 +1,38 @@
+{
+  "currency": "gems",
+  "realMoney": false,
+  "offers": [
+    {
+      "id": "welcome",
+      "name": "Welcome Pack",
+      "price": 0,
+      "once": true,
+      "size": 6,
+      "guaranteed": "Rare"
+    },
+    {
+      "id": "premium",
+      "name": "Premium Pack",
+      "price": 100,
+      "size": 6,
+      "guaranteed": "Rare"
+    },
+    {
+      "id": "multi",
+      "name": "Premium Multipack",
+      "price": 1000,
+      "size": 66,
+      "guaranteed": "Super-Rare"
+    },
+    {
+      "id": "hero",
+      "name": "Hero Class Pack",
+      "price": 200,
+      "size": 6,
+      "guaranteed": "Rare",
+      "heroOnly": true
+    }
+  ],
+  "mode": "Preview exact contents before redeeming; deterministic rotation; no real-money purchases",
+  "source": "https://plantsvszombies.wiki.gg/wiki/Gem_(PvZH)"
+}
