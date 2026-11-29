@@ -25,7 +25,12 @@
     "mini_ninja": 4,
     "paparazzi_zombie": 4,
     "smelly_zombie": 4,
-    "smoke_bomb": 4
+    "smoke_bomb": 4,
+    "admiral_navy_bean": 1,
+    "chimney_sweep": 1,
+    "vanilla": 1,
+    "nibble": 2,
+    "venus_flytrap": 1
   },
   "decks": [],
   "heroes": [
@@ -34,5 +39,13 @@
   ],
   "plantMission": 1,
   "zombieMission": 1,
-  "starterGrantVersion": 1
+  "starterGrantVersion": 1,
+  "welcomeClaimed": true,
+  "lastNewCards": [
+    "Admiral Navy Bean × 1",
+    "Chimney Sweep × 1",
+    "Vanilla × 1",
+    "Nibble × 2",
+    "Venus Flytrap × 1"
+  ]
 }
