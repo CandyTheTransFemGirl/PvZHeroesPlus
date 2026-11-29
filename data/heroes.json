@@ -194,7 +194,8 @@
       "introduced": "Galactic Gardens",
       "availableInSet1": false,
       "art": "Beta-CarrotinaH.png",
-      "available": true
+      "available": true,
+      "rarity": "Limited Hero"
     },
     {
       "id": "super_brainz",
@@ -337,7 +338,8 @@
       "introduced": "Galactic Gardens",
       "availableInSet1": false,
       "art": "Huge-GigantacusH.webp",
-      "available": true
+      "available": true,
+      "rarity": "Limited Hero"
     },
     {
       "id": "the_berserker",
@@ -462,7 +464,8 @@
       "alternateArtwork": [
         "MoFullbody.webp"
       ],
-      "fullArt": "1280px-HD_Happy_Mo_with_upgrades.webp"
+      "fullArt": "1280px-HD_Happy_Mo_with_upgrades.webp",
+      "rarity": "Regular Hero"
     },
     {
       "id": "bitter_dill",
