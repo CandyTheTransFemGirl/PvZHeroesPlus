@@ -407,7 +407,7 @@
       "available": true,
       "availableInSet1": false,
       "custom": true,
-      "art": "MoFullbody.webp",
+      "art": "Mo_Task_Icon.png",
       "superpowers": [
         {
           "id": "mulch_maker",
@@ -459,9 +459,9 @@
       ],
       "superpowerSelection": "pending",
       "alternateArtwork": [
-        "1280px-HD_Happy_Mo_with_upgrades.webp",
-        "Mo_Task_Icon.png"
-      ]
+        "MoFullbody.webp"
+      ],
+      "fullArt": "1280px-HD_Happy_Mo_with_upgrades.webp"
     },
     {
       "id": "bitter_dill",
