@@ -32,7 +32,28 @@
     "nibble": 2,
     "venus_flytrap": 1
   },
-  "decks": [],
+  "decks": [
+    {
+      "name": "Frost & Peas",
+      "heroId": "green_shadow",
+      "cards": {
+        "admiral_navy_bean": 1,
+        "weenie_beanie": 4,
+        "snowdrop": 4,
+        "torchwood": 4,
+        "peashooter": 3,
+        "cabbage_pult": 4,
+        "snow_pea": 4,
+        "repeater": 4,
+        "grow-shroom": 4,
+        "fertilizer": 4,
+        "flourish": 2,
+        "vanilla": 1,
+        "threepeater": 1
+      },
+      "complete": true
+    }
+  ],
   "heroes": [
     "green_shadow",
     "super_brainz"
