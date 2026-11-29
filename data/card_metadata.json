@@ -114,6 +114,21 @@
       "portrait": "Smoke_BombH.webp",
       "cardImage": null,
       "alternateArt": null
+    },
+    "admiral_navy_bean": {
+      "portrait": "Admiral_Navy_BeanH.webp"
+    },
+    "chimney_sweep": {
+      "portrait": "Chimney_SweepH.webp"
+    },
+    "nibble": {
+      "portrait": "NibbleH.webp"
+    },
+    "vanilla": {
+      "portrait": "VanillaH.webp"
+    },
+    "venus_flytrap": {
+      "portrait": "Venus_FlytrapH.webp"
     }
   },
   "uiAssets": {
