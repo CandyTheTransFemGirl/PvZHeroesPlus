@@ -407,7 +407,7 @@
       "available": true,
       "availableInSet1": false,
       "custom": true,
-      "art": null,
+      "art": "MoFullbody.webp",
       "superpowers": [
         {
           "id": "mulch_maker",
@@ -457,7 +457,11 @@
           "description": "Choose a lane. Conjure the closest Plant counterparts to the Zombies there; they cost 3 Sun less (minimum 0). If no Zombies are there, conjure two cards useful against the opposing Hero and deck."
         }
       ],
-      "superpowerSelection": "pending"
+      "superpowerSelection": "pending",
+      "alternateArtwork": [
+        "1280px-HD_Happy_Mo_with_upgrades.webp",
+        "Mo_Task_Icon.png"
+      ]
     },
     {
       "id": "bitter_dill",
@@ -474,7 +478,7 @@
       "available": false,
       "availableInSet1": false,
       "custom": true,
-      "art": null,
+      "art": "Bitter_DillBfN.webp",
       "superpowers": [
         {
           "id": "bitterness",
@@ -524,7 +528,7 @@
       "available": true,
       "availableInSet1": false,
       "custom": true,
-      "art": null,
+      "art": "600px-Baron_von_BatsGW2.webp",
       "availability": {
         "endsAt": "2026-11-30T23:59:59Z",
         "returnsAt": "2027-10-31T00:00:00Z"
