@@ -1,0 +1,48 @@
+name: Extract card index
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '*.mht'
+      - '.github/workflows/extract-card-index.yml'
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install beautifulsoup4
+      - name: Decode archived tables
+        run: |
+          python - <<'PY'
+          from email import policy
+          from email.parser import BytesParser
+          from pathlib import Path
+          from bs4 import BeautifulSoup
+          import json
+          p=next(Path('.').glob('*Full Card Index*.mht'))
+          msg=BytesParser(policy=policy.default).parsebytes(p.read_bytes())
+          tables=[]
+          for part in msg.walk():
+              if part.get_content_type() != 'text/html': continue
+              soup=BeautifulSoup(part.get_content(),'html.parser')
+              for table in soup.select('table'):
+                  rows=[]
+                  for tr in table.select('tr'):
+                      cells=[c.get_text(' ',strip=True) for c in tr.find_all(['th','td'],recursive=False)]
+                      if cells: rows.append(cells)
+                  if rows: tables.append(rows)
+          if not tables: raise RuntimeError('No HTML tables found')
+          out=Path('data/card-index-tables.json')
+          out.write_text(json.dumps({'source':p.name,'tables':tables},ensure_ascii=False,indent=2),encoding='utf-8')
+          print('Tables:',len(tables),'Rows:',sum(map(len,tables)))
+          for t in tables: print(t[:3])
+          PY
+      - name: Commit extracted data
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/card-index-tables.json
+          git diff --cached --quiet || git commit -m "Extract card index from archived wiki HTML"
+          git push
