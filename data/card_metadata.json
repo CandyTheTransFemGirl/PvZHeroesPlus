@@ -129,6 +129,57 @@
     },
     "venus_flytrap": {
       "portrait": "Venus_FlytrapH.webp"
+    },
+    "berry_blast": {
+      "portrait": "Berry_BlastH.webp"
+    },
+    "buff_shroom": {
+      "portrait": "Buff-ShroomH.webp"
+    },
+    "button_mushroom": {
+      "portrait": "Button_MushroomH.webp"
+    },
+    "cosmic_peashooter": {
+      "portrait": "Cosmic_PeaH.webp"
+    },
+    "force_field": {
+      "portrait": "Force_FieldH.webp"
+    },
+    "forget-me-nuts": {
+      "portrait": "Forget-Me-NutsH.webp"
+    },
+    "galacta-cactus": {
+      "portrait": "Galacta-CactusH.webp"
+    },
+    "gardening_gloves": {
+      "portrait": "Gardening_GlovesH.webp"
+    },
+    "guacodile": {
+      "portrait": "GuacodileH.webp"
+    },
+    "pismashio": {
+      "portrait": "PismashioH.webp"
+    },
+    "seedling": {
+      "portrait": "SeedlingH.webp"
+    },
+    "skyshooter": {
+      "portrait": "SkyshooterH.webp"
+    },
+    "small_nut": {
+      "portrait": "Small-NutH.webp"
+    },
+    "spineapple": {
+      "portrait": "SpineappleH.webp"
+    },
+    "sting_bean": {
+      "portrait": "Sting_BeanH.webp"
+    },
+    "wall-nut": {
+      "portrait": "Wall-NutH.webp"
+    },
+    "zapricot": {
+      "portrait": "ZapricotH.webp"
     }
   },
   "uiAssets": {
