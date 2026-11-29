@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "gems": 100,
+  "gems": 350,
   "sparks": 0,
   "owned": {
     "cabbage_pult": 4,
@@ -26,7 +26,7 @@
     "paparazzi_zombie": 4,
     "smelly_zombie": 4,
     "smoke_bomb": 4,
-    "admiral_navy_bean": 1,
+    "admiral_navy_bean": 4,
     "chimney_sweep": 1,
     "vanilla": 1,
     "nibble": 2,
@@ -35,7 +35,19 @@
     "wall-nut": 4,
     "spineapple": 4,
     "sting_bean": 4,
-    "small_nut": 4
+    "small_nut": 4,
+    "skyshooter": 4,
+    "cosmic_peashooter": 4,
+    "galacta-cactus": 4,
+    "gardening_gloves": 4,
+    "forget-me-nuts": 4,
+    "force_field": 4,
+    "guacodile": 4,
+    "berry_blast": 4,
+    "buff_shroom": 4,
+    "button_mushroom": 4,
+    "seedling": 4,
+    "zapricot": 4
   },
   "decks": [
     {
@@ -62,20 +74,32 @@
   "heroes": [
     "green_shadow",
     "super_brainz",
-    "grass_knuckles"
+    "grass_knuckles",
+    "spudow",
+    "nightcap"
   ],
   "plantMission": 2,
   "zombieMission": 1,
   "starterGrantVersion": 1,
   "welcomeClaimed": true,
   "lastNewCards": [
-    "Pismashio × 4",
-    "Wall-Nut × 4",
-    "Spineapple × 4",
-    "Sting Bean × 4",
-    "Small Nut × 4"
+    "Admiral Navy Bean × 3",
+    "Skyshooter × 4",
+    "Cosmic Peashooter × 4",
+    "Galacta-Cactus × 4",
+    "Gardening Gloves × 4",
+    "Forget-Me-Nuts × 4",
+    "Force Field × 4",
+    "Guacodile × 4",
+    "Berry Blast × 4",
+    "Buff Shroom × 4",
+    "Button Mushroom × 4",
+    "Seedling × 4",
+    "Zapricot × 4"
   ],
   "claimedQuests": [
-    "win_1_time"
-  ]
+    "win_1_time",
+    "open_free_10x_premium_tutorial"
+  ],
+  "tutorialPackClaimed": true
 }
