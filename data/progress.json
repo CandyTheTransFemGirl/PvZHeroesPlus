@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "gems": 0,
+  "gems": 100,
   "sparks": 0,
   "owned": {
     "cabbage_pult": 4,
@@ -30,7 +30,17 @@
     "chimney_sweep": 1,
     "vanilla": 1,
     "nibble": 2,
-    "venus_flytrap": 1
+    "venus_flytrap": 1,
+    "berry_blast": 4,
+    "buff_shroom": 4,
+    "button_mushroom": 4,
+    "pismashio": 4,
+    "seedling": 4,
+    "wall-nut": 4,
+    "spineapple": 4,
+    "sting_bean": 4,
+    "zapricot": 4,
+    "small_nut": 4
   },
   "decks": [
     {
@@ -56,17 +66,26 @@
   ],
   "heroes": [
     "green_shadow",
-    "super_brainz"
+    "super_brainz",
+    "spudow"
   ],
-  "plantMission": 1,
+  "plantMission": 2,
   "zombieMission": 1,
   "starterGrantVersion": 1,
   "welcomeClaimed": true,
   "lastNewCards": [
-    "Admiral Navy Bean × 1",
-    "Chimney Sweep × 1",
-    "Vanilla × 1",
-    "Nibble × 2",
-    "Venus Flytrap × 1"
+    "Berry Blast × 4",
+    "Buff Shroom × 4",
+    "Button Mushroom × 4",
+    "Pismashio × 4",
+    "Seedling × 4",
+    "Wall-Nut × 4",
+    "Spineapple × 4",
+    "Sting Bean × 4",
+    "Zapricot × 4",
+    "Small Nut × 4"
+  ],
+  "claimedQuests": [
+    "win_1_time"
   ]
 }
