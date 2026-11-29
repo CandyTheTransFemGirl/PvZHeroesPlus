@@ -69,6 +69,27 @@
         "threepeater": 1
       },
       "complete": true
+    },
+    {
+      "name": "Knuckle Sandwich",
+      "heroId": "grass_knuckles",
+      "cards": {
+        "forget-me-nuts": 4,
+        "galacta-cactus": 3,
+        "sting_bean": 4,
+        "wall-nut": 3,
+        "torchwood": 3,
+        "cabbage_pult": 4,
+        "gardening_gloves": 2,
+        "repeater": 4,
+        "grow-shroom": 3,
+        "fertilizer": 3,
+        "skyshooter": 2,
+        "cosmic_peashooter": 2,
+        "force_field": 1,
+        "guacodile": 2
+      },
+      "complete": true
     }
   ],
   "heroes": [
